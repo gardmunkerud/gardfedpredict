@@ -1,0 +1,222 @@
+{
+ "id": "20220316",
+ "date": "2022-03-16",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+ "lo": 0.25,
+ "hi": 0.5,
+ "action": "hike",
+ "vote": null,
+ "dissent": "James Bullard, who preferred at this meeting to raise the target range for the federal funds rate by 0.5 percentage point to 1/2 to 3/4 percent. Patrick Harker voted as an alternate member at this meeting.",
+ "changeBps": 25,
+ "tone": 0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0.5,
+  "hawkish": 4,
+  "dovish": 0,
+  "topHawkish": [
+   "firming",
+   "raise the target range",
+   "ongoing increases",
+   "reducing its holdings"
+  ],
+  "topDovish": []
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its 2 percent objective and the labor market to remain strong. In support of these goals, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent and anticipates that ongoing increases in the target range will be appropriate. In addition, the Committee expects to begin reducing its holdings of Treasury securities and agency debt and agency mortgage-backed securities at a coming meeting.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. "
+  ],
+  [
+   1,
+   "With appropriate firming in the stance of monetary policy, the Committee expects inflation to return to its 2 percent objective and the labor market to remain strong. "
+  ],
+  [
+   0,
+   "In support of these goals, the Committee decided to "
+  ],
+  [
+   -1,
+   "keep"
+  ],
+  [
+   1,
+   "raise"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "at 0 "
+  ],
+  [
+   0,
+   "to 1/4 "
+  ],
+  [
+   -1,
+   "percent. With inflation well above "
+  ],
+  [
+   1,
+   "to 1/"
+  ],
+  [
+   0,
+   "2 percent and "
+  ],
+  [
+   -1,
+   "a strong labor market,"
+  ],
+  [
+   1,
+   "anticipates that ongoing increases in"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "Committee expects it"
+  ],
+  [
+   1,
+   "target range"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "soon "
+  ],
+  [
+   0,
+   "be appropriate"
+  ],
+  [
+   -1,
+   " to raise the target range for the federal funds rate"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "The Committee decided to continue to reduce the monthly pace of its net asset purchases"
+  ],
+  [
+   1,
+   "In addition"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "bringing them to an end in early March. Beginning in February, "
+  ],
+  [
+   0,
+   "the Committee "
+  ],
+  [
+   -1,
+   "will increase"
+  ],
+  [
+   1,
+   "expects to begin reducing"
+  ],
+  [
+   0,
+   " its holdings of Treasury securities "
+  ],
+  [
+   -1,
+   "by at least $20 billion per month "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "of "
+  ],
+  [
+   0,
+   "agency "
+  ],
+  [
+   1,
+   "debt and agency "
+  ],
+  [
+   0,
+   "mortgage"
+  ],
+  [
+   -1,
+   "‑"
+  ],
+  [
+   1,
+   "-"
+  ],
+  [
+   0,
+   "backed securities "
+  ],
+  [
+   -1,
+   "by "
+  ],
+  [
+   0,
+   "at "
+  ],
+  [
+   -1,
+   "least $10 billion per month"
+  ],
+  [
+   1,
+   "a coming meeting"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " The Federal Reserve's ongoing purchases and holdings of securities will continue to foster smooth market functioning and accommodative financial conditions, thereby supporting the flow of credit to households and businesses."
+  ],
+  [
+   0,
+   "\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20220126",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20220316.htm",
+  "words": 8609,
+  "tone": 0.322,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

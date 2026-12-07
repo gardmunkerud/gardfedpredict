@@ -1,0 +1,342 @@
+{
+ "id": "20081008",
+ "date": "2008-10-08",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081008a.htm",
+ "lo": 1.5,
+ "hi": 1.5,
+ "action": "cut",
+ "vote": null,
+ "dissent": null,
+ "changeBps": -50,
+ "tone": 0,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0,
+  "hawkish": 1,
+  "dovish": 1,
+  "topHawkish": [
+   "upside risks to inflation"
+  ],
+  "topDovish": [
+   "slowed"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Open Market Committee has decided to lower its target for the federal funds rate 50 basis points to 1-1/2 percent. The Committee took this action in light of evidence pointing to a weakening of economic activity and a reduction in inflationary pressures.\nIncoming economic data suggest that the pace of economic activity has slowed markedly in recent months. Moreover, the intensification of financial market turmoil is likely to exert additional restraint on spending, partly by further reducing the ability of households and businesses to obtain credit. Inflation has been high, but the Committee believes that the decline in energy and other commodity prices and the weaker prospects for economic activity have reduced the upside risks to inflation.\nThe Committee will monitor economic and financial developments carefully and will act as needed to promote sustainable economic growth and price stability.\nIn a related action, the Board of Governors unanimously approved a 50-basis-point decrease in the discount rate to 1-3/4 percent. In taking this action, the Board approved the request submitted by the Board of Directors of the Federal Reserve Bank of Boston.\nInformation on Actions Taken by Other Central Banks\nInformation on the actions that will be taken by other central banks is available at the following websites:\nBank of Canada\nBank of England\nEuropean Central Bank\nSveriges Riksbank (Bank of Sweden)\nSwiss National Bank (68 KB PDF)\nStatements by Other Central Banks\nBank of Japan (79 KB PDF)",
+ "diff": [
+  [
+   0,
+   "The Federal Open Market Committee "
+  ],
+  [
+   1,
+   "has "
+  ],
+  [
+   0,
+   "decided "
+  ],
+  [
+   -1,
+   "today "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "keep"
+  ],
+  [
+   1,
+   "lower"
+  ],
+  [
+   0,
+   " its target for the federal funds rate "
+  ],
+  [
+   -1,
+   "at "
+  ],
+  [
+   1,
+   "50 basis points to 1-1/"
+  ],
+  [
+   0,
+   "2 percent."
+  ],
+  [
+   -1,
+   "\nStrains"
+  ],
+  [
+   1,
+   " The Committee took this action"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   -1,
+   "financial markets have increased significantly and labor markets have weakened further. Economic growth appears"
+  ],
+  [
+   1,
+   "light of evidence pointing"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "have slowed recently, partly reflecting "
+  ],
+  [
+   0,
+   "a "
+  ],
+  [
+   -1,
+   "softening"
+  ],
+  [
+   1,
+   "weakening"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "household spending. Tight credit conditions, the ongoing housing contraction,"
+  ],
+  [
+   1,
+   "economic activity"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "some slowing"
+  ],
+  [
+   1,
+   "a reduction"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   -1,
+   "export growth are likely to weigh on"
+  ],
+  [
+   1,
+   "inflationary pressures.\nIncoming"
+  ],
+  [
+   0,
+   " economic "
+  ],
+  [
+   -1,
+   "growth over"
+  ],
+  [
+   1,
+   "data suggest that"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "next few quarters"
+  ],
+  [
+   1,
+   "pace of economic activity has slowed markedly in recent months"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Over time"
+  ],
+  [
+   1,
+   "Moreover"
+  ],
+  [
+   0,
+   ", the "
+  ],
+  [
+   -1,
+   "substantial easing"
+  ],
+  [
+   1,
+   "intensification"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "monetary policy, combined with ongoing measures to foster"
+  ],
+  [
+   1,
+   "financial"
+  ],
+  [
+   0,
+   " market "
+  ],
+  [
+   -1,
+   "liquidity"
+  ],
+  [
+   1,
+   "turmoil is likely to exert additional restraint on spending"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "should help"
+  ],
+  [
+   1,
+   "partly by further reducing the ability of households and businesses"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "promote moderate economic growth"
+  ],
+  [
+   1,
+   "obtain credit"
+  ],
+  [
+   0,
+   ". Inflation has been high, "
+  ],
+  [
+   -1,
+   "spurred by"
+  ],
+  [
+   1,
+   "but"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "earlier increases in"
+  ],
+  [
+   1,
+   "Committee believes that"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "prices of"
+  ],
+  [
+   1,
+   "decline in"
+  ],
+  [
+   0,
+   " energy and "
+  ],
+  [
+   -1,
+   "some "
+  ],
+  [
+   0,
+   "other "
+  ],
+  [
+   -1,
+   "commodities. The Committee expects inflation to moderate later this year"
+  ],
+  [
+   1,
+   "commodity prices"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "next year, but "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "inflation outlook remains highly uncertain.\nThe downside risks to growth and"
+  ],
+  [
+   1,
+   "weaker prospects for economic activity have reduced"
+  ],
+  [
+   0,
+   " the upside risks to inflation"
+  ],
+  [
+   -1,
+   " are both of significant concern to the Committee"
+  ],
+  [
+   0,
+   ".\nThe Committee will monitor economic and financial developments carefully and will act as needed to promote sustainable economic growth and price stability.\n"
+  ],
+  [
+   1,
+   "In a related action, the Board of Governors unanimously approved a 50-basis-point decrease in the discount rate to 1-3/4 percent. In taking this action, the Board approved the request submitted by the Board of Directors of the Federal Reserve Bank of Boston.\nInformation on Actions Taken by Other Central Banks\nInformation on the actions that will be taken by other central banks is available at the following websites:\nBank of Canada\nBank of England\nEuropean Central Bank\nSveriges Riksbank (Bank of Sweden)\nSwiss National Bank (68 KB PDF)\nStatements by Other Central Banks\nBank of Japan (79 KB PDF)"
+  ]
+ ],
+ "prevId": "20080916",
+ "minutes": null,
+ "sep": false
+}

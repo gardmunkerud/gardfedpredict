@@ -1,0 +1,401 @@
+{
+ "id": "20200916",
+ "date": "2020-09-16",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Robert S. Kaplan, who expects that it will be appropriate to maintain the current target range until the Committee is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals as articulated in its new policy strategy statement, but prefers that the Committee retain greater policy rate flexibility beyond that point; and Neel Kashkari, who prefers that the Committee indicate that it expects to maintain the current target range until core inflation has reached 2 percent on a sustained basis.",
+ "changeBps": 0,
+ "tone": -0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.5,
+  "hawkish": 0,
+  "dovish": 4,
+  "topHawkish": [],
+  "topDovish": [
+   "accommodative",
+   "support the economy",
+   "increase its holdings"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe COVID-19 pandemic is causing tremendous human and economic hardship across the United States and around the world. Economic activity and employment have picked up in recent months but remain well below their levels at the beginning of the year. Weaker demand and significantly lower oil prices are holding down consumer price inflation. Overall financial conditions have improved in recent months, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe path of the economy will depend significantly on the course of the virus. The ongoing public health crisis will continue to weigh on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With inflation running persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer-term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until these outcomes are achieved. The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and expects it will be appropriate to maintain this target range until labor market conditions have reached levels consistent with the Committee's assessments of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time. In addition, over coming months the Federal Reserve will increase its holdings of Treasury securities and agency mortgage-backed securities at least at the current pace to sustain smooth market functioning and help foster accommodative financial conditions, thereby supporting the flow of credit to households and businesses.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe "
+  ],
+  [
+   -1,
+   "coronavirus outbreak"
+  ],
+  [
+   1,
+   "COVID-19 pandemic"
+  ],
+  [
+   0,
+   " is causing tremendous human and economic hardship across the United States and around the world. "
+  ],
+  [
+   -1,
+   "Following sharp declines, economic"
+  ],
+  [
+   1,
+   "Economic"
+  ],
+  [
+   0,
+   " activity and employment have picked up "
+  ],
+  [
+   -1,
+   "somewhat "
+  ],
+  [
+   0,
+   "in recent months but remain well below their levels at the beginning of the year. Weaker demand and significantly lower oil prices are holding down consumer price inflation. Overall financial conditions have improved in recent months, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe path of the economy will depend significantly on the course of the virus. The ongoing public health crisis will "
+  ],
+  [
+   1,
+   "continue to "
+  ],
+  [
+   0,
+   "weigh "
+  ],
+  [
+   -1,
+   "heavily "
+  ],
+  [
+   0,
+   "on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term."
+  ],
+  [
+   -1,
+   " In light"
+  ],
+  [
+   1,
+   "\nThe Committee seeks to achieve maximum employment and inflation at the rate"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "these developments"
+  ],
+  [
+   1,
+   "2 percent over the longer run. With inflation running persistently below this longer-run goal"
+  ],
+  [
+   0,
+   ", the Committee "
+  ],
+  [
+   -1,
+   "decided"
+  ],
+  [
+   1,
+   "will aim"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   1,
+   "achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer-term inflation expectations remain well anchored at 2 percent. The Committee expects to "
+  ],
+  [
+   0,
+   "maintain "
+  ],
+  [
+   1,
+   "an accommodative stance of monetary policy until these outcomes are achieved. The Committee decided to keep "
+  ],
+  [
+   0,
+   "the target range for the federal funds rate at 0 to 1/4 percent"
+  ],
+  [
+   -1,
+   ". The Committee"
+  ],
+  [
+   1,
+   " and"
+  ],
+  [
+   0,
+   " expects "
+  ],
+  [
+   1,
+   "it will be appropriate "
+  ],
+  [
+   0,
+   "to maintain this target range until "
+  ],
+  [
+   -1,
+   "it is confident that"
+  ],
+  [
+   1,
+   "labor market conditions have reached levels consistent with"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "economy has weathered recent events and is on track to achieve its"
+  ],
+  [
+   1,
+   "Committee's assessments of"
+  ],
+  [
+   0,
+   " maximum employment and "
+  ],
+  [
+   -1,
+   "price stability goals.\nThe Committee will continue to monitor the implications of incoming information for the economic outlook, including information related to public health, as well as global developments and muted "
+  ],
+  [
+   0,
+   "inflation "
+  ],
+  [
+   -1,
+   "pressures, and will use its tools and act as appropriate"
+  ],
+  [
+   1,
+   "has risen"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "support the economy. In determining the timing"
+  ],
+  [
+   1,
+   "2 percent"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "size of future adjustments"
+  ],
+  [
+   1,
+   "is on track"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "the stance of monetary policy, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric"
+  ],
+  [
+   1,
+   "moderately exceed"
+  ],
+  [
+   0,
+   " 2 percent "
+  ],
+  [
+   -1,
+   "inflation objective"
+  ],
+  [
+   1,
+   "for some time"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "This assessment will take into account a wide range of information"
+  ],
+  [
+   1,
+   "In addition"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.\nTo support the flow of credit to households and businesses, "
+  ],
+  [
+   0,
+   "over coming months the Federal Reserve will increase its holdings of Treasury securities and agency "
+  ],
+  [
+   -1,
+   "residential and commercial "
+  ],
+  [
+   0,
+   "mortgage-backed securities at least at the current pace to sustain smooth market functioning "
+  ],
+  [
+   1,
+   "and help foster accommodative financial conditions"
+  ],
+  [
+   0,
+   ", thereby "
+  ],
+  [
+   -1,
+   "fostering effective transmission"
+  ],
+  [
+   1,
+   "supporting the flow"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "monetary policy"
+  ],
+  [
+   1,
+   "credit"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "broader financial conditions"
+  ],
+  [
+   1,
+   "households and businesses"
+  ],
+  [
+   0,
+   ".\nIn "
+  ],
+  [
+   -1,
+   "addition"
+  ],
+  [
+   1,
+   "assessing the appropriate stance of monetary policy"
+  ],
+  [
+   0,
+   ", the "
+  ],
+  [
+   -1,
+   "Open Market Desk"
+  ],
+  [
+   1,
+   "Committee"
+  ],
+  [
+   0,
+   " will continue to "
+  ],
+  [
+   -1,
+   "offer large-scale overnight and term repurchase agreement operations"
+  ],
+  [
+   1,
+   "monitor the implications of incoming information for the economic outlook"
+  ],
+  [
+   0,
+   ". The Committee "
+  ],
+  [
+   -1,
+   "will closely monitor developments and is"
+  ],
+  [
+   1,
+   "would be"
+  ],
+  [
+   0,
+   " prepared to adjust "
+  ],
+  [
+   -1,
+   "its plans"
+  ],
+  [
+   1,
+   "the stance of monetary policy"
+  ],
+  [
+   0,
+   " as appropriate "
+  ],
+  [
+   1,
+   "if risks emerge that could impede the attainment of the Committee's goals"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   1,
+   "The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20200729",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20200916.htm",
+  "words": 9955,
+  "tone": -0.804,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

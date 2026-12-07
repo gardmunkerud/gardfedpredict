@@ -1,0 +1,283 @@
+{
+ "id": "20211103",
+ "date": "2021-11-03",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.714,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.714,
+  "hawkish": 0,
+  "dovish": 10,
+  "topHawkish": [],
+  "topDovish": [
+   "accommodative",
+   "asset purchases",
+   "increase its holdings",
+   "slowed",
+   "support the economy"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nWith progress on vaccinations and strong policy support, indicators of economic activity and employment have continued to strengthen. The sectors most adversely affected by the pandemic have improved in recent months, but the summer's rise in COVID-19 cases has slowed their recovery. Inflation is elevated, largely reflecting factors that are expected to be transitory. Supply and demand imbalances related to the pandemic and the reopening of the economy have contributed to sizable price increases in some sectors. Overall financial conditions remain accommodative, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe path of the economy continues to depend on the course of the virus. Progress on vaccinations and an easing of supply constraints are expected to support continued gains in economic activity and employment as well as a reduction in inflation. Risks to the economic outlook remain.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With inflation having run persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer‑term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until these outcomes are achieved. The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and expects it will be appropriate to maintain this target range until labor market conditions have reached levels consistent with the Committee's assessments of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time. In light of the substantial further progress the economy has made toward the Committee's goals since last December, the Committee decided to begin reducing the monthly pace of its net asset purchases by $10 billion for Treasury securities and $5 billion for agency mortgage-backed securities. Beginning later this month, the Committee will increase its holdings of Treasury securities by at least $70 billion per month and of agency mortgage‑backed securities by at least $35 billion per month. Beginning in December, the Committee will increase its holdings of Treasury securities by at least $60 billion per month and of agency mortgage-backed securities by at least $30 billion per month. The Committee judges that similar reductions in the pace of net asset purchases will likely be appropriate each month, but it is prepared to adjust the pace of purchases if warranted by changes in the economic outlook. The Federal Reserve's ongoing purchases and holdings of securities will continue to foster smooth market functioning and accommodative financial conditions, thereby supporting the flow of credit to households and businesses.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nWith progress on vaccinations and strong policy support, indicators of economic activity and employment have continued to strengthen. The sectors most adversely affected by the pandemic have improved in recent months, but the "
+  ],
+  [
+   1,
+   "summer's "
+  ],
+  [
+   0,
+   "rise in COVID-19 cases has slowed their recovery. Inflation is elevated, largely reflecting "
+  ],
+  [
+   -1,
+   "transitory "
+  ],
+  [
+   0,
+   "factors "
+  ],
+  [
+   1,
+   "that are expected to be transitory"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   1,
+   "Supply and demand imbalances related to the pandemic and the reopening of the economy have contributed to sizable price increases in some sectors. "
+  ],
+  [
+   0,
+   "Overall financial conditions remain accommodative, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe path of the economy continues to depend on the course of the virus. Progress on vaccinations "
+  ],
+  [
+   -1,
+   "will likely continue to reduce the effects"
+  ],
+  [
+   1,
+   "and an easing"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "the public health crisis on the economy, but risks"
+  ],
+  [
+   1,
+   "supply constraints are expected"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   1,
+   "support continued gains in economic activity and employment as well as a reduction in inflation. Risks to "
+  ],
+  [
+   0,
+   "the economic outlook remain.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With inflation having run persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer‑term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until these outcomes are achieved. The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and expects it will be appropriate to maintain this target range until labor market conditions have reached levels consistent with the Committee's assessments of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time. "
+  ],
+  [
+   -1,
+   "Last"
+  ],
+  [
+   1,
+   "In light of the substantial further progress the economy has made toward the Committee's goals since last"
+  ],
+  [
+   0,
+   " December, the Committee "
+  ],
+  [
+   -1,
+   "indicated that it would continue"
+  ],
+  [
+   1,
+   "decided"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   1,
+   "begin reducing the monthly pace of its net asset purchases by $10 billion for Treasury securities and $5 billion for agency mortgage-backed securities. Beginning later this month, the Committee will "
+  ],
+  [
+   0,
+   "increase its holdings of Treasury securities by at least $"
+  ],
+  [
+   -1,
+   "80"
+  ],
+  [
+   1,
+   "70"
+  ],
+  [
+   0,
+   " billion per month and of agency mortgage‑backed securities by at least $"
+  ],
+  [
+   -1,
+   "40"
+  ],
+  [
+   1,
+   "35"
+  ],
+  [
+   0,
+   " billion per month"
+  ],
+  [
+   -1,
+   " until substantial further progress has been made toward its maximum employment and price stability goals"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Since then"
+  ],
+  [
+   1,
+   "Beginning in December"
+  ],
+  [
+   0,
+   ", the "
+  ],
+  [
+   -1,
+   "economy has made progress toward these goals"
+  ],
+  [
+   1,
+   "Committee will increase its holdings of Treasury securities by at least $60 billion per month and of agency mortgage-backed securities by at least $30 billion per month"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "If progress continues broadly as expected, the"
+  ],
+  [
+   1,
+   "The"
+  ],
+  [
+   0,
+   " Committee judges that "
+  ],
+  [
+   -1,
+   "a moderation"
+  ],
+  [
+   1,
+   "similar reductions"
+  ],
+  [
+   0,
+   " in the pace of "
+  ],
+  [
+   1,
+   "net "
+  ],
+  [
+   0,
+   "asset purchases "
+  ],
+  [
+   -1,
+   "may soon"
+  ],
+  [
+   1,
+   "will likely"
+  ],
+  [
+   0,
+   " be "
+  ],
+  [
+   1,
+   "appropriate each month, but it is prepared to adjust the pace of purchases if "
+  ],
+  [
+   0,
+   "warranted "
+  ],
+  [
+   1,
+   "by changes in the economic outlook"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "These asset"
+  ],
+  [
+   1,
+   "The Federal Reserve's ongoing"
+  ],
+  [
+   0,
+   " purchases "
+  ],
+  [
+   -1,
+   "help"
+  ],
+  [
+   1,
+   "and holdings of securities will continue to"
+  ],
+  [
+   0,
+   " foster smooth market functioning and accommodative financial conditions, thereby supporting the flow of credit to households and businesses.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20210922",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20211103.htm",
+  "words": 8287,
+  "tone": -0.516,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

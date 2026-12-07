@@ -1,0 +1,300 @@
+{
+ "id": "20260617",
+ "date": "2026-06-17",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+ "lo": 3.5,
+ "hi": 3.75,
+ "action": "hold",
+ "vote": "12–0",
+ "dissent": null,
+ "changeBps": 0,
+ "tone": 0.333,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0.333,
+  "hawkish": 2,
+  "dovish": 0,
+  "topHawkish": [
+   "solid pace",
+   "inflation remains elevated"
+  ],
+  "topDovish": []
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate. The Committee reaffirmed its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a solid pace despite elevated uncertainty that owes, in part, to the conflict in the Middle East. Productivity growth and capital investment are strong. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated relative to the Committee's 2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy. The Committee will deliver price stability.",
+ "diff": [
+  [
+   -1,
+   "Recent indicators suggest that economic activity has been expanding at a solid pace. Job gains have remained low, on average, and the unemployment rate has been little changed in recent months. Inflation is elevated, in part reflecting the recent increase in global energy prices.\n"
+  ],
+  [
+   0,
+   "The Committee "
+  ],
+  [
+   -1,
+   "seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. Developments in the Middle East are contributing to a high level of uncertainty about the economic outlook. The Committee is attentive to the risks to both sides of its dual mandate.\nIn support of its goals, the Committee "
+  ],
+  [
+   0,
+   "decided to maintain the target range for the federal funds rate at 3"
+  ],
+  [
+   -1,
+   "‑"
+  ],
+  [
+   1,
+   "-"
+  ],
+  [
+   0,
+   "1/2 to 3"
+  ],
+  [
+   -1,
+   "‑"
+  ],
+  [
+   1,
+   "-"
+  ],
+  [
+   0,
+   "3/4 percent"
+  ],
+  [
+   -1,
+   ". In considering"
+  ],
+  [
+   1,
+   ", in support of"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "extent and timing"
+  ],
+  [
+   1,
+   "Federal Reserve's dual mandate. The Committee reaffirmed its policy"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "additional adjustments to"
+  ],
+  [
+   1,
+   "maintaining ample reserves in"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "target range for the federal funds rate"
+  ],
+  [
+   1,
+   "banking system.\nEconomic activity is expanding at a solid pace despite elevated uncertainty that owes"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "the Committee will carefully assess incoming data"
+  ],
+  [
+   1,
+   "in part"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "to "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "evolving outlook, and"
+  ],
+  [
+   1,
+   "conflict in"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "balance of risks"
+  ],
+  [
+   1,
+   "Middle East"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "The Committee is strongly committed to supporting maximum employment"
+  ],
+  [
+   1,
+   "Productivity growth"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "returning inflation to its 2 percent objective"
+  ],
+  [
+   1,
+   "capital investment are strong"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   "\nIn assessing"
+  ],
+  [
+   1,
+   " Job gains have kept pace with"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "appropriate stance of monetary policy"
+  ],
+  [
+   1,
+   "workforce"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "and "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "Committee will continue to monitor the implications of incoming information for the economic outlook"
+  ],
+  [
+   1,
+   "unemployment rate has changed little"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " The Committee would be prepared"
+  ],
+  [
+   1,
+   "\nInflation remains elevated relative"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "adjust "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "stance of monetary policy as appropriate if risks emerge that could impede the attainment of the "
+  ],
+  [
+   0,
+   "Committee's "
+  ],
+  [
+   -1,
+   "goals"
+  ],
+  [
+   1,
+   "2 percent goal, in part reflecting supply shocks that have driven price increases in certain sectors, including energy"
+  ],
+  [
+   0,
+   ". The Committee"
+  ],
+  [
+   -1,
+   "'s assessments"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments"
+  ],
+  [
+   1,
+   "deliver price stability"
+  ],
+  [
+   0,
+   "."
+  ]
+ ],
+ "prevId": "20260429",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm",
+  "words": 5355,
+  "tone": 0.257,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

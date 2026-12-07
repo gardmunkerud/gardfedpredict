@@ -1,0 +1,132 @@
+{
+ "id": "20250917",
+ "date": "2025-09-17",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+ "lo": 4,
+ "hi": 4.25,
+ "action": "cut",
+ "vote": null,
+ "dissent": "Stephen I. Miran, who preferred to lower the target range for the federal funds rate by 1/2 percentage point at this meeting.",
+ "changeBps": -25,
+ "tone": -0.333,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.333,
+  "hawkish": 1,
+  "dovish": 4,
+  "topHawkish": [
+   "reducing its holdings"
+  ],
+  "topDovish": [
+   "moderated",
+   "job gains have slowed",
+   "downside risks",
+   "lower the target range"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Recent indicators suggest that growth of economic activity moderated in the first half of the year. Job gains have slowed, and the unemployment rate has edged up but remains low. Inflation has moved up and remains somewhat elevated.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. Uncertainty about the economic outlook remains elevated. The Committee is attentive to the risks to both sides of its dual mandate and judges that downside risks to employment have risen.\nIn support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4 to 4‑1/4 percent. In considering additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage‑backed securities. The Committee is strongly committed to supporting maximum employment and returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   1,
+   "Recent indicators suggest that growth of economic activity moderated in the first half of the year. Job gains have slowed, and the unemployment rate has edged up but remains low. Inflation has moved up and remains somewhat elevated.\n"
+  ],
+  [
+   0,
+   "The Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. Uncertainty about the economic outlook remains elevated. The Committee is attentive to the risks to both sides of its dual mandate "
+  ],
+  [
+   1,
+   "and judges that downside risks to employment have risen"
+  ],
+  [
+   0,
+   ".\nIn support of its goals "
+  ],
+  [
+   1,
+   "and in light of the shift in the balance of risks"
+  ],
+  [
+   0,
+   ", the Committee decided to "
+  ],
+  [
+   -1,
+   "maintain"
+  ],
+  [
+   1,
+   "lower"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "at 4-"
+  ],
+  [
+   1,
+   "by "
+  ],
+  [
+   0,
+   "1/4 "
+  ],
+  [
+   1,
+   "percentage point "
+  ],
+  [
+   0,
+   "to 4"
+  ],
+  [
+   -1,
+   "-"
+  ],
+  [
+   1,
+   " to 4‑"
+  ],
+  [
+   0,
+   "1/"
+  ],
+  [
+   -1,
+   "2"
+  ],
+  [
+   1,
+   "4"
+  ],
+  [
+   0,
+   " percent. In considering "
+  ],
+  [
+   -1,
+   "the extent and timing of "
+  ],
+  [
+   0,
+   "additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage‑backed securities. The Committee is strongly committed to supporting maximum employment and returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20250730",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250917.htm",
+  "words": 6359,
+  "tone": -0.39,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

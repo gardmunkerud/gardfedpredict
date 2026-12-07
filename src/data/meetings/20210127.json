@@ -1,0 +1,155 @@
+{
+ "id": "20210127",
+ "date": "2021-01-27",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.636,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.636,
+  "hawkish": 0,
+  "dovish": 7,
+  "topHawkish": [],
+  "topDovish": [
+   "accommodative",
+   "moderated",
+   "support the economy",
+   "increase its holdings",
+   "asset purchases"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe COVID-19 pandemic is causing tremendous human and economic hardship across the United States and around the world. The pace of the recovery in economic activity and employment has moderated in recent months, with weakness concentrated in the sectors most adversely affected by the pandemic. Weaker demand and earlier declines in oil prices have been holding down consumer price inflation. Overall financial conditions remain accommodative, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe path of the economy will depend significantly on the course of the virus, including progress on vaccinations. The ongoing public health crisis continues to weigh on economic activity, employment, and inflation, and poses considerable risks to the economic outlook.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With inflation running persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer‑term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until these outcomes are achieved. The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and expects it will be appropriate to maintain this target range until labor market conditions have reached levels consistent with the Committee's assessments of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time. In addition, the Federal Reserve will continue to increase its holdings of Treasury securities by at least $80 billion per month and of agency mortgage‑backed securities by at least $40 billion per month until substantial further progress has been made toward the Committee's maximum employment and price stability goals. These asset purchases help foster smooth market functioning and accommodative financial conditions, thereby supporting the flow of credit to households and businesses.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe COVID-19 pandemic is causing tremendous human and economic hardship across the United States and around the world. "
+  ],
+  [
+   -1,
+   "Economic"
+  ],
+  [
+   1,
+   "The pace of the recovery in economic"
+  ],
+  [
+   0,
+   " activity and employment "
+  ],
+  [
+   -1,
+   "have continued to recover but remain well below their levels at"
+  ],
+  [
+   1,
+   "has moderated in recent months, with weakness concentrated in"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "beginning of"
+  ],
+  [
+   1,
+   "sectors most adversely affected by"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "year"
+  ],
+  [
+   1,
+   "pandemic"
+  ],
+  [
+   0,
+   ". Weaker demand and earlier declines in oil prices have been holding down consumer price inflation. Overall financial conditions remain accommodative, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe path of the economy will depend significantly on the course of the virus"
+  ],
+  [
+   1,
+   ", including progress on vaccinations"
+  ],
+  [
+   0,
+   ". The ongoing public health crisis "
+  ],
+  [
+   -1,
+   "will continue"
+  ],
+  [
+   1,
+   "continues"
+  ],
+  [
+   0,
+   " to weigh on economic activity, employment, and inflation"
+  ],
+  [
+   -1,
+   " in the near term"
+  ],
+  [
+   0,
+   ", and poses considerable risks to the economic outlook"
+  ],
+  [
+   -1,
+   " over the medium term"
+  ],
+  [
+   0,
+   ".\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. With inflation running persistently below this longer-run goal, the Committee will aim to achieve inflation moderately above 2 percent for some time so that inflation averages 2 percent over time and longer"
+  ],
+  [
+   -1,
+   "-"
+  ],
+  [
+   1,
+   "‑"
+  ],
+  [
+   0,
+   "term inflation expectations remain well anchored at 2 percent. The Committee expects to maintain an accommodative stance of monetary policy until these outcomes are achieved. The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and expects it will be appropriate to maintain this target range until labor market conditions have reached levels consistent with the Committee's assessments of maximum employment and inflation has risen to 2 percent and is on track to moderately exceed 2 percent for some time. In addition, the Federal Reserve will continue to increase its holdings of Treasury securities by at least $80 billion per month and of agency mortgage"
+  ],
+  [
+   -1,
+   "-"
+  ],
+  [
+   1,
+   "‑"
+  ],
+  [
+   0,
+   "backed securities by at least $40 billion per month until substantial further progress has been made toward the Committee's maximum employment and price stability goals. These asset purchases help foster smooth market functioning and accommodative financial conditions, thereby supporting the flow of credit to households and businesses.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on public health, labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20201216",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20210127.htm",
+  "words": 12579,
+  "tone": -0.618,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

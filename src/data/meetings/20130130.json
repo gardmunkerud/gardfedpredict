@@ -1,0 +1,271 @@
+{
+ "id": "20130130",
+ "date": "2013-01-30",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20130130a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Esther L. George, who was concerned that the continued high level of monetary accommodation increased the risks of future economic and financial imbalances and, over time, could cause an increase in long-term inflation expectations.",
+ "changeBps": 0,
+ "tone": -0.714,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.714,
+  "hawkish": 0,
+  "dovish": 10,
+  "topHawkish": [],
+  "topDovish": [
+   "accommodative",
+   "accommodation",
+   "downside risks",
+   "below its 2 percent",
+   "purchases of treasury"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in December suggests that growth in economic activity paused in recent months, in large part because of weather-related disruptions and other transitory factors. Employment has continued to expand at a moderate pace but the unemployment rate remains elevated. Household spending and business fixed investment advanced, and the housing sector has shown further improvement. Inflation has been running somewhat below the Committee’s longer-run objective, apart from temporary variations that largely reflect fluctuations in energy prices. Longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects that, with appropriate policy accommodation, economic growth will proceed at a moderate pace and the unemployment rate will gradually decline toward levels the Committee judges consistent with its dual mandate. Although strains in global financial markets have eased somewhat, the Committee continues to see downside risks to the economic outlook. The Committee also anticipates that inflation over the medium term likely will run at or below its 2 percent objective.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at the rate most consistent with its dual mandate, the Committee will continue purchasing additional agency mortgage-backed securities at a pace of $40 billion per month and longer-term Treasury securities at a pace of $45 billion per month. The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. Taken together, these actions should maintain downward pressure on longer-term interest rates, support mortgage markets, and help to make broader financial conditions more accommodative.\nThe Committee will closely monitor incoming information on economic and financial developments in coming months. If the outlook for the labor market does not improve substantially, the Committee will continue its purchases of Treasury and agency mortgage-backed securities, and employ its other policy tools as appropriate, until such improvement is achieved in a context of price stability. In determining the size, pace, and composition of its asset purchases, the Committee will, as always, take appropriate account of the likely efficacy and costs of such purchases.\nTo support continued progress toward maximum employment and price stability, the Committee expects that a highly accommodative stance of monetary policy will remain appropriate for a considerable time after the asset purchase program ends and the economic recovery strengthens. In particular, the Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that this exceptionally low range for the federal funds rate will be appropriate at least as long as the unemployment rate remains above 6-1/2 percent, inflation between one and two years ahead is projected to be no more than a half percentage point above the Committee’s 2 percent longer-run goal, and longer-term inflation expectations continue to be well anchored. In determining how long to maintain a highly accommodative stance of monetary policy, the Committee will also consider other information, including additional measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial developments. When the Committee decides to begin to remove policy accommodation, it will take a balanced approach consistent with its longer-run goals of maximum employment and inflation of 2 percent.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "October"
+  ],
+  [
+   1,
+   "December"
+  ],
+  [
+   0,
+   " suggests that "
+  ],
+  [
+   1,
+   "growth in "
+  ],
+  [
+   0,
+   "economic activity "
+  ],
+  [
+   -1,
+   "and employment have continued to expand at a moderate pace"
+  ],
+  [
+   1,
+   "paused"
+  ],
+  [
+   0,
+   " in recent months, "
+  ],
+  [
+   -1,
+   "apart from"
+  ],
+  [
+   1,
+   "in large part because of"
+  ],
+  [
+   0,
+   " weather-related disruptions "
+  ],
+  [
+   1,
+   "and other transitory factors"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Although"
+  ],
+  [
+   1,
+   "Employment has continued to expand at a moderate pace but"
+  ],
+  [
+   0,
+   " the unemployment rate "
+  ],
+  [
+   -1,
+   "has declined somewhat since the summer, it "
+  ],
+  [
+   0,
+   "remains elevated. Household spending "
+  ],
+  [
+   -1,
+   "has continued to advance"
+  ],
+  [
+   1,
+   "and business fixed investment advanced"
+  ],
+  [
+   0,
+   ", and the housing sector has shown further "
+  ],
+  [
+   -1,
+   "signs of "
+  ],
+  [
+   0,
+   "improvement"
+  ],
+  [
+   -1,
+   ", but growth in business fixed investment has slowed"
+  ],
+  [
+   0,
+   ". Inflation has been running somewhat below the Committee’s longer-run objective, apart from temporary variations that largely reflect fluctuations in energy prices. Longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee "
+  ],
+  [
+   -1,
+   "remains concerned"
+  ],
+  [
+   1,
+   "expects"
+  ],
+  [
+   0,
+   " that, "
+  ],
+  [
+   -1,
+   "without sufficient"
+  ],
+  [
+   1,
+   "with appropriate"
+  ],
+  [
+   0,
+   " policy accommodation, economic growth "
+  ],
+  [
+   -1,
+   "might not be strong enough to generate sustained improvement in labor market conditions"
+  ],
+  [
+   1,
+   "will proceed at a moderate pace and the unemployment rate will gradually decline toward levels the Committee judges consistent with its dual mandate"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Furthermore,"
+  ],
+  [
+   1,
+   "Although"
+  ],
+  [
+   0,
+   " strains in global financial markets "
+  ],
+  [
+   -1,
+   "continue"
+  ],
+  [
+   1,
+   "have eased somewhat, the Committee continues"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "pose significant"
+  ],
+  [
+   1,
+   "see"
+  ],
+  [
+   0,
+   " downside risks to the economic outlook. The Committee also anticipates that inflation over the medium term likely will run at or below its 2 percent objective.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at the rate most consistent with its dual mandate, the Committee will continue purchasing additional agency mortgage-backed securities at a pace of $40 billion per month"
+  ],
+  [
+   -1,
+   ". The Committee also will purchase"
+  ],
+  [
+   1,
+   " and"
+  ],
+  [
+   0,
+   " longer-term Treasury securities "
+  ],
+  [
+   -1,
+   "after its program to extend the average maturity of its holdings of Treasury securities is completed "
+  ],
+  [
+   0,
+   "at "
+  ],
+  [
+   -1,
+   "the end of the year, initially at "
+  ],
+  [
+   0,
+   "a pace of $45 billion per month. The Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and"
+  ],
+  [
+   -1,
+   ", in January, will resume"
+  ],
+  [
+   1,
+   " of"
+  ],
+  [
+   0,
+   " rolling over maturing Treasury securities at auction. Taken together, these actions should maintain downward pressure on longer-term interest rates, support mortgage markets, and help to make broader financial conditions more accommodative.\nThe Committee will closely monitor incoming information on economic and financial developments in coming months. If the outlook for the labor market does not improve substantially, the Committee will continue its purchases of Treasury and agency mortgage-backed securities, and employ its other policy tools as appropriate, until such improvement is achieved in a context of price stability. In determining the size, pace, and composition of its asset purchases, the Committee will, as always, take appropriate account of the likely efficacy and costs of such purchases.\nTo support continued progress toward maximum employment and price stability, the Committee expects that a highly accommodative stance of monetary policy will remain appropriate for a considerable time after the asset purchase program ends and the economic recovery strengthens. In particular, the Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that this exceptionally low range for the federal funds rate will be appropriate at least as long as the unemployment rate remains above 6-1/2 percent, inflation between one and two years ahead is projected to be no more than a half percentage point above the Committee’s 2 percent longer-run goal, and longer-term inflation expectations continue to be well anchored. "
+  ],
+  [
+   -1,
+   "The Committee views these thresholds as consistent with its earlier date-based guidance. "
+  ],
+  [
+   0,
+   "In determining how long to maintain a highly accommodative stance of monetary policy, the Committee will also consider other information, including additional measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial developments. When the Committee decides to begin to remove policy accommodation, it will take a balanced approach consistent with its longer-run goals of maximum employment and inflation of 2 percent."
+  ],
+  [
+   -1,
+   "\nStatement Regarding Purchases of Treasury Securities and Agency Mortgage-Backed Securities"
+  ]
+ ],
+ "prevId": "20121212",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20130130.htm",
+  "words": 10920,
+  "tone": -0.778,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

@@ -1,0 +1,166 @@
+{
+ "id": "20260916",
+ "date": "2026-09-16",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+ "lo": 3.75,
+ "hi": 4,
+ "action": "hike",
+ "vote": "12–0",
+ "dissent": null,
+ "changeBps": 25,
+ "tone": 0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0.5,
+  "hawkish": 4,
+  "dovish": 0,
+  "topHawkish": [
+   "raise the target range",
+   "solid pace",
+   "robust",
+   "inflation remains elevated"
+  ],
+  "topDovish": []
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a solid pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated. Today's policy action will support a timelier return to the Committee's 2 percent goal. The Committee will deliver price stability.",
+ "diff": [
+  [
+   0,
+   "The Committee decided to "
+  ],
+  [
+   -1,
+   "maintain"
+  ],
+  [
+   1,
+   "raise"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "at 3-"
+  ],
+  [
+   1,
+   "by "
+  ],
+  [
+   0,
+   "1/"
+  ],
+  [
+   -1,
+   "2"
+  ],
+  [
+   1,
+   "4 percentage point"
+  ],
+  [
+   0,
+   " to 3-3/4 "
+  ],
+  [
+   1,
+   "to 4 "
+  ],
+  [
+   0,
+   "percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a solid pace"
+  ],
+  [
+   -1,
+   " despite elevated"
+  ],
+  [
+   1,
+   ". While"
+  ],
+  [
+   0,
+   " uncertainty "
+  ],
+  [
+   -1,
+   "that owes"
+  ],
+  [
+   1,
+   "remains elevated owing"
+  ],
+  [
+   0,
+   ", in part, to "
+  ],
+  [
+   -1,
+   "the conflict in the Middle East"
+  ],
+  [
+   1,
+   "geopolitical developments, domestic spending has been resilient"
+  ],
+  [
+   0,
+   ". Productivity growth "
+  ],
+  [
+   1,
+   "is strong, "
+  ],
+  [
+   0,
+   "and capital investment "
+  ],
+  [
+   -1,
+   "are strong"
+  ],
+  [
+   1,
+   "is robust"
+  ],
+  [
+   0,
+   ". Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated"
+  ],
+  [
+   -1,
+   " relative"
+  ],
+  [
+   1,
+   ". Today's policy action will support a timelier return"
+  ],
+  [
+   0,
+   " to the Committee's 2 percent goal"
+  ],
+  [
+   -1,
+   ", in part reflecting supply shocks that have driven price increases in certain sectors, including energy"
+  ],
+  [
+   0,
+   ". The Committee will deliver price stability."
+  ]
+ ],
+ "prevId": "20260729",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
+  "words": 5306,
+  "tone": 0.6,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

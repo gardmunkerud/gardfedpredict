@@ -1,0 +1,303 @@
+{
+ "id": "20100921",
+ "date": "2010-09-21",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20100921a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.636,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.636,
+  "hawkish": 0,
+  "dovish": 7,
+  "topHawkish": [],
+  "topDovish": [
+   "subdued",
+   "slowed",
+   "weak",
+   "exceptionally low",
+   "extended period"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in August indicates that the pace of recovery in output and employment has slowed in recent months. Household spending is increasing gradually, but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software is rising, though less rapidly than earlier in the year, while investment in nonresidential structures continues to be weak. Employers remain reluctant to add to payrolls. Housing starts are at a depressed level. Bank lending has continued to contract, but at a reduced rate in recent months. The Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, although the pace of economic recovery is likely to be modest in the near term.\nMeasures of underlying inflation are currently at levels somewhat below those the Committee judges most consistent, over the longer run, with its mandate to promote maximum employment and price stability. With substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to remain subdued for some time before rising to levels the Committee considers consistent with its mandate.\nThe Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels for the federal funds rate for an extended period. The Committee also will maintain its existing policy of reinvesting principal payments from its securities holdings.\nThe Committee will continue to monitor the economic outlook and financial developments and is prepared to provide additional accommodation if needed to support the economic recovery and to return inflation, over time, to levels consistent with its mandate.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "June"
+  ],
+  [
+   1,
+   "August"
+  ],
+  [
+   0,
+   " indicates that the pace of recovery in output and employment has slowed in recent months. Household spending is increasing gradually, but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software is rising"
+  ],
+  [
+   -1,
+   "; however"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "though less rapidly than earlier in the year, while "
+  ],
+  [
+   0,
+   "investment in nonresidential structures continues to be weak"
+  ],
+  [
+   -1,
+   " and employers"
+  ],
+  [
+   1,
+   ". Employers"
+  ],
+  [
+   0,
+   " remain reluctant to add to payrolls. Housing starts "
+  ],
+  [
+   -1,
+   "remain"
+  ],
+  [
+   1,
+   "are"
+  ],
+  [
+   0,
+   " at a depressed level. Bank lending has continued to contract"
+  ],
+  [
+   -1,
+   ". Nonetheless"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "the"
+  ],
+  [
+   1,
+   "but at a reduced rate in recent months. The"
+  ],
+  [
+   0,
+   " Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, although the pace of economic recovery is likely to be "
+  ],
+  [
+   -1,
+   "more "
+  ],
+  [
+   0,
+   "modest in the near term"
+  ],
+  [
+   -1,
+   " than had been anticipated"
+  ],
+  [
+   0,
+   ".\nMeasures of underlying inflation "
+  ],
+  [
+   -1,
+   "have trended lower in recent quarters and"
+  ],
+  [
+   1,
+   "are currently at levels somewhat below those the Committee judges most consistent"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "over the longer run, "
+  ],
+  [
+   0,
+   "with "
+  ],
+  [
+   1,
+   "its mandate to promote maximum employment and price stability. With "
+  ],
+  [
+   0,
+   "substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to "
+  ],
+  [
+   -1,
+   "be"
+  ],
+  [
+   1,
+   "remain"
+  ],
+  [
+   0,
+   " subdued for some time "
+  ],
+  [
+   1,
+   "before rising to levels the Committee considers consistent with its mandate"
+  ],
+  [
+   0,
+   ".\nThe Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels "
+  ],
+  [
+   -1,
+   "of"
+  ],
+  [
+   1,
+   "for"
+  ],
+  [
+   0,
+   " the federal funds rate for an extended period."
+  ],
+  [
+   -1,
+   "\nTo help support the economic recovery in a context of price stability, the"
+  ],
+  [
+   1,
+   " The"
+  ],
+  [
+   0,
+   " Committee "
+  ],
+  [
+   1,
+   "also "
+  ],
+  [
+   0,
+   "will "
+  ],
+  [
+   -1,
+   "keep constant the Federal Reserve's holdings"
+  ],
+  [
+   1,
+   "maintain its existing policy"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "securities at their current level by "
+  ],
+  [
+   0,
+   "reinvesting principal payments from "
+  ],
+  [
+   -1,
+   "agency debt and agency mortgage-backed"
+  ],
+  [
+   1,
+   "its"
+  ],
+  [
+   0,
+   " securities "
+  ],
+  [
+   -1,
+   "in longer-term Treasury securities. 1 The Committee will continue to roll over the Federal Reserve's "
+  ],
+  [
+   0,
+   "holdings"
+  ],
+  [
+   -1,
+   " of Treasury securities as they mature"
+  ],
+  [
+   0,
+   ".\nThe Committee will continue to monitor the economic outlook and financial developments and "
+  ],
+  [
+   -1,
+   "will employ its policy tools as necessary"
+  ],
+  [
+   1,
+   "is prepared"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "promote"
+  ],
+  [
+   1,
+   "provide additional accommodation if needed to support the"
+  ],
+  [
+   0,
+   " economic recovery and "
+  ],
+  [
+   -1,
+   "price stability.\n1. The Open Market Desk will issue a technical note shortly after the statement providing operational details on how it will carry out these transactions. Return "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "text"
+  ],
+  [
+   1,
+   "return inflation, over time, to levels consistent with its mandate."
+  ]
+ ],
+ "prevId": "20100810",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20100921.htm",
+  "words": 6084,
+  "tone": -0.686,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

@@ -1,0 +1,328 @@
+{
+ "id": "20150429",
+ "date": "2015-04-29",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20150429a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.455,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.455,
+  "hawkish": 1,
+  "dovish": 6,
+  "topHawkish": [
+   "raise the target range"
+  ],
+  "topDovish": [
+   "slowed",
+   "accommodation",
+   "moderated",
+   "accommodative"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in March suggests that economic growth slowed during the winter months, in part reflecting transitory factors. The pace of job gains moderated, and the unemployment rate remained steady. A range of labor market indicators suggests that underutilization of labor resources was little changed. Growth in household spending declined; households' real incomes rose strongly, partly reflecting earlier declines in energy prices, and consumer sentiment remains high. Business fixed investment softened, the recovery in the housing sector remained slow, and exports declined. Inflation continued to run below the Committee's longer-run objective, partly reflecting earlier declines in energy prices and decreasing prices of non-energy imports. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. Although growth in output and employment slowed during the first quarter, the Committee continues to expect that, with appropriate policy accommodation, economic activity will expand at a moderate pace, with labor market indicators continuing to move toward levels the Committee judges consistent with its dual mandate. The Committee continues to see the risks to the outlook for economic activity and the labor market as nearly balanced. Inflation is anticipated to remain near its recent low level in the near term, but the Committee expects inflation to rise gradually toward 2 percent over the medium term as the labor market improves further and the transitory effects of declines in energy and import prices dissipate. The Committee continues to monitor inflation developments closely.\nTo support continued progress toward maximum employment and price stability, the Committee today reaffirmed its view that the current 0 to 1/4 percent target range for the federal funds rate remains appropriate. In determining how long to maintain this target range, the Committee will assess progress--both realized and expected--toward its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. The Committee anticipates that it will be appropriate to raise the target range for the federal funds rate when it has seen further improvement in the labor market and is reasonably confident that inflation will move back to its 2 percent objective over the medium term.\nThe Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.\nWhen the Committee decides to begin to remove policy accommodation, it will take a balanced approach consistent with its longer-run goals of maximum employment and inflation of 2 percent. The Committee currently anticipates that, even after employment and inflation are near mandate-consistent levels, economic conditions may, for some time, warrant keeping the target federal funds rate below levels the Committee views as normal in the longer run.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "January"
+  ],
+  [
+   1,
+   "March"
+  ],
+  [
+   0,
+   " suggests that economic growth "
+  ],
+  [
+   -1,
+   "has moderated somewhat. Labor market conditions have improved further"
+  ],
+  [
+   1,
+   "slowed during the winter months"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "with strong"
+  ],
+  [
+   1,
+   "in part reflecting transitory factors. The pace of"
+  ],
+  [
+   0,
+   " job gains "
+  ],
+  [
+   1,
+   "moderated, "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "a lower"
+  ],
+  [
+   1,
+   "the"
+  ],
+  [
+   0,
+   " unemployment rate "
+  ],
+  [
+   1,
+   "remained steady"
+  ],
+  [
+   0,
+   ". A range of labor market indicators suggests that underutilization of labor resources "
+  ],
+  [
+   -1,
+   "continues to diminish"
+  ],
+  [
+   1,
+   "was little changed"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Household"
+  ],
+  [
+   1,
+   "Growth in household"
+  ],
+  [
+   0,
+   " spending "
+  ],
+  [
+   -1,
+   "is rising moderately"
+  ],
+  [
+   1,
+   "declined"
+  ],
+  [
+   0,
+   "; "
+  ],
+  [
+   1,
+   "households' real incomes rose strongly, partly reflecting earlier "
+  ],
+  [
+   0,
+   "declines in energy prices"
+  ],
+  [
+   -1,
+   " have boosted household purchasing power"
+  ],
+  [
+   1,
+   ", and consumer sentiment remains high"
+  ],
+  [
+   0,
+   ". Business fixed investment "
+  ],
+  [
+   -1,
+   "is advancing"
+  ],
+  [
+   1,
+   "softened"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "while "
+  ],
+  [
+   0,
+   "the recovery in the housing sector "
+  ],
+  [
+   -1,
+   "remains"
+  ],
+  [
+   1,
+   "remained"
+  ],
+  [
+   0,
+   " slow"
+  ],
+  [
+   1,
+   ", "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "export growth has weakened"
+  ],
+  [
+   1,
+   "exports declined"
+  ],
+  [
+   0,
+   ". Inflation "
+  ],
+  [
+   -1,
+   "has declined further"
+  ],
+  [
+   1,
+   "continued to run"
+  ],
+  [
+   0,
+   " below the Committee's longer-run objective, "
+  ],
+  [
+   -1,
+   "largely"
+  ],
+  [
+   1,
+   "partly"
+  ],
+  [
+   0,
+   " reflecting "
+  ],
+  [
+   1,
+   "earlier "
+  ],
+  [
+   0,
+   "declines in energy prices "
+  ],
+  [
+   1,
+   "and decreasing prices of non-energy imports"
+  ],
+  [
+   0,
+   ". Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. "
+  ],
+  [
+   -1,
+   "The"
+  ],
+  [
+   1,
+   "Although growth in output and employment slowed during the first quarter, the"
+  ],
+  [
+   0,
+   " Committee "
+  ],
+  [
+   -1,
+   "expects"
+  ],
+  [
+   1,
+   "continues to expect"
+  ],
+  [
+   0,
+   " that, with appropriate policy accommodation, economic activity will expand at a moderate pace, with labor market indicators continuing to move toward levels the Committee judges consistent with its dual mandate. The Committee continues to see the risks to the outlook for economic activity and the labor market as nearly balanced. Inflation is anticipated to remain near its recent low level in the near term, but the Committee expects inflation to rise gradually toward 2 percent over the medium term as the labor market improves further and the transitory effects of "
+  ],
+  [
+   -1,
+   "energy price "
+  ],
+  [
+   0,
+   "declines "
+  ],
+  [
+   1,
+   "in energy "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "other factors"
+  ],
+  [
+   1,
+   "import prices"
+  ],
+  [
+   0,
+   " dissipate. The Committee continues to monitor inflation developments closely.\nTo support continued progress toward maximum employment and price stability, the Committee today reaffirmed its view that the current 0 to 1/4 percent target range for the federal funds rate remains appropriate. In determining how long to maintain this target range, the Committee will assess progress--both realized and expected--toward its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. "
+  ],
+  [
+   -1,
+   "Consistent with its previous statement, the Committee judges that an increase in the target range for the federal funds rate remains unlikely at the April FOMC meeting. "
+  ],
+  [
+   0,
+   "The Committee anticipates that it will be appropriate to raise the target range for the federal funds rate when it has seen further improvement in the labor market and is reasonably confident that inflation will move back to its 2 percent objective over the medium term."
+  ],
+  [
+   -1,
+   " This change in the forward guidance does not indicate that the Committee has decided on the timing of the initial increase in the target range."
+  ],
+  [
+   0,
+   "\nThe Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.\nWhen the Committee decides to begin to remove policy accommodation, it will take a balanced approach consistent with its longer-run goals of maximum employment and inflation of 2 percent. The Committee currently anticipates that, even after employment and inflation are near mandate-consistent levels, economic conditions may, for some time, warrant keeping the target federal funds rate below levels the Committee views as normal in the longer run."
+  ]
+ ],
+ "prevId": "20150318",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20150429.htm",
+  "words": 7537,
+  "tone": -0.226,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

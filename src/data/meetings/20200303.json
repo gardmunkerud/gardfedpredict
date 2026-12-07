@@ -1,0 +1,333 @@
+{
+ "id": "20200303",
+ "date": "2020-03-03",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+ "lo": 1,
+ "hi": 1.25,
+ "action": "cut",
+ "vote": null,
+ "dissent": null,
+ "changeBps": -50,
+ "tone": -0.333,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.333,
+  "hawkish": 0,
+  "dovish": 2,
+  "topHawkish": [],
+  "topDovish": [
+   "lower the target range",
+   "support the economy"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The fundamentals of the U.S. economy remain strong. However, the coronavirus poses evolving risks to economic activity. In light of these risks and in support of achieving its maximum employment and price stability goals, the Federal Open Market Committee decided today to lower the target range for the federal funds rate by 1/2 percentage point, to 1 to 1‑1/4 percent. The Committee is closely monitoring developments and their implications for the economic outlook and will use its tools and act as appropriate to support the economy.",
+ "diff": [
+  [
+   -1,
+   "Information received since"
+  ],
+  [
+   1,
+   "The fundamentals of"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "Federal Open Market Committee met in December indicates that the labor market remains strong and that economic activity has been rising at a moderate rate"
+  ],
+  [
+   1,
+   "U"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " Job gains have been solid, on average, in recent months, and the unemployment rate has remained low"
+  ],
+  [
+   1,
+   "S"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Although household spending has been rising at a moderate pace, business fixed investment and exports"
+  ],
+  [
+   1,
+   "economy"
+  ],
+  [
+   0,
+   " remain "
+  ],
+  [
+   -1,
+   "weak"
+  ],
+  [
+   1,
+   "strong"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "On a 12‑month basis"
+  ],
+  [
+   1,
+   "However"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "overall inflation and inflation for items other than food and energy are running below 2 percent"
+  ],
+  [
+   1,
+   "the coronavirus poses evolving risks to economic activity"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Market-based measures"
+  ],
+  [
+   1,
+   "In light"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "inflation compensation remain low; survey-based measures"
+  ],
+  [
+   1,
+   "these risks and in support"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "longer-term inflation expectations are little changed.\nConsistent with"
+  ],
+  [
+   1,
+   "achieving"
+  ],
+  [
+   0,
+   " its "
+  ],
+  [
+   -1,
+   "statutory mandate, the Committee seeks to foster "
+  ],
+  [
+   0,
+   "maximum employment and price stability"
+  ],
+  [
+   -1,
+   ". The"
+  ],
+  [
+   1,
+   " goals, the Federal Open Market"
+  ],
+  [
+   0,
+   " Committee decided "
+  ],
+  [
+   1,
+   "today "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "maintain"
+  ],
+  [
+   1,
+   "lower"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "at"
+  ],
+  [
+   1,
+   "by"
+  ],
+  [
+   0,
+   " 1"
+  ],
+  [
+   -1,
+   "‑1"
+  ],
+  [
+   0,
+   "/2 "
+  ],
+  [
+   1,
+   "percentage point, "
+  ],
+  [
+   0,
+   "to 1"
+  ],
+  [
+   -1,
+   "-3"
+  ],
+  [
+   1,
+   " to 1‑1"
+  ],
+  [
+   0,
+   "/4 percent. The Committee "
+  ],
+  [
+   -1,
+   "judges that the current stance of monetary policy "
+  ],
+  [
+   0,
+   "is "
+  ],
+  [
+   -1,
+   "appropriate to support sustained expansion of economic activity, strong labor market conditions,"
+  ],
+  [
+   1,
+   "closely monitoring developments"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "inflation returning to the Committee's symmetric 2 percent objective. The Committee will continue to monitor the"
+  ],
+  [
+   1,
+   "their"
+  ],
+  [
+   0,
+   " implications "
+  ],
+  [
+   -1,
+   "of incoming information "
+  ],
+  [
+   0,
+   "for the economic outlook"
+  ],
+  [
+   -1,
+   ", including global developments"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "muted inflation pressures,"
+  ],
+  [
+   1,
+   "will use its tools and act"
+  ],
+  [
+   0,
+   " as "
+  ],
+  [
+   -1,
+   "it assesses the "
+  ],
+  [
+   0,
+   "appropriate "
+  ],
+  [
+   -1,
+   "path of the target range for the federal funds rate.\nIn determining the timing and size of future adjustments "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   1,
+   "support "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective"
+  ],
+  [
+   1,
+   "economy"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments."
+  ]
+ ],
+ "prevId": "20200129",
+ "minutes": null,
+ "sep": false
+}

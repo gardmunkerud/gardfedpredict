@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# FedPredict pipeline cache (rebuilt by scripts/fetch-fed.mjs)
+/data/raw/
+/data/*.log

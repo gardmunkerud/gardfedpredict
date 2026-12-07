@@ -1,0 +1,162 @@
+{
+ "id": "20101214",
+ "date": "2010-12-14",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20101214a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.5,
+  "hawkish": 0,
+  "dovish": 4,
+  "topHawkish": [],
+  "topDovish": [
+   "weak",
+   "subdued",
+   "exceptionally low",
+   "extended period"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in November confirms that the economic recovery is continuing, though at a rate that has been insufficient to bring down unemployment. Household spending is increasing at a moderate pace, but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software is rising, though less rapidly than earlier in the year, while investment in nonresidential structures continues to be weak. Employers remain reluctant to add to payrolls. The housing sector continues to be depressed. Longer-term inflation expectations have remained stable, but measures of underlying inflation have continued to trend downward.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. Currently, the unemployment rate is elevated, and measures of underlying inflation are somewhat low, relative to levels that the Committee judges to be consistent, over the longer run, with its dual mandate. Although the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, progress toward its objectives has been disappointingly slow.\nTo promote a stronger pace of economic recovery and to help ensure that inflation, over time, is at levels consistent with its mandate, the Committee decided today to continue expanding its holdings of securities as announced in November. The Committee will maintain its existing policy of reinvesting principal payments from its securities holdings. In addition, the Committee intends to purchase $600 billion of longer-term Treasury securities by the end of the second quarter of 2011, a pace of about $75 billion per month. The Committee will regularly review the pace of its securities purchases and the overall size of the asset-purchase program in light of incoming information and will adjust the program as needed to best foster maximum employment and price stability.\nThe Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels for the federal funds rate for an extended period.\nThe Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to support the economic recovery and to help ensure that inflation, over time, is at levels consistent with its mandate.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "September"
+  ],
+  [
+   1,
+   "November"
+  ],
+  [
+   0,
+   " confirms that the "
+  ],
+  [
+   -1,
+   "pace of"
+  ],
+  [
+   1,
+   "economic"
+  ],
+  [
+   0,
+   " recovery "
+  ],
+  [
+   -1,
+   "in output and employment continues"
+  ],
+  [
+   1,
+   "is continuing, though at a rate that has been insufficient"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "be slow"
+  ],
+  [
+   1,
+   "bring down unemployment"
+  ],
+  [
+   0,
+   ". Household spending is increasing "
+  ],
+  [
+   -1,
+   "gradually"
+  ],
+  [
+   1,
+   "at a moderate pace"
+  ],
+  [
+   0,
+   ", but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software is rising, though less rapidly than earlier in the year, while investment in nonresidential structures continues to be weak. Employers remain reluctant to add to payrolls. "
+  ],
+  [
+   -1,
+   "Housing starts continue"
+  ],
+  [
+   1,
+   "The housing sector continues"
+  ],
+  [
+   0,
+   " to be depressed. Longer-term inflation expectations have remained stable, but measures of underlying inflation have "
+  ],
+  [
+   -1,
+   "trended lower in recent quarters"
+  ],
+  [
+   1,
+   "continued to trend downward"
+  ],
+  [
+   0,
+   ".\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. Currently, the unemployment rate is elevated, and measures of underlying inflation are somewhat low, relative to levels that the Committee judges to be consistent, over the longer run, with its dual mandate. Although the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, progress toward its objectives has been disappointingly slow.\nTo promote a stronger pace of economic recovery and to help ensure that inflation, over time, is at levels consistent with its mandate, the Committee decided today to "
+  ],
+  [
+   -1,
+   "expand"
+  ],
+  [
+   1,
+   "continue expanding"
+  ],
+  [
+   0,
+   " its holdings of securities "
+  ],
+  [
+   1,
+   "as announced in November"
+  ],
+  [
+   0,
+   ". The Committee will maintain its existing policy of reinvesting principal payments from its securities holdings. In addition, the Committee intends to purchase "
+  ],
+  [
+   -1,
+   "a further "
+  ],
+  [
+   0,
+   "$600 billion of longer-term Treasury securities by the end of the second quarter of 2011, a pace of about $75 billion per month. The Committee will regularly review the pace of its securities purchases and the overall size of the asset-purchase program in light of incoming information and will adjust the program as needed to best foster maximum employment and price stability.\nThe Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels for the federal funds rate for an extended period.\nThe Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to support the economic recovery and to help ensure that inflation, over time, is at levels consistent with its mandate."
+  ],
+  [
+   -1,
+   "\nStatement from Federal Reserve Bank of New York"
+  ]
+ ],
+ "prevId": "20101103",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20101214.htm",
+  "words": 6717,
+  "tone": -0.641,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

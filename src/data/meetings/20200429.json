@@ -1,0 +1,479 @@
+{
+ "id": "20200429",
+ "date": "2020-04-29",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.2,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.2,
+  "hawkish": 0,
+  "dovish": 1,
+  "topHawkish": [],
+  "topDovish": [
+   "support the economy"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe coronavirus outbreak is causing tremendous human and economic hardship across the United States and around the world. The virus and the measures taken to protect public health are inducing sharp declines in economic activity and a surge in job losses. Weaker demand and significantly lower oil prices are holding down consumer price inflation. The disruptions to economic activity here and abroad have significantly affected financial conditions and have impaired the flow of credit to U.S. households and businesses.\nThe ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain the target range for the federal funds rate at 0 to 1/4 percent. The Committee expects to maintain this target range until it is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals.\nThe Committee will continue to monitor the implications of incoming information for the economic outlook, including information related to public health, as well as global developments and muted inflation pressures, and will use its tools and act as appropriate to support the economy. In determining the timing and size of future adjustments to the stance of monetary policy, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.\nTo support the flow of credit to households and businesses, the Federal Reserve will continue to purchase Treasury securities and agency residential and commercial mortgage-backed securities in the amounts needed to support smooth market functioning, thereby fostering effective transmission of monetary policy to broader financial conditions. In addition, the Open Market Desk will continue to offer large-scale overnight and term repurchase agreement operations. The Committee will closely monitor market conditions and is prepared to adjust its plans as appropriate.",
+ "diff": [
+  [
+   0,
+   "The "
+  ],
+  [
+   -1,
+   "coronavirus outbreak has harmed communities and disrupted economic activity in many countries, including"
+  ],
+  [
+   1,
+   "Federal Reserve is committed to using its full range of tools to support"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "United States. Global financial conditions have also been significantly affected. Available economic data show that the "
+  ],
+  [
+   0,
+   "U.S. economy "
+  ],
+  [
+   -1,
+   "came into"
+  ],
+  [
+   1,
+   "in"
+  ],
+  [
+   0,
+   " this challenging "
+  ],
+  [
+   -1,
+   "period on a strong footing"
+  ],
+  [
+   1,
+   "time, thereby promoting its maximum employment and price stability goals"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " Information received since"
+  ],
+  [
+   1,
+   "\nThe coronavirus outbreak is causing tremendous human and economic hardship across"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "Federal Open Market Committee met in January indicates that"
+  ],
+  [
+   1,
+   "United States and around"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "labor market remained strong through February"
+  ],
+  [
+   1,
+   "world. The virus"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   1,
+   "the measures taken to protect public health are inducing sharp declines in "
+  ],
+  [
+   0,
+   "economic activity "
+  ],
+  [
+   -1,
+   "rose at"
+  ],
+  [
+   1,
+   "and"
+  ],
+  [
+   0,
+   " a "
+  ],
+  [
+   -1,
+   "moderate rate. Job gains have been solid, on average,"
+  ],
+  [
+   1,
+   "surge"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   -1,
+   "recent months, and the unemployment rate has remained low"
+  ],
+  [
+   1,
+   "job losses"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Although household spending rose at a moderate pace, business fixed investment"
+  ],
+  [
+   1,
+   "Weaker demand"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "exports remained weak. More recently, the energy sector has come under stress. On a 12‑month basis, overall"
+  ],
+  [
+   1,
+   "significantly lower oil prices are holding down consumer price"
+  ],
+  [
+   0,
+   " inflation"
+  ],
+  [
+   1,
+   ". The disruptions to economic activity here "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "inflation for items other than food"
+  ],
+  [
+   1,
+   "abroad have significantly affected financial conditions"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "energy are running below 2 percent. Market-based measures of inflation compensation "
+  ],
+  [
+   0,
+   "have "
+  ],
+  [
+   -1,
+   "declined; survey-based measures of longer-term inflation expectations are little changed.\nConsistent with its statutory mandate,"
+  ],
+  [
+   1,
+   "impaired"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "Committee seeks"
+  ],
+  [
+   1,
+   "flow of credit"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "foster maximum employment"
+  ],
+  [
+   1,
+   "U.S. households"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "price stability"
+  ],
+  [
+   1,
+   "businesses"
+  ],
+  [
+   0,
+   ".\nThe "
+  ],
+  [
+   -1,
+   "effects of the coronavirus"
+  ],
+  [
+   1,
+   "ongoing public health crisis"
+  ],
+  [
+   0,
+   " will weigh "
+  ],
+  [
+   1,
+   "heavily "
+  ],
+  [
+   0,
+   "on economic activity"
+  ],
+  [
+   1,
+   ", employment, and inflation "
+  ],
+  [
+   0,
+   "in the near term"
+  ],
+  [
+   1,
+   ", "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "pose"
+  ],
+  [
+   1,
+   "poses considerable"
+  ],
+  [
+   0,
+   " risks to the economic outlook "
+  ],
+  [
+   1,
+   "over the medium term"
+  ],
+  [
+   0,
+   ". In light of these developments, the Committee decided to "
+  ],
+  [
+   -1,
+   "lower"
+  ],
+  [
+   1,
+   "maintain"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "to"
+  ],
+  [
+   1,
+   "at"
+  ],
+  [
+   0,
+   " 0 to 1/4 percent. The Committee expects to maintain this target range until it is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals."
+  ],
+  [
+   -1,
+   " This action will help support economic activity, strong labor market conditions, and inflation returning to the Committee's symmetric 2 percent objective."
+  ],
+  [
+   0,
+   "\nThe Committee will continue to monitor the implications of incoming information for the economic outlook, including information related to public health, as well as global developments and muted inflation pressures, and will use its tools and act as appropriate to support the economy. In determining the timing and size of future adjustments to the stance of monetary policy, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.\n"
+  ],
+  [
+   -1,
+   "The Federal Reserve is prepared to use its full range of tools to support the flow of credit to households and businesses and thereby promote its maximum employment and price stability goals. "
+  ],
+  [
+   0,
+   "To support the "
+  ],
+  [
+   -1,
+   "smooth functioning of markets for Treasury securities and agency mortgage-backed securities that are central to the "
+  ],
+  [
+   0,
+   "flow of credit to households and businesses, "
+  ],
+  [
+   -1,
+   "over coming months "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "Committee"
+  ],
+  [
+   1,
+   "Federal Reserve"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "increase its holdings of"
+  ],
+  [
+   1,
+   "continue to purchase"
+  ],
+  [
+   0,
+   " Treasury securities "
+  ],
+  [
+   -1,
+   "by at least $500 billion "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "its holdings of "
+  ],
+  [
+   0,
+   "agency "
+  ],
+  [
+   -1,
+   "mortgage-backed securities by at least $200 billion. The Committee will also reinvest all principal payments from the Federal Reserve's holdings of agency debt"
+  ],
+  [
+   1,
+   "residential"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "agency"
+  ],
+  [
+   1,
+   "commercial"
+  ],
+  [
+   0,
+   " mortgage-backed securities in "
+  ],
+  [
+   -1,
+   "agency mortgage-backed securities"
+  ],
+  [
+   1,
+   "the amounts needed to support smooth market functioning, thereby fostering effective transmission of monetary policy to broader financial conditions"
+  ],
+  [
+   0,
+   ". In addition, the Open Market Desk "
+  ],
+  [
+   -1,
+   "has recently expanded its"
+  ],
+  [
+   1,
+   "will continue to offer large-scale"
+  ],
+  [
+   0,
+   " overnight and term repurchase agreement operations. The Committee will "
+  ],
+  [
+   -1,
+   "continue to "
+  ],
+  [
+   0,
+   "closely monitor market conditions and is prepared to adjust its plans as appropriate."
+  ],
+  [
+   -1,
+   "\nIn a related set of actions to support the credit needs of households and businesses, the Federal Reserve announced measures related to the discount window, intraday credit, bank capital and liquidity buffers, reserve requirements, and—in coordination with other central banks—the U.S. dollar liquidity swap line arrangements. More information can be found on the Federal Reserve Board's website ."
+  ]
+ ],
+ "prevId": "20200315",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20200429.htm",
+  "words": 9294,
+  "tone": -0.5,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

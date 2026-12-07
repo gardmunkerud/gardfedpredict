@@ -1,0 +1,241 @@
+{
+ "id": "20240918",
+ "date": "2024-09-18",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+ "lo": 4.75,
+ "hi": 5,
+ "action": "cut",
+ "vote": null,
+ "dissent": "Michelle W. Bowman, who preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+ "changeBps": -50,
+ "tone": -0.2,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.2,
+  "hawkish": 2,
+  "dovish": 4,
+  "topHawkish": [
+   "solid pace",
+   "reducing its holdings"
+  ],
+  "topDovish": [
+   "job gains have slowed",
+   "unemployment rate has moved up",
+   "greater confidence",
+   "lower the target range"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Recent indicators suggest that economic activity has continued to expand at a solid pace. Job gains have slowed, and the unemployment rate has moved up but remains low. Inflation has made further progress toward the Committee's 2 percent objective but remains somewhat elevated.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. The Committee has gained greater confidence that inflation is moving sustainably toward 2 percent, and judges that the risks to achieving its employment and inflation goals are roughly in balance. The economic outlook is uncertain, and the Committee is attentive to the risks to both sides of its dual mandate.\nIn light of the progress on inflation and the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/2 percentage point to 4-3/4 to 5 percent. In considering additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage‑backed securities. The Committee is strongly committed to supporting maximum employment and returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "Recent indicators suggest that economic activity has continued to expand at a solid pace. Job gains have "
+  ],
+  [
+   -1,
+   "moderated"
+  ],
+  [
+   1,
+   "slowed"
+  ],
+  [
+   0,
+   ", and the unemployment rate has moved up but remains low. Inflation has "
+  ],
+  [
+   -1,
+   "eased over the past year but remains somewhat elevated. In recent months, there has been some"
+  ],
+  [
+   1,
+   "made"
+  ],
+  [
+   0,
+   " further progress toward the Committee's 2 percent "
+  ],
+  [
+   -1,
+   "inflation "
+  ],
+  [
+   0,
+   "objective "
+  ],
+  [
+   1,
+   "but remains somewhat elevated"
+  ],
+  [
+   0,
+   ".\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. The Committee "
+  ],
+  [
+   1,
+   "has gained greater confidence that inflation is moving sustainably toward 2 percent, and "
+  ],
+  [
+   0,
+   "judges that the risks to achieving its employment and inflation goals "
+  ],
+  [
+   -1,
+   "continue to move into better"
+  ],
+  [
+   1,
+   "are roughly in"
+  ],
+  [
+   0,
+   " balance. The economic outlook is uncertain, and the Committee is attentive to the risks to both sides of its dual mandate.\nIn "
+  ],
+  [
+   -1,
+   "support"
+  ],
+  [
+   1,
+   "light"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "its goals"
+  ],
+  [
+   1,
+   "the progress on inflation and the balance of risks"
+  ],
+  [
+   0,
+   ", the Committee decided to "
+  ],
+  [
+   -1,
+   "maintain"
+  ],
+  [
+   1,
+   "lower"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "at 5-"
+  ],
+  [
+   1,
+   "by "
+  ],
+  [
+   0,
+   "1/"
+  ],
+  [
+   -1,
+   "4"
+  ],
+  [
+   1,
+   "2 percentage point"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "5"
+  ],
+  [
+   1,
+   "4"
+  ],
+  [
+   0,
+   "-"
+  ],
+  [
+   -1,
+   "1"
+  ],
+  [
+   1,
+   "3"
+  ],
+  [
+   0,
+   "/"
+  ],
+  [
+   -1,
+   "2"
+  ],
+  [
+   1,
+   "4 to 5"
+  ],
+  [
+   0,
+   " percent. In considering "
+  ],
+  [
+   -1,
+   "any"
+  ],
+  [
+   1,
+   "additional"
+  ],
+  [
+   0,
+   " adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee "
+  ],
+  [
+   -1,
+   "does not expect it "
+  ],
+  [
+   0,
+   "will "
+  ],
+  [
+   -1,
+   "be appropriate to reduce the target range until it has gained greater confidence that inflation is moving sustainably toward 2 percent. In addition, the Committee will "
+  ],
+  [
+   0,
+   "continue reducing its holdings of Treasury securities and agency debt and agency mortgage‑backed securities. The Committee is strongly committed to "
+  ],
+  [
+   1,
+   "supporting maximum employment and "
+  ],
+  [
+   0,
+   "returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20240731",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20240918.htm",
+  "words": 6727,
+  "tone": -0.355,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

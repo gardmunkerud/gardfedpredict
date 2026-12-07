@@ -6,12 +6,21 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "data:fed": "node scripts/fetch-fed.mjs",
+    "data:market": "node scripts/fetch-market.mjs",
+    "data:analyze": "node scripts/analyze.mjs",
+    "data:build": "node scripts/build-data.mjs",
+    "refresh": "node scripts/fetch-fed.mjs && node scripts/fetch-market.mjs && node scripts/build-data.mjs"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "diff": "^9.0.0",
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

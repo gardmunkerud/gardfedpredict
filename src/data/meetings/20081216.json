@@ -1,0 +1,477 @@
+{
+ "id": "20081216",
+ "date": "2008-12-16",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20081216b.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "cut",
+ "vote": null,
+ "dissent": null,
+ "changeBps": -75,
+ "tone": -0.429,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.429,
+  "hawkish": 0,
+  "dovish": 3,
+  "topHawkish": [],
+  "topDovish": [
+   "weakened",
+   "weak",
+   "exceptionally low"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Open Market Committee decided today to establish a target range for the federal funds rate of 0 to 1/4 percent.\nSince the Committee's last meeting, labor market conditions have deteriorated, and the available data indicate that consumer spending, business investment, and industrial production have declined. Financial markets remain quite strained and credit conditions tight. Overall, the outlook for economic activity has weakened further.\nMeanwhile, inflationary pressures have diminished appreciably. In light of the declines in the prices of energy and other commodities and the weaker prospects for economic activity, the Committee expects inflation to moderate further in coming quarters.\nThe Federal Reserve will employ all available tools to promote the resumption of sustainable economic growth and to preserve price stability. In particular, the Committee anticipates that weak economic conditions are likely to warrant exceptionally low levels of the federal funds rate for some time.\nThe focus of the Committee's policy going forward will be to support the functioning of financial markets and stimulate the economy through open market operations and other measures that sustain the size of the Federal Reserve's balance sheet at a high level. As previously announced, over the next few quarters the Federal Reserve will purchase large quantities of agency debt and mortgage-backed securities to provide support to the mortgage and housing markets, and it stands ready to expand its purchases of agency debt and mortgage-backed securities as conditions warrant. The Committee is also evaluating the potential benefits of purchasing longer-term Treasury securities. Early next year, the Federal Reserve will also implement the Term Asset-Backed Securities Loan Facility to facilitate the extension of credit to households and small businesses. The Federal Reserve will continue to consider ways of using its balance sheet to further support credit markets and economic activity.\nIn a related action, the Board of Governors unanimously approved a 75-basis-point decrease in the discount rate to 1/2 percent. In taking this action, the Board approved the requests submitted by the Boards of Directors of the Federal Reserve Banks of New York, Cleveland, Richmond, Atlanta, Minneapolis, and San Francisco. The Board also established interest rates on required and excess reserve balances of 1/4 percent.",
+ "diff": [
+  [
+   0,
+   "The Federal Open Market Committee decided today to "
+  ],
+  [
+   -1,
+   "lower its"
+  ],
+  [
+   1,
+   "establish a"
+  ],
+  [
+   0,
+   " target "
+  ],
+  [
+   1,
+   "range "
+  ],
+  [
+   0,
+   "for the federal funds rate "
+  ],
+  [
+   -1,
+   "50 basis points"
+  ],
+  [
+   1,
+   "of 0"
+  ],
+  [
+   0,
+   " to 1"
+  ],
+  [
+   1,
+   "/4 "
+  ],
+  [
+   0,
+   "percent.\n"
+  ],
+  [
+   -1,
+   "The pace of economic activity appears to"
+  ],
+  [
+   1,
+   "Since the Committee's last meeting, labor market conditions"
+  ],
+  [
+   0,
+   " have "
+  ],
+  [
+   -1,
+   "slowed markedly"
+  ],
+  [
+   1,
+   "deteriorated"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "owing importantly to a decline in"
+  ],
+  [
+   1,
+   "and the available data indicate that"
+  ],
+  [
+   0,
+   " consumer "
+  ],
+  [
+   -1,
+   "expenditures. Business equipment "
+  ],
+  [
+   0,
+   "spending"
+  ],
+  [
+   1,
+   ", business investment, "
+  ],
+  [
+   0,
+   "and industrial production have "
+  ],
+  [
+   -1,
+   "weakened in recent months,"
+  ],
+  [
+   1,
+   "declined. Financial markets remain quite strained"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "slowing economic activity in many foreign economies is damping the prospects for U"
+  ],
+  [
+   1,
+   "credit conditions tight"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   "S. exports. Moreover"
+  ],
+  [
+   1,
+   " Overall"
+  ],
+  [
+   0,
+   ", the "
+  ],
+  [
+   -1,
+   "intensification of financial market turmoil is likely to exert additional restraint on spending, partly by"
+  ],
+  [
+   1,
+   "outlook for economic activity has weakened"
+  ],
+  [
+   0,
+   " further"
+  ],
+  [
+   -1,
+   " reducing the ability of households and businesses to obtain credit"
+  ],
+  [
+   0,
+   ".\n"
+  ],
+  [
+   1,
+   "Meanwhile, inflationary pressures have diminished appreciably. "
+  ],
+  [
+   0,
+   "In light of the declines in the prices of energy and other commodities and the weaker prospects for economic activity, the Committee expects inflation to moderate "
+  ],
+  [
+   1,
+   "further "
+  ],
+  [
+   0,
+   "in coming quarters"
+  ],
+  [
+   1,
+   ".\nThe Federal Reserve will employ all available tools "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "levels consistent with"
+  ],
+  [
+   1,
+   "promote the resumption of sustainable economic growth and to preserve"
+  ],
+  [
+   0,
+   " price stability."
+  ],
+  [
+   -1,
+   "\nRecent policy actions"
+  ],
+  [
+   1,
+   " In particular"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "including today’s"
+  ],
+  [
+   1,
+   "the Committee anticipates that weak economic conditions are likely to warrant exceptionally low levels of the federal funds"
+  ],
+  [
+   0,
+   " rate "
+  ],
+  [
+   -1,
+   "reduction, coordinated interest rate cuts by central banks, extraordinary liquidity measures, and official steps"
+  ],
+  [
+   1,
+   "for some time.\nThe focus of the Committee's policy going forward will be"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "strengthen"
+  ],
+  [
+   1,
+   "support the functioning of"
+  ],
+  [
+   0,
+   " financial "
+  ],
+  [
+   -1,
+   "systems"
+  ],
+  [
+   1,
+   "markets and stimulate the economy through open market operations and other measures that sustain the size of the Federal Reserve's balance sheet at a high level. As previously announced"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "should help "
+  ],
+  [
+   0,
+   "over "
+  ],
+  [
+   -1,
+   "time to improve credit conditions"
+  ],
+  [
+   1,
+   "the next few quarters the Federal Reserve will purchase large quantities of agency debt"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "promote a return"
+  ],
+  [
+   1,
+   "mortgage-backed securities"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "moderate economic growth. Nevertheless"
+  ],
+  [
+   1,
+   "provide support to the mortgage and housing markets"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "downside risks"
+  ],
+  [
+   1,
+   "and it stands ready"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "growth remain"
+  ],
+  [
+   1,
+   "expand its purchases of agency debt and mortgage-backed securities as conditions warrant"
+  ],
+  [
+   0,
+   ". The Committee "
+  ],
+  [
+   1,
+   "is also evaluating the potential benefits of purchasing longer-term Treasury securities. Early next year, the Federal Reserve "
+  ],
+  [
+   0,
+   "will "
+  ],
+  [
+   -1,
+   "monitor economic"
+  ],
+  [
+   1,
+   "also implement the Term Asset-Backed Securities Loan Facility to facilitate the extension of credit to households"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "financial developments carefully and"
+  ],
+  [
+   1,
+   "small businesses. The Federal Reserve"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "act as needed"
+  ],
+  [
+   1,
+   "continue"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "promote sustainable economic growth"
+  ],
+  [
+   1,
+   "consider ways of using its balance sheet to further support credit markets"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "price stability"
+  ],
+  [
+   1,
+   "economic activity"
+  ],
+  [
+   0,
+   ".\nIn a related action, the Board of Governors unanimously approved a "
+  ],
+  [
+   -1,
+   "50"
+  ],
+  [
+   1,
+   "75"
+  ],
+  [
+   0,
+   "-basis-point decrease in the discount rate to 1"
+  ],
+  [
+   -1,
+   "-1"
+  ],
+  [
+   0,
+   "/"
+  ],
+  [
+   -1,
+   "4"
+  ],
+  [
+   1,
+   "2"
+  ],
+  [
+   0,
+   " percent. In taking this action, the Board approved the requests submitted by the Boards of Directors of the Federal Reserve Banks of "
+  ],
+  [
+   -1,
+   "Boston, "
+  ],
+  [
+   0,
+   "New York, Cleveland, "
+  ],
+  [
+   1,
+   "Richmond, Atlanta, Minneapolis, "
+  ],
+  [
+   0,
+   "and San Francisco. "
+  ],
+  [
+   1,
+   "The Board also established interest rates on required and excess reserve balances of 1/4 percent."
+  ]
+ ],
+ "prevId": "20081029",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20081216.htm",
+  "words": 7567,
+  "tone": -0.608,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

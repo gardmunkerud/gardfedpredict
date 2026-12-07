@@ -1,0 +1,105 @@
+{
+ "id": "20230920",
+ "date": "2023-09-20",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+ "lo": 5.25,
+ "hi": 5.5,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": 0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0.5,
+  "hawkish": 7,
+  "dovish": 1,
+  "topHawkish": [
+   "solid pace",
+   "inflation remains elevated",
+   "highly attentive to inflation risks",
+   "additional policy firming",
+   "tightening"
+  ],
+  "topDovish": [
+   "job gains have slowed"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Recent indicators suggest that economic activity has been expanding at a solid pace. Job gains have slowed in recent months but remain strong, and the unemployment rate has remained low. Inflation remains elevated.\nThe U.S. banking system is sound and resilient. Tighter credit conditions for households and businesses are likely to weigh on economic activity, hiring, and inflation. The extent of these effects remains uncertain. The Committee remains highly attentive to inflation risks.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent. The Committee will continue to assess additional information and its implications for monetary policy. In determining the extent of additional policy firming that may be appropriate to return inflation to 2 percent over time, the Committee will take into account the cumulative tightening of monetary policy, the lags with which monetary policy affects economic activity and inflation, and economic and financial developments. In addition, the Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage-backed securities, as described in its previously announced plans. The Committee is strongly committed to returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "Recent indicators suggest that economic activity has been expanding at a "
+  ],
+  [
+   -1,
+   "moderate"
+  ],
+  [
+   1,
+   "solid"
+  ],
+  [
+   0,
+   " pace. Job gains have "
+  ],
+  [
+   -1,
+   "been robust"
+  ],
+  [
+   1,
+   "slowed"
+  ],
+  [
+   0,
+   " in recent months "
+  ],
+  [
+   1,
+   "but remain strong"
+  ],
+  [
+   0,
+   ", and the unemployment rate has remained low. Inflation remains elevated.\nThe U.S. banking system is sound and resilient. Tighter credit conditions for households and businesses are likely to weigh on economic activity, hiring, and inflation. The extent of these effects remains uncertain. The Committee remains highly attentive to inflation risks.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. In support of these goals, the Committee decided to "
+  ],
+  [
+   -1,
+   "raise"
+  ],
+  [
+   1,
+   "maintain"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "to"
+  ],
+  [
+   1,
+   "at"
+  ],
+  [
+   0,
+   " 5-1/4 to 5-1/2 percent. The Committee will continue to assess additional information and its implications for monetary policy. In determining the extent of additional policy firming that may be appropriate to return inflation to 2 percent over time, the Committee will take into account the cumulative tightening of monetary policy, the lags with which monetary policy affects economic activity and inflation, and economic and financial developments. In addition, the Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage-backed securities, as described in its previously announced plans. The Committee is strongly committed to returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20230726",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20230920.htm",
+  "words": 6628,
+  "tone": 0.155,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

@@ -1,0 +1,601 @@
+{
+ "id": "20151216",
+ "date": "2015-12-16",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20151216a.htm",
+ "lo": 0.25,
+ "hi": 0.5,
+ "action": "hike",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 25,
+ "tone": -0.143,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.143,
+  "hawkish": 1,
+  "dovish": 2,
+  "topHawkish": [
+   "raise the target range"
+  ],
+  "topDovish": [
+   "accommodative"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in October suggests that economic activity has been expanding at a moderate pace. Household spending and business fixed investment have been increasing at solid rates in recent months, and the housing sector has improved further; however, net exports have been soft. A range of recent labor market indicators, including ongoing job gains and declining unemployment, shows further improvement and confirms that underutilization of labor resources has diminished appreciably since early this year. Inflation has continued to run below the Committee's 2 percent longer-run objective, partly reflecting declines in energy prices and in prices of non-energy imports. Market-based measures of inflation compensation remain low; some survey-based measures of longer-term inflation expectations have edged down.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee currently expects that, with gradual adjustments in the stance of monetary policy, economic activity will continue to expand at a moderate pace and labor market indicators will continue to strengthen. Overall, taking into account domestic and international developments, the Committee sees the risks to the outlook for both economic activity and the labor market as balanced. Inflation is expected to rise to 2 percent over the medium term as the transitory effects of declines in energy and import prices dissipate and the labor market strengthens further. The Committee continues to monitor inflation developments closely.\nThe Committee judges that there has been considerable improvement in labor market conditions this year, and it is reasonably confident that inflation will rise, over the medium term, to its 2 percent objective. Given the economic outlook, and recognizing the time it takes for policy actions to affect future economic outcomes, the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent. The stance of monetary policy remains accommodative after this increase, thereby supporting further improvement in labor market conditions and a return to 2 percent inflation.\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. In light of the current shortfall of inflation from 2 percent, the Committee will carefully monitor actual and expected progress toward its inflation goal. The Committee expects that economic conditions will evolve in a manner that will warrant only gradual increases in the federal funds rate; the federal funds rate is likely to remain, for some time, below levels that are expected to prevail in the longer run. However, the actual path of the federal funds rate will depend on the economic outlook as informed by incoming data.\nThe Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction, and it anticipates doing so until normalization of the level of the federal funds rate is well under way. This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "September"
+  ],
+  [
+   1,
+   "October"
+  ],
+  [
+   0,
+   " suggests that economic activity has been expanding at a moderate pace. Household spending and business fixed investment have been increasing at solid rates in recent months, and the housing sector has improved further; however, net exports have been soft. "
+  ],
+  [
+   -1,
+   "The pace"
+  ],
+  [
+   1,
+   "A range"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   1,
+   "recent labor market indicators, including ongoing "
+  ],
+  [
+   0,
+   "job gains "
+  ],
+  [
+   -1,
+   "slowed "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "the"
+  ],
+  [
+   1,
+   "declining"
+  ],
+  [
+   0,
+   " unemployment"
+  ],
+  [
+   -1,
+   " rate held steady. Nonetheless"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "labor market indicators, on balance, show"
+  ],
+  [
+   1,
+   "shows further improvement and confirms"
+  ],
+  [
+   0,
+   " that underutilization of labor resources has diminished "
+  ],
+  [
+   1,
+   "appreciably "
+  ],
+  [
+   0,
+   "since early this year. Inflation has continued to run below the Committee's "
+  ],
+  [
+   1,
+   "2 percent "
+  ],
+  [
+   0,
+   "longer-run objective, partly reflecting declines in energy prices and in prices of non-energy imports. Market-based measures of inflation compensation "
+  ],
+  [
+   -1,
+   "moved slightly lower"
+  ],
+  [
+   1,
+   "remain low"
+  ],
+  [
+   0,
+   "; "
+  ],
+  [
+   1,
+   "some "
+  ],
+  [
+   0,
+   "survey-based measures of longer-term inflation expectations have "
+  ],
+  [
+   -1,
+   "remained stable"
+  ],
+  [
+   1,
+   "edged down"
+  ],
+  [
+   0,
+   ".\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee "
+  ],
+  [
+   1,
+   "currently "
+  ],
+  [
+   0,
+   "expects that, with "
+  ],
+  [
+   -1,
+   "appropriate"
+  ],
+  [
+   1,
+   "gradual adjustments in the stance of monetary"
+  ],
+  [
+   0,
+   " policy"
+  ],
+  [
+   -1,
+   " accommodation"
+  ],
+  [
+   0,
+   ", economic activity will "
+  ],
+  [
+   1,
+   "continue to "
+  ],
+  [
+   0,
+   "expand at a moderate pace"
+  ],
+  [
+   -1,
+   ", with"
+  ],
+  [
+   1,
+   " and"
+  ],
+  [
+   0,
+   " labor market indicators "
+  ],
+  [
+   -1,
+   "continuing"
+  ],
+  [
+   1,
+   "will continue"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "move toward levels"
+  ],
+  [
+   1,
+   "strengthen. Overall, taking into account domestic and international developments,"
+  ],
+  [
+   0,
+   " the Committee "
+  ],
+  [
+   -1,
+   "judges consistent with its dual mandate. The Committee continues to see"
+  ],
+  [
+   1,
+   "sees"
+  ],
+  [
+   0,
+   " the risks to the outlook for "
+  ],
+  [
+   1,
+   "both "
+  ],
+  [
+   0,
+   "economic activity and the labor market as "
+  ],
+  [
+   -1,
+   "nearly "
+  ],
+  [
+   0,
+   "balanced"
+  ],
+  [
+   -1,
+   " but is monitoring global economic and financial developments"
+  ],
+  [
+   0,
+   ". Inflation is "
+  ],
+  [
+   -1,
+   "anticipated"
+  ],
+  [
+   1,
+   "expected"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "remain near its recent low level in the near term but the Committee expects inflation to "
+  ],
+  [
+   0,
+   "rise "
+  ],
+  [
+   -1,
+   "gradually toward"
+  ],
+  [
+   1,
+   "to"
+  ],
+  [
+   0,
+   " 2 percent over the medium term as the "
+  ],
+  [
+   -1,
+   "labor market improves further and the "
+  ],
+  [
+   0,
+   "transitory effects of declines in energy and import prices dissipate "
+  ],
+  [
+   1,
+   "and the labor market strengthens further"
+  ],
+  [
+   0,
+   ". The Committee continues to monitor inflation developments closely.\n"
+  ],
+  [
+   -1,
+   "To support continued progress toward maximum employment"
+  ],
+  [
+   1,
+   "The Committee judges that there has been considerable improvement in labor market conditions this year,"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "price stability"
+  ],
+  [
+   1,
+   "it is reasonably confident that inflation will rise"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "over "
+  ],
+  [
+   0,
+   "the "
+  ],
+  [
+   -1,
+   "Committee today reaffirmed"
+  ],
+  [
+   1,
+   "medium term, to"
+  ],
+  [
+   0,
+   " its "
+  ],
+  [
+   -1,
+   "view that"
+  ],
+  [
+   1,
+   "2 percent objective. Given"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "current 0"
+  ],
+  [
+   1,
+   "economic outlook, and recognizing the time it takes for policy actions"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "1/4 percent"
+  ],
+  [
+   1,
+   "affect future economic outcomes, the Committee decided to raise the"
+  ],
+  [
+   0,
+   " target range for the federal funds rate "
+  ],
+  [
+   1,
+   "to 1/4 to 1/2 percent. The stance of monetary policy "
+  ],
+  [
+   0,
+   "remains "
+  ],
+  [
+   -1,
+   "appropriate"
+  ],
+  [
+   1,
+   "accommodative after this increase, thereby supporting further improvement in labor market conditions and a return to 2 percent inflation"
+  ],
+  [
+   0,
+   ".\nIn determining "
+  ],
+  [
+   -1,
+   "whether it will be appropriate"
+  ],
+  [
+   1,
+   "the timing and size of future adjustments"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "raise "
+  ],
+  [
+   0,
+   "the target range "
+  ],
+  [
+   -1,
+   "at its next meeting"
+  ],
+  [
+   1,
+   "for the federal funds rate"
+  ],
+  [
+   0,
+   ", the Committee will assess "
+  ],
+  [
+   -1,
+   "progress--both "
+  ],
+  [
+   0,
+   "realized and expected"
+  ],
+  [
+   -1,
+   "--toward"
+  ],
+  [
+   1,
+   " economic conditions relative to"
+  ],
+  [
+   0,
+   " its objectives of maximum employment and 2 percent inflation. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments. "
+  ],
+  [
+   1,
+   "In light of the current shortfall of inflation from 2 percent, the Committee will carefully monitor actual and expected progress toward its inflation goal. "
+  ],
+  [
+   0,
+   "The Committee "
+  ],
+  [
+   -1,
+   "anticipates"
+  ],
+  [
+   1,
+   "expects"
+  ],
+  [
+   0,
+   " that "
+  ],
+  [
+   -1,
+   "it"
+  ],
+  [
+   1,
+   "economic conditions"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "be appropriate to raise"
+  ],
+  [
+   1,
+   "evolve in a manner that will warrant only gradual increases in"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "target range for"
+  ],
+  [
+   1,
+   "federal funds rate;"
+  ],
+  [
+   0,
+   " the federal funds rate "
+  ],
+  [
+   -1,
+   "when it has seen"
+  ],
+  [
+   1,
+   "is likely to remain, for"
+  ],
+  [
+   0,
+   " some "
+  ],
+  [
+   -1,
+   "further improvement"
+  ],
+  [
+   1,
+   "time, below levels that are expected to prevail"
+  ],
+  [
+   0,
+   " in the "
+  ],
+  [
+   -1,
+   "labor market and is reasonably confident that inflation"
+  ],
+  [
+   1,
+   "longer run. However, the actual path of the federal funds rate"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "move back to its 2 percent objective over"
+  ],
+  [
+   1,
+   "depend on"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "medium term"
+  ],
+  [
+   1,
+   "economic outlook as informed by incoming data"
+  ],
+  [
+   0,
+   ".\nThe Committee is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction"
+  ],
+  [
+   1,
+   ", and it anticipates doing so until normalization of the level of the federal funds rate is well under way"
+  ],
+  [
+   0,
+   ". This policy, by keeping the Committee's holdings of longer-term securities at sizable levels, should help maintain accommodative financial conditions."
+  ],
+  [
+   -1,
+   "\nWhen the Committee decides to begin to remove policy accommodation, it will take a balanced approach consistent with its longer-run goals of maximum employment and inflation of 2 percent. The Committee currently anticipates that, even after employment and inflation are near mandate-consistent levels, economic conditions may, for some time, warrant keeping the target federal funds rate below levels the Committee views as normal in the longer run."
+  ]
+ ],
+ "prevId": "20151028",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20151216.htm",
+  "words": 7586,
+  "tone": -0.389,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

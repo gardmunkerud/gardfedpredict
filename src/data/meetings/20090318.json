@@ -1,0 +1,671 @@
+{
+ "id": "20090318",
+ "date": "2009-03-18",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20090318a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.556,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.556,
+  "hawkish": 0,
+  "dovish": 5,
+  "topHawkish": [],
+  "topDovish": [
+   "cut",
+   "weak",
+   "subdued",
+   "exceptionally low",
+   "extended period"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in January indicates that the economy continues to contract. Job losses, declining equity and housing wealth, and tight credit conditions have weighed on consumer sentiment and spending. Weaker sales prospects and difficulties in obtaining credit have led businesses to cut back on inventories and fixed investment. U.S. exports have slumped as a number of major trading partners have also fallen into recession. Although the near-term economic outlook is weak, the Committee anticipates that policy actions to stabilize financial markets and institutions, together with fiscal and monetary stimulus, will contribute to a gradual resumption of sustainable economic growth.\nIn light of increasing economic slack here and abroad, the Committee expects that inflation will remain subdued. Moreover, the Committee sees some risk that inflation could persist for a time below rates that best foster economic growth and price stability in the longer term.\nIn these circumstances, the Federal Reserve will employ all available tools to promote economic recovery and to preserve price stability. The Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and anticipates that economic conditions are likely to warrant exceptionally low levels of the federal funds rate for an extended period. To provide greater support to mortgage lending and housing markets, the Committee decided today to increase the size of the Federal Reserve’s balance sheet further by purchasing up to an additional $750 billion of agency mortgage-backed securities, bringing its total purchases of these securities to up to $1.25 trillion this year, and to increase its purchases of agency debt this year by up to $100 billion to a total of up to $200 billion. Moreover, to help improve conditions in private credit markets, the Committee decided to purchase up to $300 billion of longer-term Treasury securities over the next six months. The Federal Reserve has launched the Term Asset-Backed Securities Loan Facility to facilitate the extension of credit to households and small businesses and anticipates that the range of eligible collateral for this facility is likely to be expanded to include other financial assets. The Committee will continue to carefully monitor the size and composition of the Federal Reserve's balance sheet in light of evolving financial and economic developments.",
+ "diff": [
+  [
+   -1,
+   "The Federal Open Market Committee decided today to keep its target range for the federal funds rate at 0 to 1/4 percent. The Committee continues to anticipate that economic conditions are likely to warrant exceptionally low levels of the federal funds rate for some time.\n"
+  ],
+  [
+   0,
+   "Information received since the "
+  ],
+  [
+   1,
+   "Federal Open Market "
+  ],
+  [
+   0,
+   "Committee met in "
+  ],
+  [
+   -1,
+   "December suggests"
+  ],
+  [
+   1,
+   "January indicates"
+  ],
+  [
+   0,
+   " that the economy "
+  ],
+  [
+   -1,
+   "has weakened further"
+  ],
+  [
+   1,
+   "continues to contract"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Industrial production"
+  ],
+  [
+   1,
+   "Job losses"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "declining equity and "
+  ],
+  [
+   0,
+   "housing "
+  ],
+  [
+   -1,
+   "starts"
+  ],
+  [
+   1,
+   "wealth"
+  ],
+  [
+   0,
+   ", and "
+  ],
+  [
+   -1,
+   "employment"
+  ],
+  [
+   1,
+   "tight credit conditions"
+  ],
+  [
+   0,
+   " have "
+  ],
+  [
+   -1,
+   "continued to decline steeply, as consumers"
+  ],
+  [
+   1,
+   "weighed on consumer sentiment"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "businesses"
+  ],
+  [
+   1,
+   "spending. Weaker sales prospects and difficulties in obtaining credit"
+  ],
+  [
+   0,
+   " have "
+  ],
+  [
+   1,
+   "led businesses to "
+  ],
+  [
+   0,
+   "cut back "
+  ],
+  [
+   -1,
+   "spending"
+  ],
+  [
+   1,
+   "on inventories and fixed investment"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Furthermore, global demand appears to be slowing significantly"
+  ],
+  [
+   1,
+   "U"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " Conditions in some financial markets"
+  ],
+  [
+   1,
+   "S. exports"
+  ],
+  [
+   0,
+   " have "
+  ],
+  [
+   -1,
+   "improved"
+  ],
+  [
+   1,
+   "slumped as a number of major trading partners have also fallen into recession. Although the near-term economic outlook is weak"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "in part reflecting government efforts"
+  ],
+  [
+   1,
+   "the Committee anticipates that policy actions"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "provide liquidity and strengthen"
+  ],
+  [
+   1,
+   "stabilize"
+  ],
+  [
+   0,
+   " financial "
+  ],
+  [
+   1,
+   "markets and "
+  ],
+  [
+   0,
+   "institutions"
+  ],
+  [
+   -1,
+   "; nevertheless"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "credit conditions for households"
+  ],
+  [
+   1,
+   "together with fiscal"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "firms remain extremely tight. The Committee anticipates that"
+  ],
+  [
+   1,
+   "monetary stimulus, will contribute to"
+  ],
+  [
+   0,
+   " a gradual "
+  ],
+  [
+   -1,
+   "recovery in"
+  ],
+  [
+   1,
+   "resumption of sustainable"
+  ],
+  [
+   0,
+   " economic "
+  ],
+  [
+   -1,
+   "activity will begin later this year, but the downside risks to that outlook are significant"
+  ],
+  [
+   1,
+   "growth"
+  ],
+  [
+   0,
+   ".\nIn light of "
+  ],
+  [
+   -1,
+   "the declines in the prices of energy and other commodities in recent months and the prospects for considerable"
+  ],
+  [
+   1,
+   "increasing"
+  ],
+  [
+   0,
+   " economic slack "
+  ],
+  [
+   1,
+   "here and abroad"
+  ],
+  [
+   0,
+   ", the Committee expects that inflation "
+  ],
+  [
+   -1,
+   "pressures "
+  ],
+  [
+   0,
+   "will remain subdued"
+  ],
+  [
+   -1,
+   " in coming quarters"
+  ],
+  [
+   0,
+   ". Moreover, the Committee sees some risk that inflation could persist for a time below rates that best foster economic growth and price stability in the longer term.\n"
+  ],
+  [
+   -1,
+   "The"
+  ],
+  [
+   1,
+   "In these circumstances, the"
+  ],
+  [
+   0,
+   " Federal Reserve will employ all available tools to promote "
+  ],
+  [
+   -1,
+   "the resumption of sustainable "
+  ],
+  [
+   0,
+   "economic "
+  ],
+  [
+   -1,
+   "growth"
+  ],
+  [
+   1,
+   "recovery"
+  ],
+  [
+   0,
+   " and to preserve price stability. The "
+  ],
+  [
+   -1,
+   "focus of the "
+  ],
+  [
+   0,
+   "Committee"
+  ],
+  [
+   -1,
+   "'s policy is to support"
+  ],
+  [
+   1,
+   " will maintain"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "functioning of financial markets and stimulate"
+  ],
+  [
+   1,
+   "target range for"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "economy through open market operations"
+  ],
+  [
+   1,
+   "federal funds rate at 0 to 1/4 percent"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "other measures"
+  ],
+  [
+   1,
+   "anticipates"
+  ],
+  [
+   0,
+   " that "
+  ],
+  [
+   1,
+   "economic conditions "
+  ],
+  [
+   0,
+   "are likely to "
+  ],
+  [
+   -1,
+   "keep"
+  ],
+  [
+   1,
+   "warrant exceptionally low levels of"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   1,
+   "federal funds rate for an extended period. To provide greater support to mortgage lending and housing markets, the Committee decided today to increase the "
+  ],
+  [
+   0,
+   "size of the Federal Reserve"
+  ],
+  [
+   -1,
+   "'"
+  ],
+  [
+   1,
+   "’"
+  ],
+  [
+   0,
+   "s balance sheet "
+  ],
+  [
+   -1,
+   "at a high level. The Federal Reserve continues"
+  ],
+  [
+   1,
+   "further by purchasing up"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "purchase large quantities"
+  ],
+  [
+   1,
+   "an additional $750 billion"
+  ],
+  [
+   0,
+   " of agency "
+  ],
+  [
+   -1,
+   "debt and "
+  ],
+  [
+   0,
+   "mortgage-backed securities"
+  ],
+  [
+   1,
+   ", bringing its total purchases of these securities "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "provide support"
+  ],
+  [
+   1,
+   "up"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "the mortgage and housing markets"
+  ],
+  [
+   1,
+   "$1.25 trillion this year"
+  ],
+  [
+   0,
+   ", and "
+  ],
+  [
+   -1,
+   "it stands ready "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "expand the quantity of such"
+  ],
+  [
+   1,
+   "increase its"
+  ],
+  [
+   0,
+   " purchases "
+  ],
+  [
+   -1,
+   "and the duration "
+  ],
+  [
+   0,
+   "of "
+  ],
+  [
+   -1,
+   "the purchase program as conditions warrant"
+  ],
+  [
+   1,
+   "agency debt this year by up to $100 billion to a total of up to $200 billion"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "The"
+  ],
+  [
+   1,
+   "Moreover, to help improve conditions in private credit markets, the"
+  ],
+  [
+   0,
+   " Committee "
+  ],
+  [
+   -1,
+   "also is prepared"
+  ],
+  [
+   1,
+   "decided"
+  ],
+  [
+   0,
+   " to purchase "
+  ],
+  [
+   1,
+   "up to $300 billion of "
+  ],
+  [
+   0,
+   "longer-term Treasury securities "
+  ],
+  [
+   -1,
+   "if evolving circumstances indicate that such transactions would be particularly effective in improving conditions in private credit markets"
+  ],
+  [
+   1,
+   "over the next six months"
+  ],
+  [
+   0,
+   ". The Federal Reserve "
+  ],
+  [
+   -1,
+   "will be implementing"
+  ],
+  [
+   1,
+   "has launched"
+  ],
+  [
+   0,
+   " the Term Asset-Backed Securities Loan Facility to facilitate the extension of credit to households and small businesses "
+  ],
+  [
+   1,
+   "and anticipates that the range of eligible collateral for this facility is likely to be expanded to include other financial assets"
+  ],
+  [
+   0,
+   ". The Committee will continue to "
+  ],
+  [
+   -1,
+   "monitor "
+  ],
+  [
+   0,
+   "carefully "
+  ],
+  [
+   1,
+   "monitor "
+  ],
+  [
+   0,
+   "the size and composition of the Federal Reserve's balance sheet in light of evolving financial "
+  ],
+  [
+   -1,
+   "market developments "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "to assess whether expansions of or modifications to lending facilities would serve to further support credit markets and "
+  ],
+  [
+   0,
+   "economic "
+  ],
+  [
+   -1,
+   "activity and help to preserve price stability"
+  ],
+  [
+   1,
+   "developments"
+  ],
+  [
+   0,
+   "."
+  ]
+ ],
+ "prevId": "20090128",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20090318.htm",
+  "words": 7007,
+  "tone": -0.702,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

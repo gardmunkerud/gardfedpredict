@@ -1,0 +1,115 @@
+{
+ "id": "20181108",
+ "date": "2018-11-08",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20181108a.htm",
+ "lo": 2,
+ "hi": 2.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.2,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.2,
+  "hawkish": 0,
+  "dovish": 1,
+  "topHawkish": [],
+  "topDovish": [
+   "moderated"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in September indicates that the labor market has continued to strengthen and that economic activity has been rising at a strong rate. Job gains have been strong, on average, in recent months, and the unemployment rate has declined. Household spending has continued to grow strongly, while growth of business fixed investment has moderated from its rapid pace earlier in the year. On a 12-month basis, both overall inflation and inflation for items other than food and energy remain near 2 percent. Indicators of longer-term inflation expectations are little changed, on balance.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects that further gradual increases in the target range for the federal funds rate will be consistent with sustained expansion of economic activity, strong labor market conditions, and inflation near the Committee's symmetric 2 percent objective over the medium term. Risks to the economic outlook appear roughly balanced.\nIn view of realized and expected labor market conditions and inflation, the Committee decided to maintain the target range for the federal funds rate at 2 to 2-1/4 percent.\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "August"
+  ],
+  [
+   1,
+   "September"
+  ],
+  [
+   0,
+   " indicates that the labor market has continued to strengthen and that economic activity has been rising at a strong rate. Job gains have been strong, on average, in recent months, and the unemployment rate has "
+  ],
+  [
+   -1,
+   "stayed low"
+  ],
+  [
+   1,
+   "declined"
+  ],
+  [
+   0,
+   ". Household spending "
+  ],
+  [
+   -1,
+   "and"
+  ],
+  [
+   1,
+   "has continued to grow strongly, while growth of"
+  ],
+  [
+   0,
+   " business fixed investment "
+  ],
+  [
+   -1,
+   "have grown strongly"
+  ],
+  [
+   1,
+   "has moderated from its rapid pace earlier in the year"
+  ],
+  [
+   0,
+   ". On a 12-month basis, both overall inflation and inflation for items other than food and energy remain near 2 percent. Indicators of longer-term inflation expectations are little changed, on balance.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects that further gradual increases in the target range for the federal funds rate will be consistent with sustained expansion of economic activity, strong labor market conditions, and inflation near the Committee's symmetric 2 percent objective over the medium term. Risks to the economic outlook appear roughly balanced.\nIn view of realized and expected labor market conditions and inflation, the Committee decided to "
+  ],
+  [
+   -1,
+   "raise"
+  ],
+  [
+   1,
+   "maintain"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "to"
+  ],
+  [
+   1,
+   "at"
+  ],
+  [
+   0,
+   " 2 to 2-1/4 percent.\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments."
+  ]
+ ],
+ "prevId": "20180926",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20181108.htm",
+  "words": 8337,
+  "tone": -0.231,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

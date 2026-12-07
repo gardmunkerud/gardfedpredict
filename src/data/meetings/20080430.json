@@ -1,0 +1,293 @@
+{
+ "id": "20080430",
+ "date": "2008-04-30",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20080430a.htm",
+ "lo": 2,
+ "hi": 2,
+ "action": "cut",
+ "vote": null,
+ "dissent": null,
+ "changeBps": -25,
+ "tone": -0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.5,
+  "hawkish": 0,
+  "dovish": 4,
+  "topHawkish": [],
+  "topDovish": [
+   "easing",
+   "weak",
+   "subdued"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Open Market Committee decided today to lower its target for the federal funds rate 25 basis points to 2 percent.\nRecent information indicates that economic activity remains weak. Household and business spending has been subdued and labor markets have softened further. Financial markets remain under considerable stress, and tight credit conditions and the deepening housing contraction are likely to weigh on economic growth over the next few quarters.\nAlthough readings on core inflation have improved somewhat, energy and other commodity prices have increased, and some indicators of inflation expectations have risen in recent months. The Committee expects inflation to moderate in coming quarters, reflecting a projected leveling-out of energy and other commodity prices and an easing of pressures on resource utilization. Still, uncertainty about the inflation outlook remains high. It will be necessary to continue to monitor inflation developments carefully.\nThe substantial easing of monetary policy to date, combined with ongoing measures to foster market liquidity, should help to promote moderate growth over time and to mitigate risks to economic activity. The Committee will continue to monitor economic and financial developments and will act as needed to promote sustainable economic growth and price stability.\nIn a related action, the Board of Governors unanimously approved a 25-basis-point decrease in the discount rate to 2-1/4 percent. In taking this action, the Board approved the requests submitted by the Boards of Directors of the Federal Reserve Banks of New York, Cleveland, Atlanta, and San Francisco.",
+ "diff": [
+  [
+   0,
+   "The Federal Open Market Committee decided today to lower its target for the federal funds rate "
+  ],
+  [
+   -1,
+   "75"
+  ],
+  [
+   1,
+   "25"
+  ],
+  [
+   0,
+   " basis points to 2"
+  ],
+  [
+   -1,
+   "-1/4"
+  ],
+  [
+   0,
+   " percent.\nRecent information indicates that "
+  ],
+  [
+   -1,
+   "the outlook for "
+  ],
+  [
+   0,
+   "economic activity "
+  ],
+  [
+   -1,
+   "has weakened further"
+  ],
+  [
+   1,
+   "remains weak"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Growth in consumer"
+  ],
+  [
+   1,
+   "Household and business"
+  ],
+  [
+   0,
+   " spending has "
+  ],
+  [
+   -1,
+   "slowed"
+  ],
+  [
+   1,
+   "been subdued"
+  ],
+  [
+   0,
+   " and labor markets have softened "
+  ],
+  [
+   1,
+   "further"
+  ],
+  [
+   0,
+   ". Financial markets remain under considerable stress, and "
+  ],
+  [
+   -1,
+   "the tightening of"
+  ],
+  [
+   1,
+   "tight"
+  ],
+  [
+   0,
+   " credit conditions and the deepening "
+  ],
+  [
+   -1,
+   "of the "
+  ],
+  [
+   0,
+   "housing contraction are likely to weigh on economic growth over the next few quarters.\n"
+  ],
+  [
+   -1,
+   "Inflation has been elevated"
+  ],
+  [
+   1,
+   "Although readings on core inflation have improved somewhat"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "energy "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   1,
+   "other commodity prices have increased, and "
+  ],
+  [
+   0,
+   "some indicators of inflation expectations have risen "
+  ],
+  [
+   1,
+   "in recent months"
+  ],
+  [
+   0,
+   ". The Committee expects inflation to moderate in coming quarters, reflecting a projected leveling-out of energy and other commodity prices and an easing of pressures on resource utilization. Still, uncertainty about the inflation outlook "
+  ],
+  [
+   -1,
+   "has increased"
+  ],
+  [
+   1,
+   "remains high"
+  ],
+  [
+   0,
+   ". It will be necessary to continue to monitor inflation developments carefully.\n"
+  ],
+  [
+   -1,
+   "Today’s"
+  ],
+  [
+   1,
+   "The substantial easing of monetary"
+  ],
+  [
+   0,
+   " policy "
+  ],
+  [
+   -1,
+   "action"
+  ],
+  [
+   1,
+   "to date"
+  ],
+  [
+   0,
+   ", combined with "
+  ],
+  [
+   -1,
+   "those taken earlier, including"
+  ],
+  [
+   1,
+   "ongoing"
+  ],
+  [
+   0,
+   " measures to foster market liquidity, should help to promote moderate growth over time and to mitigate "
+  ],
+  [
+   -1,
+   "the "
+  ],
+  [
+   0,
+   "risks to economic activity. "
+  ],
+  [
+   -1,
+   "However, downside risks to growth remain. "
+  ],
+  [
+   0,
+   "The Committee will "
+  ],
+  [
+   1,
+   "continue to monitor economic and financial developments and will "
+  ],
+  [
+   0,
+   "act "
+  ],
+  [
+   -1,
+   "in a timely manner "
+  ],
+  [
+   0,
+   "as needed to promote sustainable economic growth and price stability.\nIn a related action, the Board of Governors unanimously approved a "
+  ],
+  [
+   -1,
+   "75"
+  ],
+  [
+   1,
+   "25"
+  ],
+  [
+   0,
+   "-basis-point decrease in the discount rate to 2-1/"
+  ],
+  [
+   -1,
+   "2"
+  ],
+  [
+   1,
+   "4"
+  ],
+  [
+   0,
+   " percent. In taking this action, the Board approved the requests submitted by the Boards of Directors of the Federal Reserve Banks of "
+  ],
+  [
+   -1,
+   "Boston, "
+  ],
+  [
+   0,
+   "New York, "
+  ],
+  [
+   1,
+   "Cleveland, Atlanta, "
+  ],
+  [
+   0,
+   "and San Francisco."
+  ]
+ ],
+ "prevId": "20080318",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20080430.htm",
+  "words": 7091,
+  "tone": -0.5,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

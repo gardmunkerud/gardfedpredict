@@ -1,0 +1,164 @@
+{
+ "id": "20200610",
+ "date": "2020-06-10",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.429,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.429,
+  "hawkish": 0,
+  "dovish": 3,
+  "topHawkish": [],
+  "topDovish": [
+   "support the economy",
+   "increase its holdings"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe coronavirus outbreak is causing tremendous human and economic hardship across the United States and around the world. The virus and the measures taken to protect public health have induced sharp declines in economic activity and a surge in job losses. Weaker demand and significantly lower oil prices are holding down consumer price inflation. Financial conditions have improved, in part reflecting policy measures to support the economy and the flow of credit to U.S. households and businesses.\nThe ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain the target range for the federal funds rate at 0 to 1/4 percent. The Committee expects to maintain this target range until it is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals.\nThe Committee will continue to monitor the implications of incoming information for the economic outlook, including information related to public health, as well as global developments and muted inflation pressures, and will use its tools and act as appropriate to support the economy. In determining the timing and size of future adjustments to the stance of monetary policy, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.\nTo support the flow of credit to households and businesses, over coming months the Federal Reserve will increase its holdings of Treasury securities and agency residential and commercial mortgage-backed securities at least at the current pace to sustain smooth market functioning, thereby fostering effective transmission of monetary policy to broader financial conditions. In addition, the Open Market Desk will continue to offer large-scale overnight and term repurchase agreement operations. The Committee will closely monitor developments and is prepared to adjust its plans as appropriate.",
+ "diff": [
+  [
+   0,
+   "The Federal Reserve is committed to using its full range of tools to support the U.S. economy in this challenging time, thereby promoting its maximum employment and price stability goals.\nThe coronavirus outbreak is causing tremendous human and economic hardship across the United States and around the world. The virus and the measures taken to protect public health "
+  ],
+  [
+   -1,
+   "are inducing"
+  ],
+  [
+   1,
+   "have induced"
+  ],
+  [
+   0,
+   " sharp declines in economic activity and a surge in job losses. Weaker demand and significantly lower oil prices are holding down consumer price inflation. "
+  ],
+  [
+   -1,
+   "The disruptions to economic activity here and abroad have significantly affected financial"
+  ],
+  [
+   1,
+   "Financial"
+  ],
+  [
+   0,
+   " conditions "
+  ],
+  [
+   -1,
+   "and "
+  ],
+  [
+   0,
+   "have "
+  ],
+  [
+   -1,
+   "impaired"
+  ],
+  [
+   1,
+   "improved, in part reflecting policy measures to support"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   1,
+   "economy and the "
+  ],
+  [
+   0,
+   "flow of credit to U.S. households and businesses.\nThe ongoing public health crisis will weigh heavily on economic activity, employment, and inflation in the near term, and poses considerable risks to the economic outlook over the medium term. In light of these developments, the Committee decided to maintain the target range for the federal funds rate at 0 to 1/4 percent. The Committee expects to maintain this target range until it is confident that the economy has weathered recent events and is on track to achieve its maximum employment and price stability goals.\nThe Committee will continue to monitor the implications of incoming information for the economic outlook, including information related to public health, as well as global developments and muted inflation pressures, and will use its tools and act as appropriate to support the economy. In determining the timing and size of future adjustments to the stance of monetary policy, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.\nTo support the flow of credit to households and businesses, "
+  ],
+  [
+   1,
+   "over coming months "
+  ],
+  [
+   0,
+   "the Federal Reserve will "
+  ],
+  [
+   -1,
+   "continue to purchase"
+  ],
+  [
+   1,
+   "increase its holdings of"
+  ],
+  [
+   0,
+   " Treasury securities and agency residential and commercial mortgage-backed securities "
+  ],
+  [
+   -1,
+   "in"
+  ],
+  [
+   1,
+   "at least at"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "amounts needed"
+  ],
+  [
+   1,
+   "current pace"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "support"
+  ],
+  [
+   1,
+   "sustain"
+  ],
+  [
+   0,
+   " smooth market functioning, thereby fostering effective transmission of monetary policy to broader financial conditions. In addition, the Open Market Desk will continue to offer large-scale overnight and term repurchase agreement operations. The Committee will closely monitor "
+  ],
+  [
+   -1,
+   "market conditions"
+  ],
+  [
+   1,
+   "developments"
+  ],
+  [
+   0,
+   " and is prepared to adjust its plans as appropriate."
+  ]
+ ],
+ "prevId": "20200429",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20200610.htm",
+  "words": 10022,
+  "tone": -0.793,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

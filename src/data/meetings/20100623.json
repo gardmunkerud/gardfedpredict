@@ -1,0 +1,210 @@
+{
+ "id": "20100623",
+ "date": "2010-06-23",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20100623a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Thomas M. Hoenig, who believed that continuing to express the expectation of exceptionally low levels of the federal funds rate for an extended period was no longer warranted because it could lead to a build-up of future imbalances and increase risks to longer-run macroeconomic and financial stability, while limiting the Committee’s flexibility to begin raising rates modestly.",
+ "changeBps": 0,
+ "tone": -0.556,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.556,
+  "hawkish": 0,
+  "dovish": 5,
+  "topHawkish": [],
+  "topDovish": [
+   "subdued",
+   "weak",
+   "exceptionally low",
+   "extended period"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in April suggests that the economic recovery is proceeding and that the labor market is improving gradually. Household spending is increasing but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software has risen significantly; however, investment in nonresidential structures continues to be weak and employers remain reluctant to add to payrolls. Housing starts remain at a depressed level. Financial conditions have become less supportive of economic growth on balance, largely reflecting developments abroad. Bank lending has continued to contract in recent months. Nonetheless, the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability, although the pace of economic recovery is likely to be moderate for a time.\nPrices of energy and other commodities have declined somewhat in recent months, and underlying inflation has trended lower. With substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to be subdued for some time.\nThe Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period.\nThe Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to promote economic recovery and price stability.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "March"
+  ],
+  [
+   1,
+   "April"
+  ],
+  [
+   0,
+   " suggests that "
+  ],
+  [
+   1,
+   "the "
+  ],
+  [
+   0,
+   "economic "
+  ],
+  [
+   -1,
+   "activity has continued to strengthen"
+  ],
+  [
+   1,
+   "recovery is proceeding"
+  ],
+  [
+   0,
+   " and that the labor market is "
+  ],
+  [
+   -1,
+   "beginning to improve"
+  ],
+  [
+   1,
+   "improving gradually"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Growth in household"
+  ],
+  [
+   1,
+   "Household"
+  ],
+  [
+   0,
+   " spending "
+  ],
+  [
+   -1,
+   "has picked up recently"
+  ],
+  [
+   1,
+   "is increasing"
+  ],
+  [
+   0,
+   " but remains constrained by high unemployment, modest income growth, lower housing wealth, and tight credit. Business spending on equipment and software has risen significantly; however, investment in nonresidential structures "
+  ],
+  [
+   -1,
+   "is declining"
+  ],
+  [
+   1,
+   "continues to be weak"
+  ],
+  [
+   0,
+   " and employers remain reluctant to add to payrolls. Housing starts "
+  ],
+  [
+   -1,
+   "have edged up but "
+  ],
+  [
+   0,
+   "remain at a depressed level. "
+  ],
+  [
+   -1,
+   "While bank lending continues to contract, financial market"
+  ],
+  [
+   1,
+   "Financial"
+  ],
+  [
+   0,
+   " conditions "
+  ],
+  [
+   -1,
+   "remain"
+  ],
+  [
+   1,
+   "have become less"
+  ],
+  [
+   0,
+   " supportive of economic growth "
+  ],
+  [
+   1,
+   "on balance, largely reflecting developments abroad"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Although the pace of economic recovery is likely"
+  ],
+  [
+   1,
+   "Bank lending has continued"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "be moderate for a time"
+  ],
+  [
+   1,
+   "contract in recent months. Nonetheless"
+  ],
+  [
+   0,
+   ", the Committee anticipates a gradual return to higher levels of resource utilization in a context of price stability"
+  ],
+  [
+   1,
+   ", although the pace of economic recovery is likely to be moderate for a time"
+  ],
+  [
+   0,
+   ".\n"
+  ],
+  [
+   1,
+   "Prices of energy and other commodities have declined somewhat in recent months, and underlying inflation has trended lower. "
+  ],
+  [
+   0,
+   "With substantial resource slack continuing to restrain cost pressures and longer-term inflation expectations stable, inflation is likely to be subdued for some time.\nThe Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions, including low rates of resource utilization, subdued inflation trends, and stable inflation expectations, are likely to warrant exceptionally low levels of the federal funds rate for an extended period.\nThe Committee will continue to monitor the economic outlook and financial developments and will employ its policy tools as necessary to promote economic recovery and price stability."
+  ],
+  [
+   -1,
+   "\nIn light of improved functioning of financial markets, the Federal Reserve has closed all but one of the special liquidity facilities that it created to support markets during the crisis. The only remaining such program, the Term Asset-Backed Securities Loan Facility, is scheduled to close on June 30 for loans backed by new-issue commercial mortgage-backed securities; it closed on March 31 for loans backed by all other types of collateral."
+  ]
+ ],
+ "prevId": "20100428",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20100623.htm",
+  "words": 7947,
+  "tone": -0.442,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

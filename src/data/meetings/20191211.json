@@ -1,0 +1,166 @@
+{
+ "id": "20191211",
+ "date": "2019-12-11",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20191211a.htm",
+ "lo": 1.5,
+ "hi": 1.75,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.143,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.143,
+  "hawkish": 1,
+  "dovish": 2,
+  "topHawkish": [
+   "strong pace"
+  ],
+  "topDovish": [
+   "weak",
+   "running below"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in October indicates that the labor market remains strong and that economic activity has been rising at a moderate rate. Job gains have been solid, on average, in recent months, and the unemployment rate has remained low. Although household spending has been rising at a strong pace, business fixed investment and exports remain weak. On a 12‑month basis, overall inflation and inflation for items other than food and energy are running below 2 percent. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations are little changed.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee decided to maintain the target range for the federal funds rate at 1‑1/2 to 1-3/4 percent. The Committee judges that the current stance of monetary policy is appropriate to support sustained expansion of economic activity, strong labor market conditions, and inflation near the Committee's symmetric 2 percent objective. The Committee will continue to monitor the implications of incoming information for the economic outlook, including global developments and muted inflation pressures, as it assesses the appropriate path of the target range for the federal funds rate.\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "September"
+  ],
+  [
+   1,
+   "October"
+  ],
+  [
+   0,
+   " indicates that the labor market remains strong and that economic activity has been rising at a moderate rate. Job gains have been solid, on average, in recent months, and the unemployment rate has remained low. Although household spending has been rising at a strong pace, business fixed investment and exports remain weak. On a 12"
+  ],
+  [
+   -1,
+   "-"
+  ],
+  [
+   1,
+   "‑"
+  ],
+  [
+   0,
+   "month basis, overall inflation and inflation for items other than food and energy are running below 2 percent. Market-based measures of inflation compensation remain low; survey-based measures of longer-term inflation expectations are little changed.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. "
+  ],
+  [
+   -1,
+   "In light of the implications of global developments for the economic outlook as well as muted inflation pressures, the"
+  ],
+  [
+   1,
+   "The"
+  ],
+  [
+   0,
+   " Committee decided to "
+  ],
+  [
+   -1,
+   "lower"
+  ],
+  [
+   1,
+   "maintain"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "to"
+  ],
+  [
+   1,
+   "at"
+  ],
+  [
+   0,
+   " 1"
+  ],
+  [
+   -1,
+   "-"
+  ],
+  [
+   1,
+   "‑"
+  ],
+  [
+   0,
+   "1/2 to 1-3/4 percent. "
+  ],
+  [
+   -1,
+   "This action supports the"
+  ],
+  [
+   1,
+   "The"
+  ],
+  [
+   0,
+   " Committee"
+  ],
+  [
+   -1,
+   "'s view"
+  ],
+  [
+   1,
+   " judges"
+  ],
+  [
+   0,
+   " that "
+  ],
+  [
+   1,
+   "the current stance of monetary policy is appropriate to support "
+  ],
+  [
+   0,
+   "sustained expansion of economic activity, strong labor market conditions, and inflation near the Committee's symmetric 2 percent objective"
+  ],
+  [
+   -1,
+   " are the most likely outcomes, but uncertainties about this outlook remain"
+  ],
+  [
+   0,
+   ". The Committee will continue to monitor the implications of incoming information for the economic outlook"
+  ],
+  [
+   1,
+   ", including global developments and muted inflation pressures, "
+  ],
+  [
+   0,
+   "as it assesses the appropriate path of the target range for the federal funds rate.\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments."
+  ]
+ ],
+ "prevId": "20191030",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20191211.htm",
+  "words": 8476,
+  "tone": -0.368,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

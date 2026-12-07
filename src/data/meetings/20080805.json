@@ -1,0 +1,258 @@
+{
+ "id": "20080805",
+ "date": "2008-08-05",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20080805a.htm",
+ "lo": 2,
+ "hi": 2,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.143,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.143,
+  "hawkish": 1,
+  "dovish": 2,
+  "topHawkish": [
+   "upside risks to inflation"
+  ],
+  "topDovish": [
+   "easing",
+   "downside risks"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 2 percent.\nEconomic activity expanded in the second quarter, partly reflecting growth in consumer spending and exports. However, labor markets have softened further and financial markets remain under considerable stress. Tight credit conditions, the ongoing housing contraction, and elevated energy prices are likely to weigh on economic growth over the next few quarters. Over time, the substantial easing of monetary policy, combined with ongoing measures to foster market liquidity, should help to promote moderate economic growth.\nInflation has been high, spurred by the earlier increases in the prices of energy and some other commodities, and some indicators of inflation expectations have been elevated. The Committee expects inflation to moderate later this year and next year, but the inflation outlook remains highly uncertain.\nAlthough downside risks to growth remain, the upside risks to inflation are also of significant concern to the Committee. The Committee will continue to monitor economic and financial developments and will act as needed to promote sustainable economic growth and price stability.",
+ "diff": [
+  [
+   0,
+   "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 2 percent.\n"
+  ],
+  [
+   -1,
+   "Recent information indicates that overall economic"
+  ],
+  [
+   1,
+   "Economic"
+  ],
+  [
+   0,
+   " activity "
+  ],
+  [
+   -1,
+   "continues to expand"
+  ],
+  [
+   1,
+   "expanded in the second quarter"
+  ],
+  [
+   0,
+   ", partly reflecting "
+  ],
+  [
+   -1,
+   "some firming"
+  ],
+  [
+   1,
+   "growth"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   -1,
+   "household"
+  ],
+  [
+   1,
+   "consumer"
+  ],
+  [
+   0,
+   " spending "
+  ],
+  [
+   1,
+   "and exports"
+  ],
+  [
+   0,
+   ". However, labor markets have softened further and financial markets remain under considerable stress. Tight credit conditions, the ongoing housing contraction, and "
+  ],
+  [
+   -1,
+   "the rise in"
+  ],
+  [
+   1,
+   "elevated"
+  ],
+  [
+   0,
+   " energy prices are likely to weigh on economic growth over the next few quarters."
+  ],
+  [
+   -1,
+   "\nThe Committee expects inflation"
+  ],
+  [
+   1,
+   " Over time, the substantial easing of monetary policy, combined with ongoing measures"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   1,
+   "foster market liquidity, should help to promote "
+  ],
+  [
+   0,
+   "moderate "
+  ],
+  [
+   -1,
+   "later this year and next year"
+  ],
+  [
+   1,
+   "economic growth"
+  ],
+  [
+   0,
+   "."
+  ],
+  [
+   -1,
+   " However"
+  ],
+  [
+   1,
+   "\nInflation has been high"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "in light of"
+  ],
+  [
+   1,
+   "spurred by"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "continued"
+  ],
+  [
+   1,
+   "earlier"
+  ],
+  [
+   0,
+   " increases in the prices of energy and some other commodities"
+  ],
+  [
+   1,
+   ", "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "the elevated state of "
+  ],
+  [
+   0,
+   "some indicators of inflation expectations "
+  ],
+  [
+   1,
+   "have been elevated. The Committee expects inflation to moderate later this year and next year"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "uncertainty about"
+  ],
+  [
+   1,
+   "but"
+  ],
+  [
+   0,
+   " the inflation outlook remains "
+  ],
+  [
+   -1,
+   "high"
+  ],
+  [
+   1,
+   "highly uncertain"
+  ],
+  [
+   0,
+   ".\n"
+  ],
+  [
+   -1,
+   "The substantial easing of monetary policy to date, combined with ongoing measures to foster market liquidity, should help to promote moderate growth over time. "
+  ],
+  [
+   0,
+   "Although downside risks to growth remain, "
+  ],
+  [
+   -1,
+   "they appear to have diminished somewhat, and "
+  ],
+  [
+   0,
+   "the upside risks to inflation "
+  ],
+  [
+   -1,
+   "and inflation expectations have increased"
+  ],
+  [
+   1,
+   "are also of significant concern to the Committee"
+  ],
+  [
+   0,
+   ". The Committee will continue to monitor economic and financial developments and will act as needed to promote sustainable economic growth and price stability."
+  ]
+ ],
+ "prevId": "20080625",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20080805.htm",
+  "words": 5226,
+  "tone": -0.163,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

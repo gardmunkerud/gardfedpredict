@@ -1,0 +1,116 @@
+{
+ "built": "2026-12-07",
+ "counts": {
+  "meetings": 152,
+  "minutes": 148,
+  "sep": 57,
+  "speeches": 1211,
+  "testimony": 241,
+  "claudeAnalysed": 0
+ },
+ "upcoming": [
+  {
+   "date": "2026-12-09",
+   "sep": true,
+   "scheduled": true
+  },
+  {
+   "date": "2027-01-27",
+   "sep": false,
+   "scheduled": true
+  },
+  {
+   "date": "2027-03-17",
+   "sep": false,
+   "scheduled": true
+  },
+  {
+   "date": "2027-04-28",
+   "sep": false,
+   "scheduled": true
+  },
+  {
+   "date": "2027-06-09",
+   "sep": false,
+   "scheduled": true
+  },
+  {
+   "date": "2027-07-28",
+   "sep": false,
+   "scheduled": true
+  },
+  {
+   "date": "2027-09-15",
+   "sep": false,
+   "scheduled": true
+  },
+  {
+   "date": "2027-10-27",
+   "sep": false,
+   "scheduled": true
+  }
+ ],
+ "odds": {
+  "asOf": "2026-12-03",
+  "nextMeeting": "2026-12-09",
+  "daysToNext": 6,
+  "currentRange": [
+   3.75,
+   4
+  ],
+  "effr": 3.89,
+  "mid": 3.875,
+  "baselineSpreads": {
+   "t3m": 0.06,
+   "t6m": -0.04,
+   "t1y": -0.22
+  },
+  "implied": [
+   {
+    "horizon": "t3m",
+    "days": 91,
+    "avgRate": 4.28,
+    "vsToday": 39
+   },
+   {
+    "horizon": "t6m",
+    "days": 182,
+    "avgRate": 4.56,
+    "vsToday": 67
+   },
+   {
+    "horizon": "t1y",
+    "days": 365,
+    "avgRate": 4.93,
+    "vsToday": 104
+   }
+  ],
+  "meetingsInWindow": 2,
+  "perMeetingBps": 29,
+  "toneAvg3": 0.421,
+  "toneTiltBps": 3,
+  "expectedChangeBps": 32,
+  "probabilities": [
+   {
+    "changeBps": -50,
+    "p": 0
+   },
+   {
+    "changeBps": -25,
+    "p": 0
+   },
+   {
+    "changeBps": 0,
+    "p": 0
+   },
+   {
+    "changeBps": 25,
+    "p": 0.707
+   },
+   {
+    "changeBps": 50,
+    "p": 0.293
+   }
+  ]
+ }
+}

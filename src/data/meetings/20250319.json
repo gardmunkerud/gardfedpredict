@@ -1,0 +1,92 @@
+{
+ "id": "20250319",
+ "date": "2025-03-19",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+ "lo": 4.25,
+ "hi": 4.5,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Christopher J. Waller, who supported no change for the federal funds target range but preferred to continue the current pace of decline in securities holdings.",
+ "changeBps": 0,
+ "tone": 0.333,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0.333,
+  "hawkish": 2,
+  "dovish": 0,
+  "topHawkish": [
+   "solid pace",
+   "reducing its holdings"
+  ],
+  "topDovish": []
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Recent indicators suggest that economic activity has continued to expand at a solid pace. The unemployment rate has stabilized at a low level in recent months, and labor market conditions remain solid. Inflation remains somewhat elevated.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. Uncertainty around the economic outlook has increased. The Committee is attentive to the risks to both sides of its dual mandate.\nIn support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent. In considering the extent and timing of additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage‑backed securities. Beginning in April, the Committee will slow the pace of decline of its securities holdings by reducing the monthly redemption cap on Treasury securities from $25 billion to $5 billion. The Committee will maintain the monthly redemption cap on agency debt and agency mortgage-backed securities at $35 billion. The Committee is strongly committed to supporting maximum employment and returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments.",
+ "diff": [
+  [
+   0,
+   "Recent indicators suggest that economic activity has continued to expand at a solid pace. The unemployment rate has stabilized at a low level in recent months, and labor market conditions remain solid. Inflation remains somewhat elevated.\nThe Committee seeks to achieve maximum employment and inflation at the rate of 2 percent over the longer run. "
+  ],
+  [
+   -1,
+   "The Committee judges that"
+  ],
+  [
+   1,
+   "Uncertainty around"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "risks to achieving its employment and inflation goals are roughly in balance. The "
+  ],
+  [
+   0,
+   "economic outlook "
+  ],
+  [
+   -1,
+   "is uncertain, and the"
+  ],
+  [
+   1,
+   "has increased. The"
+  ],
+  [
+   0,
+   " Committee is attentive to the risks to both sides of its dual mandate.\nIn support of its goals, the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent. In considering the extent and timing of additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data, the evolving outlook, and the balance of risks. The Committee will continue reducing its holdings of Treasury securities and agency debt and agency mortgage‑backed securities. "
+  ],
+  [
+   1,
+   "Beginning in April, the Committee will slow the pace of decline of its securities holdings by reducing the monthly redemption cap on Treasury securities from $25 billion to $5 billion. "
+  ],
+  [
+   0,
+   "The Committee "
+  ],
+  [
+   1,
+   "will maintain the monthly redemption cap on agency debt and agency mortgage-backed securities at $35 billion. The Committee "
+  ],
+  [
+   0,
+   "is strongly committed to supporting maximum employment and returning inflation to its 2 percent objective.\nIn assessing the appropriate stance of monetary policy, the Committee will continue to monitor the implications of incoming information for the economic outlook. The Committee would be prepared to adjust the stance of monetary policy as appropriate if risks emerge that could impede the attainment of the Committee's goals. The Committee's assessments will take into account a wide range of information, including readings on labor market conditions, inflation pressures and inflation expectations, and financial and international developments."
+  ]
+ ],
+ "prevId": "20250129",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20250319.htm",
+  "words": 7258,
+  "tone": 0.268,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

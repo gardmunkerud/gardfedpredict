@@ -1,0 +1,399 @@
+{
+ "id": "20120913",
+ "date": "2012-09-13",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120913a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Jeffrey M. Lacker, who opposed additional asset purchases and preferred to omit the description of the time period over which exceptionally low levels for the federal funds rate are likely to be warranted.",
+ "changeBps": 0,
+ "tone": -0.733,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.733,
+  "hawkish": 0,
+  "dovish": 11,
+  "topHawkish": [],
+  "topDovish": [
+   "accommodation",
+   "accommodative",
+   "asset purchases",
+   "slowed",
+   "subdued"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in August suggests that economic activity has continued to expand at a moderate pace in recent months. Growth in employment has been slow, and the unemployment rate remains elevated. Household spending has continued to advance, but growth in business fixed investment appears to have slowed. The housing sector has shown some further signs of improvement, albeit from a depressed level. Inflation has been subdued, although the prices of some key commodities have increased recently. Longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee is concerned that, without further policy accommodation, economic growth might not be strong enough to generate sustained improvement in labor market conditions. Furthermore, strains in global financial markets continue to pose significant downside risks to the economic outlook. The Committee also anticipates that inflation over the medium term likely would run at or below its 2 percent objective.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at the rate most consistent with its dual mandate, the Committee agreed today to increase policy accommodation by purchasing additional agency mortgage-backed securities at a pace of $40 billion per month. The Committee also will continue through the end of the year its program to extend the average maturity of its holdings of securities as announced in June, and it is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities. These actions, which together will increase the Committee’s holdings of longer-term securities by about $85 billion each month through the end of the year, should put downward pressure on longer-term interest rates, support mortgage markets, and help to make broader financial conditions more accommodative.\nThe Committee will closely monitor incoming information on economic and financial developments in coming months. If the outlook for the labor market does not improve substantially, the Committee will continue its purchases of agency mortgage-backed securities, undertake additional asset purchases, and employ its other policy tools as appropriate until such improvement is achieved in a context of price stability. In determining the size, pace, and composition of its asset purchases, the Committee will, as always, take appropriate account of the likely efficacy and costs of such purchases.\nTo support continued progress toward maximum employment and price stability, the Committee expects that a highly accommodative stance of monetary policy will remain appropriate for a considerable time after the economic recovery strengthens. In particular, the Committee also decided today to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that exceptionally low levels for the federal funds rate are likely to be warranted at least through mid-2015.\nStatement Regarding Transactions in Agency Mortgage-Backed Securities and Treasury Securities",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "June"
+  ],
+  [
+   1,
+   "August"
+  ],
+  [
+   0,
+   " suggests that economic activity "
+  ],
+  [
+   -1,
+   "decelerated somewhat over the first half of this year"
+  ],
+  [
+   1,
+   "has continued to expand at a moderate pace in recent months"
+  ],
+  [
+   0,
+   ". Growth in employment has been slow"
+  ],
+  [
+   -1,
+   " in recent months"
+  ],
+  [
+   0,
+   ", and the unemployment rate remains elevated. "
+  ],
+  [
+   -1,
+   "Business fixed investment"
+  ],
+  [
+   1,
+   "Household spending"
+  ],
+  [
+   0,
+   " has continued to advance"
+  ],
+  [
+   -1,
+   ". Household spending has been rising at a somewhat slower pace than earlier"
+  ],
+  [
+   1,
+   ", but growth"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   -1,
+   "the year"
+  ],
+  [
+   1,
+   "business fixed investment appears to have slowed"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Despite"
+  ],
+  [
+   1,
+   "The housing sector has shown"
+  ],
+  [
+   0,
+   " some further signs of improvement, "
+  ],
+  [
+   -1,
+   "the housing sector remains"
+  ],
+  [
+   1,
+   "albeit from a"
+  ],
+  [
+   0,
+   " depressed "
+  ],
+  [
+   1,
+   "level"
+  ],
+  [
+   0,
+   ". Inflation has "
+  ],
+  [
+   -1,
+   "declined since earlier this year"
+  ],
+  [
+   1,
+   "been subdued"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "mainly reflecting lower"
+  ],
+  [
+   1,
+   "although the"
+  ],
+  [
+   0,
+   " prices of "
+  ],
+  [
+   -1,
+   "crude oil and gasoline, and longer"
+  ],
+  [
+   1,
+   "some key commodities have increased recently. Longer"
+  ],
+  [
+   0,
+   "-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee "
+  ],
+  [
+   -1,
+   "expects"
+  ],
+  [
+   1,
+   "is concerned that, without further policy accommodation,"
+  ],
+  [
+   0,
+   " economic growth "
+  ],
+  [
+   1,
+   "might not be strong enough "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "remain moderate over coming quarters and then to pick up very gradually"
+  ],
+  [
+   1,
+   "generate sustained improvement in labor market conditions"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Consequently, the Committee anticipates that the unemployment rate will decline only slowly toward levels that it judges to be consistent with its dual mandate. "
+  ],
+  [
+   0,
+   "Furthermore, strains in global financial markets continue to pose significant downside risks to the economic outlook. The Committee "
+  ],
+  [
+   1,
+   "also "
+  ],
+  [
+   0,
+   "anticipates that inflation over the medium term "
+  ],
+  [
+   -1,
+   "will"
+  ],
+  [
+   1,
+   "likely would"
+  ],
+  [
+   0,
+   " run at or below "
+  ],
+  [
+   -1,
+   "the rate that it judges most consistent with "
+  ],
+  [
+   0,
+   "its "
+  ],
+  [
+   -1,
+   "dual mandate"
+  ],
+  [
+   1,
+   "2 percent objective"
+  ],
+  [
+   0,
+   ".\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at the rate most consistent with its dual mandate, the Committee "
+  ],
+  [
+   -1,
+   "expects to maintain a highly accommodative stance for monetary policy. In particular, the Committee decided"
+  ],
+  [
+   1,
+   "agreed"
+  ],
+  [
+   0,
+   " today to "
+  ],
+  [
+   -1,
+   "keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that economic conditions"
+  ],
+  [
+   1,
+   "increase policy accommodation by purchasing additional agency mortgage"
+  ],
+  [
+   0,
+   "-"
+  ],
+  [
+   -1,
+   "-including low rates of resource utilization and a subdued outlook for inflation over the medium run--are likely to warrant exceptionally low levels for the federal funds rate"
+  ],
+  [
+   1,
+   "backed securities"
+  ],
+  [
+   0,
+   " at "
+  ],
+  [
+   -1,
+   "least through late 2014"
+  ],
+  [
+   1,
+   "a pace of $40 billion per month"
+  ],
+  [
+   0,
+   ". The Committee also "
+  ],
+  [
+   -1,
+   "decided to"
+  ],
+  [
+   1,
+   "will"
+  ],
+  [
+   0,
+   " continue through the end of the year its program to extend the average maturity of its holdings of securities as announced in June, and it is maintaining its existing policy of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities. "
+  ],
+  [
+   1,
+   "These actions, which together will increase the Committee’s holdings of longer-term securities by about $85 billion each month through the end of the year, should put downward pressure on longer-term interest rates, support mortgage markets, and help to make broader financial conditions more accommodative.\n"
+  ],
+  [
+   0,
+   "The Committee will closely monitor incoming information on economic and financial developments "
+  ],
+  [
+   -1,
+   "and"
+  ],
+  [
+   1,
+   "in coming months. If the outlook for the labor market does not improve substantially, the Committee"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "provide"
+  ],
+  [
+   1,
+   "continue its purchases of agency mortgage-backed securities, undertake"
+  ],
+  [
+   0,
+   " additional "
+  ],
+  [
+   -1,
+   "accommodation as needed to promote a stronger economic recovery"
+  ],
+  [
+   1,
+   "asset purchases,"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "sustained"
+  ],
+  [
+   1,
+   "employ its other policy tools as appropriate until such"
+  ],
+  [
+   0,
+   " improvement "
+  ],
+  [
+   1,
+   "is achieved "
+  ],
+  [
+   0,
+   "in "
+  ],
+  [
+   -1,
+   "labor market conditions in "
+  ],
+  [
+   0,
+   "a context of price stability. "
+  ],
+  [
+   1,
+   "In determining the size, pace, and composition of its asset purchases, the Committee will, as always, take appropriate account of the likely efficacy and costs of such purchases.\nTo support continued progress toward maximum employment and price stability, the Committee expects that a highly accommodative stance of monetary policy will remain appropriate for a considerable time after the economic recovery strengthens. In particular, the Committee also decided today to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that exceptionally low levels for the federal funds rate are likely to be warranted at least through mid-2015.\nStatement Regarding Transactions in Agency Mortgage-Backed Securities and Treasury Securities"
+  ]
+ ],
+ "prevId": "20120801",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20120913.htm",
+  "words": 7433,
+  "tone": -0.722,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": true
+}

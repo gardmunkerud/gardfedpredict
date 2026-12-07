@@ -1,0 +1,240 @@
+{
+ "id": "20190130",
+ "date": "2019-01-30",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20190130a.htm",
+ "lo": 2.25,
+ "hi": 2.5,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.333,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.333,
+  "hawkish": 0,
+  "dovish": 2,
+  "topHawkish": [],
+  "topDovish": [
+   "moderated",
+   "patient"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in December indicates that the labor market has continued to strengthen and that economic activity has been rising at a solid rate. Job gains have been strong, on average, in recent months, and the unemployment rate has remained low. Household spending has continued to grow strongly, while growth of business fixed investment has moderated from its rapid pace earlier last year. On a 12-month basis, both overall inflation and inflation for items other than food and energy remain near 2 percent. Although market-based measures of inflation compensation have moved lower in recent months, survey-based measures of longer-term inflation expectations are little changed.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. In support of these goals, the Committee decided to maintain the target range for the federal funds rate at 2-1/4 to 2-1/2 percent. The Committee continues to view sustained expansion of economic activity, strong labor market conditions, and inflation near the Committee's symmetric 2 percent objective as the most likely outcomes. In light of global economic and financial developments and muted inflation pressures, the Committee will be patient as it determines what future adjustments to the target range for the federal funds rate may be appropriate to support these outcomes.\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "November"
+  ],
+  [
+   1,
+   "December"
+  ],
+  [
+   0,
+   " indicates that the labor market has continued to strengthen and that economic activity has been rising at a "
+  ],
+  [
+   -1,
+   "strong"
+  ],
+  [
+   1,
+   "solid"
+  ],
+  [
+   0,
+   " rate. Job gains have been strong, on average, in recent months, and the unemployment rate has remained low. Household spending has continued to grow strongly, while growth of business fixed investment has moderated from its rapid pace earlier "
+  ],
+  [
+   -1,
+   "in the"
+  ],
+  [
+   1,
+   "last"
+  ],
+  [
+   0,
+   " year. On a 12-month basis, both overall inflation and inflation for items other than food and energy remain near 2 percent. "
+  ],
+  [
+   -1,
+   "Indicators"
+  ],
+  [
+   1,
+   "Although market-based measures"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   1,
+   "inflation compensation have moved lower in recent months, survey-based measures of "
+  ],
+  [
+   0,
+   "longer-term inflation expectations are little changed"
+  ],
+  [
+   -1,
+   ", on balance"
+  ],
+  [
+   0,
+   ".\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. "
+  ],
+  [
+   -1,
+   "The"
+  ],
+  [
+   1,
+   "In support of these goals, the"
+  ],
+  [
+   0,
+   " Committee "
+  ],
+  [
+   -1,
+   "judges that some further gradual increases in"
+  ],
+  [
+   1,
+   "decided to maintain"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "will be consistent with"
+  ],
+  [
+   1,
+   "at 2-1/4 to 2-1/2 percent. The Committee continues to view"
+  ],
+  [
+   0,
+   " sustained expansion of economic activity, strong labor market conditions, and inflation near the Committee's symmetric 2 percent objective "
+  ],
+  [
+   -1,
+   "over"
+  ],
+  [
+   1,
+   "as"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "medium term"
+  ],
+  [
+   1,
+   "most likely outcomes"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "The Committee judges that risks to the economic outlook are roughly balanced, but will continue to monitor"
+  ],
+  [
+   1,
+   "In light of"
+  ],
+  [
+   0,
+   " global economic and financial developments and "
+  ],
+  [
+   -1,
+   "assess their implications for the economic outlook.\nIn view of realized and expected labor market conditions and"
+  ],
+  [
+   1,
+   "muted"
+  ],
+  [
+   0,
+   " inflation "
+  ],
+  [
+   1,
+   "pressures"
+  ],
+  [
+   0,
+   ", the Committee "
+  ],
+  [
+   -1,
+   "decided"
+  ],
+  [
+   1,
+   "will be patient as it determines what future adjustments"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "raise "
+  ],
+  [
+   0,
+   "the target range for the federal funds rate "
+  ],
+  [
+   1,
+   "may be appropriate "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "2-1/4 to 2‑1/2 percent"
+  ],
+  [
+   1,
+   "support these outcomes"
+  ],
+  [
+   0,
+   ".\nIn determining the timing and size of future adjustments to the target range for the federal funds rate, the Committee will assess realized and expected economic conditions relative to its maximum employment objective and its symmetric 2 percent inflation objective. This assessment will take into account a wide range of information, including measures of labor market conditions, indicators of inflation pressures and inflation expectations, and readings on financial and international developments."
+  ]
+ ],
+ "prevId": "20181219",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20190130.htm",
+  "words": 14138,
+  "tone": -0.448,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

@@ -1,0 +1,181 @@
+{
+ "id": "20080916",
+ "date": "2008-09-16",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20080916a.htm",
+ "lo": 2,
+ "hi": 2,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.4,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.4,
+  "hawkish": 1,
+  "dovish": 5,
+  "topHawkish": [
+   "upside risks to inflation"
+  ],
+  "topDovish": [
+   "weakened",
+   "slowed",
+   "softening",
+   "easing",
+   "downside risks"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 2 percent.\nStrains in financial markets have increased significantly and labor markets have weakened further. Economic growth appears to have slowed recently, partly reflecting a softening of household spending. Tight credit conditions, the ongoing housing contraction, and some slowing in export growth are likely to weigh on economic growth over the next few quarters. Over time, the substantial easing of monetary policy, combined with ongoing measures to foster market liquidity, should help to promote moderate economic growth.\nInflation has been high, spurred by the earlier increases in the prices of energy and some other commodities. The Committee expects inflation to moderate later this year and next year, but the inflation outlook remains highly uncertain.\nThe downside risks to growth and the upside risks to inflation are both of significant concern to the Committee. The Committee will monitor economic and financial developments carefully and will act as needed to promote sustainable economic growth and price stability.",
+ "diff": [
+  [
+   0,
+   "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 2 percent.\n"
+  ],
+  [
+   -1,
+   "Economic activity expanded"
+  ],
+  [
+   1,
+   "Strains"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   -1,
+   "the second quarter, partly reflecting growth in consumer spending"
+  ],
+  [
+   1,
+   "financial markets have increased significantly"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "exports. However, "
+  ],
+  [
+   0,
+   "labor markets have "
+  ],
+  [
+   -1,
+   "softened"
+  ],
+  [
+   1,
+   "weakened"
+  ],
+  [
+   0,
+   " further"
+  ],
+  [
+   -1,
+   " and financial markets remain under considerable stress"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   1,
+   "Economic growth appears to have slowed recently, partly reflecting a softening of household spending. "
+  ],
+  [
+   0,
+   "Tight credit conditions, the ongoing housing contraction, and "
+  ],
+  [
+   -1,
+   "elevated energy prices"
+  ],
+  [
+   1,
+   "some slowing in export growth"
+  ],
+  [
+   0,
+   " are likely to weigh on economic growth over the next few quarters. Over time, the substantial easing of monetary policy, combined with ongoing measures to foster market liquidity, should help to promote moderate economic growth.\nInflation has been high, spurred by the earlier increases in the prices of energy and some other commodities"
+  ],
+  [
+   -1,
+   ", and some indicators of inflation expectations have been elevated"
+  ],
+  [
+   0,
+   ". The Committee expects inflation to moderate later this year and next year, but the inflation outlook remains highly uncertain.\n"
+  ],
+  [
+   -1,
+   "Although"
+  ],
+  [
+   1,
+   "The"
+  ],
+  [
+   0,
+   " downside risks to growth "
+  ],
+  [
+   -1,
+   "remain,"
+  ],
+  [
+   1,
+   "and"
+  ],
+  [
+   0,
+   " the upside risks to inflation are "
+  ],
+  [
+   -1,
+   "also"
+  ],
+  [
+   1,
+   "both"
+  ],
+  [
+   0,
+   " of significant concern to the Committee. The Committee will "
+  ],
+  [
+   -1,
+   "continue to "
+  ],
+  [
+   0,
+   "monitor economic and financial developments "
+  ],
+  [
+   1,
+   "carefully "
+  ],
+  [
+   0,
+   "and will act as needed to promote sustainable economic growth and price stability."
+  ]
+ ],
+ "prevId": "20080805",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20080916.htm",
+  "words": 4638,
+  "tone": -0.349,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

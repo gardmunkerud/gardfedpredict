@@ -1,0 +1,125 @@
+{
+ "id": "20261028",
+ "date": "2026-10-28",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+ "lo": 3.75,
+ "hi": 4,
+ "action": "hold",
+ "vote": "10–2",
+ "dissent": "Lisa D. Cook and Beth M. Hammack, who preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.",
+ "changeBps": 0,
+ "tone": 0.429,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0.429,
+  "hawkish": 3,
+  "dovish": 0,
+  "topHawkish": [
+   "strong pace",
+   "robust",
+   "inflation remains elevated"
+  ],
+  "topDovish": []
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated. The accumulation of more information will help the Committee determine the policy stance appropriate to ensure a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.",
+ "diff": [
+  [
+   0,
+   "The Committee decided to "
+  ],
+  [
+   -1,
+   "raise"
+  ],
+  [
+   1,
+   "maintain"
+  ],
+  [
+   0,
+   " the target range for the federal funds rate "
+  ],
+  [
+   -1,
+   "by 1/4 percentage point to"
+  ],
+  [
+   1,
+   "at"
+  ],
+  [
+   0,
+   " 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.\nEconomic activity is expanding at a "
+  ],
+  [
+   -1,
+   "solid"
+  ],
+  [
+   1,
+   "strong"
+  ],
+  [
+   0,
+   " pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.\nInflation remains elevated. "
+  ],
+  [
+   -1,
+   "Today's policy action"
+  ],
+  [
+   1,
+   "The accumulation of more information"
+  ],
+  [
+   0,
+   " will "
+  ],
+  [
+   -1,
+   "support"
+  ],
+  [
+   1,
+   "help the Committee determine the policy stance appropriate to ensure"
+  ],
+  [
+   0,
+   " a "
+  ],
+  [
+   -1,
+   "timelier"
+  ],
+  [
+   1,
+   "timely"
+  ],
+  [
+   0,
+   " return "
+  ],
+  [
+   1,
+   "of inflation "
+  ],
+  [
+   0,
+   "to the Committee's 2 percent goal. The Committee will deliver price stability."
+  ]
+ ],
+ "prevId": "20260916",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+  "words": 6162,
+  "tone": 0.535,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

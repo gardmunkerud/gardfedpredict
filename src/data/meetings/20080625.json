@@ -1,0 +1,284 @@
+{
+ "id": "20080625",
+ "date": "2008-06-25",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20080625a.htm",
+ "lo": 2,
+ "hi": 2,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": 0,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": 0,
+  "hawkish": 2,
+  "dovish": 2,
+  "topHawkish": [
+   "firming",
+   "upside risks to inflation"
+  ],
+  "topDovish": [
+   "easing",
+   "downside risks"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "The Federal Open Market Committee decided today to keep its target for the federal funds rate at 2 percent.\nRecent information indicates that overall economic activity continues to expand, partly reflecting some firming in household spending. However, labor markets have softened further and financial markets remain under considerable stress. Tight credit conditions, the ongoing housing contraction, and the rise in energy prices are likely to weigh on economic growth over the next few quarters.\nThe Committee expects inflation to moderate later this year and next year. However, in light of the continued increases in the prices of energy and some other commodities and the elevated state of some indicators of inflation expectations, uncertainty about the inflation outlook remains high.\nThe substantial easing of monetary policy to date, combined with ongoing measures to foster market liquidity, should help to promote moderate growth over time. Although downside risks to growth remain, they appear to have diminished somewhat, and the upside risks to inflation and inflation expectations have increased. The Committee will continue to monitor economic and financial developments and will act as needed to promote sustainable economic growth and price stability.",
+ "diff": [
+  [
+   0,
+   "The Federal Open Market Committee decided today to "
+  ],
+  [
+   -1,
+   "lower"
+  ],
+  [
+   1,
+   "keep"
+  ],
+  [
+   0,
+   " its target for the federal funds rate "
+  ],
+  [
+   -1,
+   "25 basis points to"
+  ],
+  [
+   1,
+   "at"
+  ],
+  [
+   0,
+   " 2 percent.\nRecent information indicates that "
+  ],
+  [
+   1,
+   "overall "
+  ],
+  [
+   0,
+   "economic activity "
+  ],
+  [
+   -1,
+   "remains weak. Household and business"
+  ],
+  [
+   1,
+   "continues to expand, partly reflecting some firming in household"
+  ],
+  [
+   0,
+   " spending"
+  ],
+  [
+   -1,
+   " has been subdued and"
+  ],
+  [
+   1,
+   ". However,"
+  ],
+  [
+   0,
+   " labor markets have softened further"
+  ],
+  [
+   -1,
+   ". Financial"
+  ],
+  [
+   1,
+   " and financial"
+  ],
+  [
+   0,
+   " markets remain under considerable stress"
+  ],
+  [
+   -1,
+   ", and tight"
+  ],
+  [
+   1,
+   ". Tight"
+  ],
+  [
+   0,
+   " credit conditions"
+  ],
+  [
+   -1,
+   " and"
+  ],
+  [
+   1,
+   ","
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "deepening"
+  ],
+  [
+   1,
+   "ongoing"
+  ],
+  [
+   0,
+   " housing contraction"
+  ],
+  [
+   1,
+   ", and the rise in energy prices "
+  ],
+  [
+   0,
+   "are likely to weigh on economic growth over the next few quarters.\n"
+  ],
+  [
+   -1,
+   "Although readings on core inflation have improved somewhat, energy and other commodity prices have increased, and some indicators of inflation expectations have risen in recent months. "
+  ],
+  [
+   0,
+   "The Committee expects inflation to moderate "
+  ],
+  [
+   -1,
+   "in coming quarters"
+  ],
+  [
+   1,
+   "later this year and next year. However"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   -1,
+   "reflecting a projected leveling-out"
+  ],
+  [
+   1,
+   "in light"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   1,
+   "the continued increases in the prices of "
+  ],
+  [
+   0,
+   "energy and "
+  ],
+  [
+   1,
+   "some "
+  ],
+  [
+   0,
+   "other "
+  ],
+  [
+   -1,
+   "commodity prices"
+  ],
+  [
+   1,
+   "commodities"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "an easing"
+  ],
+  [
+   1,
+   "the elevated state"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "pressures on resource utilization. Still"
+  ],
+  [
+   1,
+   "some indicators of inflation expectations"
+  ],
+  [
+   0,
+   ", uncertainty about the inflation outlook remains high."
+  ],
+  [
+   -1,
+   " It will be necessary to continue to monitor inflation developments carefully."
+  ],
+  [
+   0,
+   "\nThe substantial easing of monetary policy to date, combined with ongoing measures to foster market liquidity, should help to promote moderate growth over time"
+  ],
+  [
+   -1,
+   " and"
+  ],
+  [
+   1,
+   ". Although downside risks"
+  ],
+  [
+   0,
+   " to "
+  ],
+  [
+   -1,
+   "mitigate"
+  ],
+  [
+   1,
+   "growth remain, they appear to have diminished somewhat, and the upside"
+  ],
+  [
+   0,
+   " risks to "
+  ],
+  [
+   -1,
+   "economic activity"
+  ],
+  [
+   1,
+   "inflation and inflation expectations have increased"
+  ],
+  [
+   0,
+   ". The Committee will continue to monitor economic and financial developments and will act as needed to promote sustainable economic growth and price stability."
+  ],
+  [
+   -1,
+   "\nIn a related action, the Board of Governors unanimously approved a 25-basis-point decrease in the discount rate to 2-1/4 percent. In taking this action, the Board approved the requests submitted by the Boards of Directors of the Federal Reserve Banks of New York, Cleveland, Atlanta, and San Francisco."
+  ]
+ ],
+ "prevId": "20080430",
+ "minutes": null,
+ "sep": false
+}

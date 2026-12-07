@@ -1,0 +1,258 @@
+{
+ "id": "20120313",
+ "date": "2012-03-13",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20120313a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Jeffrey M. Lacker, who does not anticipate that economic conditions are likely to warrant exceptionally low levels of the federal funds rate through late 2014.",
+ "changeBps": 0,
+ "tone": -0.556,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.556,
+  "hawkish": 0,
+  "dovish": 5,
+  "topHawkish": [],
+  "topDovish": [
+   "subdued",
+   "downside risks",
+   "accommodative",
+   "exceptionally low"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in January suggests that the economy has been expanding moderately. Labor market conditions have improved further; the unemployment rate has declined notably in recent months but remains elevated. Household spending and business fixed investment have continued to advance. The housing sector remains depressed. Inflation has been subdued in recent months, although prices of crude oil and gasoline have increased lately. Longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects moderate economic growth over coming quarters and consequently anticipates that the unemployment rate will decline gradually toward levels that the Committee judges to be consistent with its dual mandate. Strains in global financial markets have eased, though they continue to pose significant downside risks to the economic outlook. The recent increase in oil and gasoline prices will push up inflation temporarily, but the Committee anticipates that subsequently inflation will run at or below the rate that it judges most consistent with its dual mandate.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at the rate most consistent with its dual mandate, the Committee expects to maintain a highly accommodative stance for monetary policy. In particular, the Committee decided today to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that economic conditions--including low rates of resource utilization and a subdued outlook for inflation over the medium run--are likely to warrant exceptionally low levels for the federal funds rate at least through late 2014.\nThe Committee also decided to continue its program to extend the average maturity of its holdings of securities as announced in September. The Committee is maintaining its existing policies of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. The Committee will regularly review the size and composition of its securities holdings and is prepared to adjust those holdings as appropriate to promote a stronger economic recovery in a context of price stability.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "December"
+  ],
+  [
+   1,
+   "January"
+  ],
+  [
+   0,
+   " suggests that the economy has been expanding moderately"
+  ],
+  [
+   -1,
+   ", notwithstanding some slowing in global growth"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "While indicators point to some further improvement in overall labor"
+  ],
+  [
+   1,
+   "Labor"
+  ],
+  [
+   0,
+   " market conditions"
+  ],
+  [
+   -1,
+   ","
+  ],
+  [
+   1,
+   " have improved further;"
+  ],
+  [
+   0,
+   " the unemployment rate "
+  ],
+  [
+   1,
+   "has declined notably in recent months but "
+  ],
+  [
+   0,
+   "remains elevated. Household spending "
+  ],
+  [
+   -1,
+   "has continued to advance, but growth in"
+  ],
+  [
+   1,
+   "and"
+  ],
+  [
+   0,
+   " business fixed investment "
+  ],
+  [
+   -1,
+   "has slowed, and the"
+  ],
+  [
+   1,
+   "have continued to advance. The"
+  ],
+  [
+   0,
+   " housing sector remains depressed. Inflation has been subdued in recent months, "
+  ],
+  [
+   1,
+   "although prices of crude oil "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "longer"
+  ],
+  [
+   1,
+   "gasoline have increased lately. Longer"
+  ],
+  [
+   0,
+   "-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee expects "
+  ],
+  [
+   1,
+   "moderate "
+  ],
+  [
+   0,
+   "economic growth over coming quarters "
+  ],
+  [
+   -1,
+   "to be modest "
+  ],
+  [
+   0,
+   "and consequently anticipates that the unemployment rate will decline "
+  ],
+  [
+   -1,
+   "only "
+  ],
+  [
+   0,
+   "gradually toward levels that the Committee judges to be consistent with its dual mandate. Strains in global financial markets "
+  ],
+  [
+   1,
+   "have eased, though they "
+  ],
+  [
+   0,
+   "continue to pose significant downside risks to the economic outlook. The "
+  ],
+  [
+   1,
+   "recent increase in oil and gasoline prices will push up inflation temporarily, but the "
+  ],
+  [
+   0,
+   "Committee "
+  ],
+  [
+   -1,
+   "also "
+  ],
+  [
+   0,
+   "anticipates that "
+  ],
+  [
+   -1,
+   "over coming quarters,"
+  ],
+  [
+   1,
+   "subsequently"
+  ],
+  [
+   0,
+   " inflation will run at "
+  ],
+  [
+   -1,
+   "levels at "
+  ],
+  [
+   0,
+   "or below "
+  ],
+  [
+   -1,
+   "those"
+  ],
+  [
+   1,
+   "the rate that it judges most"
+  ],
+  [
+   0,
+   " consistent with "
+  ],
+  [
+   -1,
+   "the Committee's"
+  ],
+  [
+   1,
+   "its"
+  ],
+  [
+   0,
+   " dual mandate.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at "
+  ],
+  [
+   -1,
+   "levels"
+  ],
+  [
+   1,
+   "the rate most"
+  ],
+  [
+   0,
+   " consistent with "
+  ],
+  [
+   -1,
+   "the"
+  ],
+  [
+   1,
+   "its"
+  ],
+  [
+   0,
+   " dual mandate, the Committee expects to maintain a highly accommodative stance for monetary policy. In particular, the Committee decided today to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that economic conditions--including low rates of resource utilization and a subdued outlook for inflation over the medium run--are likely to warrant exceptionally low levels for the federal funds rate at least through late 2014.\nThe Committee also decided to continue its program to extend the average maturity of its holdings of securities as announced in September. The Committee is maintaining its existing policies of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. The Committee will regularly review the size and composition of its securities holdings and is prepared to adjust those holdings as appropriate to promote a stronger economic recovery in a context of price stability."
+  ]
+ ],
+ "prevId": "20120125",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20120313.htm",
+  "words": 6306,
+  "tone": -0.702,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

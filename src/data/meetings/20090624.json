@@ -1,0 +1,298 @@
+{
+ "id": "20090624",
+ "date": "2009-06-24",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20090624a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": null,
+ "changeBps": 0,
+ "tone": -0.5,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.5,
+  "hawkish": 0,
+  "dovish": 4,
+  "topHawkish": [],
+  "topDovish": [
+   "weak",
+   "subdued",
+   "exceptionally low",
+   "extended period"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in April suggests that the pace of economic contraction is slowing. Conditions in financial markets have generally improved in recent months. Household spending has shown further signs of stabilizing but remains constrained by ongoing job losses, lower housing wealth, and tight credit. Businesses are cutting back on fixed investment and staffing but appear to be making progress in bringing inventory stocks into better alignment with sales. Although economic activity is likely to remain weak for a time, the Committee continues to anticipate that policy actions to stabilize financial markets and institutions, fiscal and monetary stimulus, and market forces will contribute to a gradual resumption of sustainable economic growth in a context of price stability.\nThe prices of energy and other commodities have risen of late. However, substantial resource slack is likely to dampen cost pressures, and the Committee expects that inflation will remain subdued for some time.\nIn these circumstances, the Federal Reserve will employ all available tools to promote economic recovery and to preserve price stability. The Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and continues to anticipate that economic conditions are likely to warrant exceptionally low levels of the federal funds rate for an extended period. As previously announced, to provide support to mortgage lending and housing markets and to improve overall conditions in private credit markets, the Federal Reserve will purchase a total of up to $1.25 trillion of agency mortgage-backed securities and up to $200 billion of agency debt by the end of the year. In addition, the Federal Reserve will buy up to $300 billion of Treasury securities by autumn. The Committee will continue to evaluate the timing and overall amounts of its purchases of securities in light of the evolving economic outlook and conditions in financial markets. The Federal Reserve is monitoring the size and composition of its balance sheet and will make adjustments to its credit and liquidity programs as warranted.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "March indicates"
+  ],
+  [
+   1,
+   "April suggests"
+  ],
+  [
+   0,
+   " that the "
+  ],
+  [
+   -1,
+   "economy has continued to contract, though the "
+  ],
+  [
+   0,
+   "pace of "
+  ],
+  [
+   1,
+   "economic "
+  ],
+  [
+   0,
+   "contraction "
+  ],
+  [
+   -1,
+   "appears to be somewhat slower"
+  ],
+  [
+   1,
+   "is slowing"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   1,
+   "Conditions in financial markets have generally improved in recent months. "
+  ],
+  [
+   0,
+   "Household spending has shown "
+  ],
+  [
+   1,
+   "further "
+  ],
+  [
+   0,
+   "signs of stabilizing but remains constrained by ongoing job losses, lower housing wealth, and tight credit. "
+  ],
+  [
+   -1,
+   "Weak sales prospects and difficulties in obtaining credit have led businesses to cut"
+  ],
+  [
+   1,
+   "Businesses are cutting"
+  ],
+  [
+   0,
+   " back on "
+  ],
+  [
+   -1,
+   "inventories, "
+  ],
+  [
+   0,
+   "fixed investment"
+  ],
+  [
+   -1,
+   ","
+  ],
+  [
+   0,
+   " and staffing "
+  ],
+  [
+   1,
+   "but appear to be making progress in bringing inventory stocks into better alignment with sales"
+  ],
+  [
+   0,
+   ". Although "
+  ],
+  [
+   -1,
+   "the "
+  ],
+  [
+   0,
+   "economic "
+  ],
+  [
+   -1,
+   "outlook has improved modestly since the March meeting, partly reflecting some easing of financial market conditions, economic "
+  ],
+  [
+   0,
+   "activity is likely to remain weak for a time"
+  ],
+  [
+   -1,
+   ". Nonetheless"
+  ],
+  [
+   0,
+   ", the Committee continues to anticipate that policy actions to stabilize financial markets and institutions, fiscal and monetary stimulus, and market forces will contribute to a gradual resumption of sustainable economic growth in a context of price stability.\n"
+  ],
+  [
+   -1,
+   "In light"
+  ],
+  [
+   1,
+   "The prices"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "increasing economic slack here"
+  ],
+  [
+   1,
+   "energy"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "abroad"
+  ],
+  [
+   1,
+   "other commodities have risen of late. However"
+  ],
+  [
+   0,
+   ", "
+  ],
+  [
+   1,
+   "substantial resource slack is likely to dampen cost pressures, and "
+  ],
+  [
+   0,
+   "the Committee expects that inflation will remain subdued"
+  ],
+  [
+   -1,
+   ". Moreover, the Committee sees some risk that inflation could persist"
+  ],
+  [
+   0,
+   " for "
+  ],
+  [
+   -1,
+   "a"
+  ],
+  [
+   1,
+   "some"
+  ],
+  [
+   0,
+   " time"
+  ],
+  [
+   -1,
+   " below rates that best foster economic growth and price stability in the longer term"
+  ],
+  [
+   0,
+   ".\nIn these circumstances, the Federal Reserve will employ all available tools to promote economic recovery and to preserve price stability. The Committee will maintain the target range for the federal funds rate at 0 to 1/4 percent and "
+  ],
+  [
+   -1,
+   "anticipates"
+  ],
+  [
+   1,
+   "continues to anticipate"
+  ],
+  [
+   0,
+   " that economic conditions are likely to warrant exceptionally low levels of the federal funds rate for an extended period. As previously announced, to provide support to mortgage lending and housing markets and to improve overall conditions in private credit markets, the Federal Reserve will purchase a total of up to $1.25 trillion of agency mortgage-backed securities and up to $200 billion of agency debt by the end of the year. In addition, the Federal Reserve will buy up to $300 billion of Treasury securities by autumn. The Committee will continue to evaluate the timing and overall amounts of its purchases of securities in light of the evolving economic outlook and conditions in financial markets. The Federal Reserve is "
+  ],
+  [
+   -1,
+   "facilitating"
+  ],
+  [
+   1,
+   "monitoring"
+  ],
+  [
+   0,
+   " the "
+  ],
+  [
+   -1,
+   "extension of credit to households and businesses and supporting the functioning of financial markets through a range of liquidity programs. The Committee will continue to carefully monitor the "
+  ],
+  [
+   0,
+   "size and composition of "
+  ],
+  [
+   -1,
+   "the Federal Reserve's"
+  ],
+  [
+   1,
+   "its"
+  ],
+  [
+   0,
+   " balance sheet "
+  ],
+  [
+   -1,
+   "in light of financial "
+  ],
+  [
+   0,
+   "and "
+  ],
+  [
+   -1,
+   "economic developments"
+  ],
+  [
+   1,
+   "will make adjustments to its credit and liquidity programs as warranted"
+  ],
+  [
+   0,
+   "."
+  ]
+ ],
+ "prevId": "20090429",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20090624.htm",
+  "words": 8291,
+  "tone": -0.704,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

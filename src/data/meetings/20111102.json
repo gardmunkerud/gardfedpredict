@@ -1,0 +1,319 @@
+{
+ "id": "20111102",
+ "date": "2011-11-02",
+ "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20111102a.htm",
+ "lo": 0,
+ "hi": 0.25,
+ "action": "hold",
+ "vote": null,
+ "dissent": "Charles L. Evans, who supported additional policy accommodation at this time.",
+ "changeBps": 0,
+ "tone": -0.556,
+ "toneSource": "lexicon",
+ "lexicon": {
+  "score": -0.556,
+  "hawkish": 0,
+  "dovish": 5,
+  "topHawkish": [],
+  "topDovish": [
+   "weak",
+   "moderated",
+   "downside risks",
+   "subdued",
+   "exceptionally low"
+  ]
+ },
+ "summary": null,
+ "keyChanges": null,
+ "marketImplications": null,
+ "signals": null,
+ "text": "Information received since the Federal Open Market Committee met in September indicates that economic growth strengthened somewhat in the third quarter, reflecting in part a reversal of the temporary factors that had weighed on growth earlier in the year. Nonetheless, recent indicators point to continuing weakness in overall labor market conditions, and the unemployment rate remains elevated. Household spending has increased at a somewhat faster pace in recent months. Business investment in equipment and software has continued to expand, but investment in nonresidential structures is still weak, and the housing sector remains depressed. Inflation appears to have moderated since earlier in the year as prices of energy and some commodities have declined from their peaks. Longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee continues to expect a moderate pace of economic growth over coming quarters and consequently anticipates that the unemployment rate will decline only gradually toward levels that the Committee judges to be consistent with its dual mandate. Moreover, there are significant downside risks to the economic outlook, including strains in global financial markets. The Committee also anticipates that inflation will settle, over coming quarters, at levels at or below those consistent with the Committee's dual mandate as the effects of past energy and other commodity price increases dissipate further. However, the Committee will continue to pay close attention to the evolution of inflation and inflation expectations.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at levels consistent with the dual mandate, the Committee decided today to continue its program to extend the average maturity of its holdings of securities as announced in September. The Committee is maintaining its existing policies of reinvesting principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities and of rolling over maturing Treasury securities at auction. The Committee will regularly review the size and composition of its securities holdings and is prepared to adjust those holdings as appropriate.\nThe Committee also decided to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that economic conditions--including low rates of resource utilization and a subdued outlook for inflation over the medium run--are likely to warrant exceptionally low levels for the federal funds rate at least through mid-2013.\nThe Committee will continue to assess the economic outlook in light of incoming information and is prepared to employ its tools to promote a stronger economic recovery in a context of price stability.",
+ "diff": [
+  [
+   0,
+   "Information received since the Federal Open Market Committee met in "
+  ],
+  [
+   -1,
+   "August"
+  ],
+  [
+   1,
+   "September"
+  ],
+  [
+   0,
+   " indicates that economic growth "
+  ],
+  [
+   -1,
+   "remains slow"
+  ],
+  [
+   1,
+   "strengthened somewhat in the third quarter, reflecting in part a reversal of the temporary factors that had weighed on growth earlier in the year"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Recent"
+  ],
+  [
+   1,
+   "Nonetheless, recent"
+  ],
+  [
+   0,
+   " indicators point to continuing weakness in overall labor market conditions, and the unemployment rate remains elevated. Household spending has "
+  ],
+  [
+   -1,
+   "been increasing"
+  ],
+  [
+   1,
+   "increased"
+  ],
+  [
+   0,
+   " at "
+  ],
+  [
+   -1,
+   "only "
+  ],
+  [
+   0,
+   "a "
+  ],
+  [
+   -1,
+   "modest"
+  ],
+  [
+   1,
+   "somewhat faster"
+  ],
+  [
+   0,
+   " pace in recent months"
+  ],
+  [
+   -1,
+   " despite some recovery in sales of motor vehicles as supply-chain disruptions eased"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "Investment"
+  ],
+  [
+   1,
+   "Business investment"
+  ],
+  [
+   0,
+   " in "
+  ],
+  [
+   1,
+   "equipment and software has continued to expand, but investment in "
+  ],
+  [
+   0,
+   "nonresidential structures is still weak, and the housing sector remains depressed. "
+  ],
+  [
+   -1,
+   "However, business investment in equipment and software continues to expand. "
+  ],
+  [
+   0,
+   "Inflation appears to have moderated since earlier in the year as prices of energy and some commodities have declined from their peaks. Longer-term inflation expectations have remained stable.\nConsistent with its statutory mandate, the Committee seeks to foster maximum employment and price stability. The Committee continues to expect "
+  ],
+  [
+   -1,
+   "some pickup in the"
+  ],
+  [
+   1,
+   "a moderate"
+  ],
+  [
+   0,
+   " pace of "
+  ],
+  [
+   -1,
+   "recovery"
+  ],
+  [
+   1,
+   "economic growth"
+  ],
+  [
+   0,
+   " over coming quarters "
+  ],
+  [
+   -1,
+   "but"
+  ],
+  [
+   1,
+   "and consequently"
+  ],
+  [
+   0,
+   " anticipates that the unemployment rate will decline only gradually toward levels that the Committee judges to be consistent with its dual mandate. Moreover, there are significant downside risks to the economic outlook, including strains in global financial markets. The Committee also anticipates that inflation will settle, over coming quarters, at levels at or below those consistent with the Committee's dual mandate as the effects of past energy and other commodity price increases dissipate further. However, the Committee will continue to pay close attention to the evolution of inflation and inflation expectations.\nTo support a stronger economic recovery and to help ensure that inflation, over time, is at levels consistent with the dual mandate, the Committee decided today to "
+  ],
+  [
+   1,
+   "continue its program to "
+  ],
+  [
+   0,
+   "extend the average maturity of its holdings of securities "
+  ],
+  [
+   1,
+   "as announced in September"
+  ],
+  [
+   0,
+   ". The Committee "
+  ],
+  [
+   -1,
+   "intends to purchase, by the end"
+  ],
+  [
+   1,
+   "is maintaining its existing policies"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "June 2012, $400 billion"
+  ],
+  [
+   1,
+   "reinvesting principal payments from its holdings"
+  ],
+  [
+   0,
+   " of "
+  ],
+  [
+   -1,
+   "Treasury"
+  ],
+  [
+   1,
+   "agency debt and agency mortgage-backed"
+  ],
+  [
+   0,
+   " securities "
+  ],
+  [
+   -1,
+   "with remaining maturities of 6 years to 30 years"
+  ],
+  [
+   1,
+   "in agency mortgage-backed securities"
+  ],
+  [
+   0,
+   " and "
+  ],
+  [
+   -1,
+   "to sell an equal amount "
+  ],
+  [
+   0,
+   "of "
+  ],
+  [
+   1,
+   "rolling over maturing "
+  ],
+  [
+   0,
+   "Treasury securities "
+  ],
+  [
+   -1,
+   "with remaining maturities of 3 years or less"
+  ],
+  [
+   1,
+   "at auction"
+  ],
+  [
+   0,
+   ". "
+  ],
+  [
+   -1,
+   "This program should put downward pressure on longer-term interest rates and help make broader financial conditions more accommodative. "
+  ],
+  [
+   0,
+   "The Committee will regularly review the size and composition of its securities holdings and is prepared to adjust those holdings as appropriate.\n"
+  ],
+  [
+   -1,
+   "To help support conditions in mortgage markets, the Committee will now reinvest principal payments from its holdings of agency debt and agency mortgage-backed securities in agency mortgage-backed securities. In addition, the Committee will maintain its existing policy of rolling over maturing Treasury securities at auction.\n"
+  ],
+  [
+   0,
+   "The Committee also decided to keep the target range for the federal funds rate at 0 to 1/4 percent and currently anticipates that economic conditions--including low rates of resource utilization and a subdued outlook for inflation over the medium run--are likely to warrant exceptionally low levels for the federal funds rate at least through mid-2013.\nThe Committee "
+  ],
+  [
+   -1,
+   "discussed the range of policy tools available to promote a stronger economic recovery in a context of price stability. It "
+  ],
+  [
+   0,
+   "will continue to assess the economic outlook in light of incoming information and is prepared to employ its tools "
+  ],
+  [
+   -1,
+   "as appropriate.\nRelated Information\nMaturity Extension Program and Reinvestment Policy\nFrequently Asked Questions: Maturity Extension Program and Reinvestment Policy\nCurrent FAQs\nWhat is the Federal Reserve's maturity extension program (referred "
+  ],
+  [
+   0,
+   "to "
+  ],
+  [
+   -1,
+   "by some as \"operation twist\") and what is its purpose?"
+  ],
+  [
+   1,
+   "promote a stronger economic recovery in a context of price stability."
+  ]
+ ],
+ "prevId": "20110921",
+ "minutes": {
+  "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20111102.htm",
+  "words": 7705,
+  "tone": -0.71,
+  "toneSource": "lexicon",
+  "summary": null,
+  "keyPoints": null
+ },
+ "sep": false
+}

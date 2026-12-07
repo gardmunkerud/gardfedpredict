@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FedPredict
 
-## Getting Started
+What the Federal Reserve says, and what it means for rates. A static Next.js site (deployed on Vercel). It has three parts:
 
-First, run the development server:
+- **Tone tracker.** Every FOMC statement, set of minutes, speech and testimony since 2008 is scored from −1 (dovish) to +1 (hawkish).
+- **Statement diffs.** Each statement is compared word by word with the previous one, alongside a plain-English summary.
+- **Rate odds.** A transparent model estimates the next FOMC decision from Treasury bills and Fed tone.
+
+## Data pipeline (run locally, then commit `src/data` and `data/analysis`)
+
+| Step | Command | What it does |
+|---|---|---|
+| 1 | `npm run data:fed` | Downloads new statements, minutes, projections (SEP), speeches and testimony from federalreserve.gov into `data/raw` (git-ignored cache). |
+| 2 | `npm run data:market` | Rates from the NY Fed, yields from the U.S. Treasury, CPI and unemployment from BLS → `src/data/market.json`. |
+| 3 | `npm run data:analyze -- plan` | Shows which documents lack a Claude analysis and estimates the cost. |
+|   | `npm run data:analyze -- sync` | Analyses missing documents now (use after a single new release). |
+|   | `npm run data:analyze -- submit` / `collect` | Backfills many documents as one Message Batch (50 % cheaper). |
+| 4 | `npm run data:build` | Builds `src/data/*.json` (meetings, diffs, tone, speeches, odds). |
+
+`npm run refresh` runs steps 1, 2 and 4. Claude analysis needs `ANTHROPIC_API_KEY` in `.env.local`. That file is git-ignored and must never be committed.
+
+## After an FOMC meeting
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run refresh
+npm run data:analyze -- sync
+npm run data:build
+npm run dev            # check on http://localhost:3400
+git add -A && git commit -m "Data: FOMC <date>" && git push   # Vercel redeploys automatically
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Development
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm install
+npx next dev -p 3400
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Sources: Board of Governors of the Federal Reserve System, Federal Reserve Bank of New York, U.S. Department of the Treasury, U.S. Bureau of Labor Statistics. Not investment advice.
