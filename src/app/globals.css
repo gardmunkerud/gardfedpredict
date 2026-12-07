@@ -1,42 +1,140 @@
 @import "tailwindcss";
 
-/* FedPredict – dark "terminal" theme */
+/* FedPredict – same design language as Feltverdi.no: light grey canvas, white rounded tiles,
+   frosted navigation, one blue accent, pill controls, large tight headlines. Dark mode follows the system. */
 :root {
-  --bg: #07090d;
-  --panel: #0e131a;
-  --panel-2: #131a23;
-  --line: #1e2733;
-  --text: #d7dde5;
-  --muted: #7d8896;
-  --amber: #f5a524;   /* brand / highlights */
-  --hawk: #ff6b57;    /* hawkish = tighter */
-  --dove: #3fc1ff;    /* dovish = easier */
-  --up: #3ddc97;
-  --down: #ff6b57;
+  --bg: #f5f5f7;
+  --bg-2: #fbfbfd;
+  --surface: #ffffff;
+  --surface-2: #f0f0f3;
+  --border: #d2d2d7;
+  --hairline: rgba(0, 0, 0, 0.08);
+  --text: #1d1d1f;
+  --text-2: #424245;
+  --muted: #6e6e73;
+  --accent: #0071e3;
+  --link: #0066cc;
+  --accent-soft: rgba(0, 113, 227, 0.10);
+  --hawk: #e5483e;   /* hawkish = tighter policy (chart marks validated for CVD on both surfaces) */
+  --dove: #1a7fe8;   /* dovish = easier policy */
+  --rate: #d27a00;   /* policy-rate line */
+  --pos: #248a3d;
+  --neg: #d70015;
+  --grid: rgba(0, 0, 0, 0.06);
+  --nav-bg: rgba(251, 251, 253, 0.8);
+  --tip-bg: #ffffff;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #000000; --bg-2: #1c1c1e; --surface: #1c1c1e; --surface-2: #2c2c2e;
+    --border: #38383a; --hairline: rgba(255, 255, 255, 0.1);
+    --text: #f5f5f7; --text-2: #d2d2d7; --muted: #8e8e93;
+    --accent: #2997ff; --link: #2997ff; --accent-soft: rgba(41, 151, 255, 0.16);
+    --pos: #30d158; --neg: #ff453a; --grid: rgba(255, 255, 255, 0.08);
+    --nav-bg: rgba(22, 22, 23, 0.8); --tip-bg: #2c2c2e; --shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+    color-scheme: dark;
+  }
 }
 
 @theme inline {
   --color-bg: var(--bg);
-  --color-panel: var(--panel);
-  --color-panel-2: var(--panel-2);
-  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--hairline);
   --color-text: var(--text);
+  --color-text-2: var(--text-2);
   --color-muted: var(--muted);
-  --color-amber: var(--amber);
+  --color-accent: var(--accent);
+  --color-link: var(--link);
   --color-hawk: var(--hawk);
   --color-dove: var(--dove);
-  --color-up: var(--up);
-  --color-down: var(--down);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-pos: var(--pos);
+  --color-neg: var(--neg);
+  --font-sans: var(--font-inter);
 }
 
-html { background: var(--bg); color-scheme: dark; }
-body { background: var(--bg); color: var(--text); font-family: var(--font-geist-sans), system-ui, sans-serif; }
-.num { font-family: var(--font-geist-mono), ui-monospace, monospace; font-variant-numeric: tabular-nums; }
-a { color: inherit; }
-.card { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
-.label { font-family: var(--font-geist-mono), monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-.diff-add { background: rgba(61, 220, 151, .16); color: #9ff0c9; text-decoration: none; }
-.diff-del { background: rgba(255, 107, 87, .14); color: #ff9d90; text-decoration: line-through; margin-right: 3px; }
-::selection { background: rgba(245, 165, 36, .35); }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 17px; line-height: 1.47; letter-spacing: -0.022em;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+}
+@layer base {
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: clamp(34px, 5.4vw, 56px); font-weight: 650; line-height: 1.06; letter-spacing: -0.03em; }
+}
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+::selection { background: var(--accent-soft); }
+
+h2.title { font-size: 24px; font-weight: 650; line-height: 1.16; letter-spacing: -0.02em; }
+
+/* Frosted global nav */
+.top { position: sticky; top: 0; z-index: 1000; background: var(--nav-bg); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); }
+.nav a { color: var(--text); opacity: .8; font-size: 13px; font-weight: 450; letter-spacing: -0.01em; text-decoration: none; transition: opacity .2s; }
+.nav a:hover, .nav a.active { opacity: 1; }
+.nav a.active { font-weight: 600; }
+/* Local bar under the nav (market snapshot), like Feltverdi's assumptions bar */
+.subbar { background: var(--nav-bg); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.pill { display: inline-flex; align-items: baseline; gap: 6px; background: var(--surface-2); color: var(--text); font-size: 13px; padding: 5px 13px; border-radius: 980px; letter-spacing: -0.01em; white-space: nowrap; }
+.pill .k { color: var(--muted); }
+.pill .v { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* Tiles */
+.card { background: var(--surface); border-radius: var(--radius); padding: 28px; min-width: 0; }
+.card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.card-title { font-size: 21px; font-weight: 650; letter-spacing: -0.02em; line-height: 1.2; }
+.label { font-size: 14px; line-height: 1.3; color: var(--muted); font-weight: 500; letter-spacing: -0.01em; }
+.kpi-v { font-size: 30px; line-height: 1.15; font-weight: 650; letter-spacing: -0.025em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.eyebrow { display: block; font-size: 21px; font-weight: 600; letter-spacing: -0.015em; color: var(--accent); }
+.hero-value { font-size: clamp(64px, 11vw, 128px); font-weight: 700; letter-spacing: -0.045em; line-height: 1; font-variant-numeric: tabular-nums;
+  background: linear-gradient(180deg, var(--text) 30%, color-mix(in srgb, var(--text) 60%, var(--muted))); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero-sub { color: var(--muted); font-size: 21px; line-height: 1.38; letter-spacing: -0.02em; }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+.note { font-size: 12px; line-height: 1.5; color: var(--muted); letter-spacing: -0.005em; }
+
+/* Tags (pills) */
+.tag { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; padding: 4px 11px; border-radius: 980px; background: var(--surface-2); color: var(--text-2); letter-spacing: -0.005em; white-space: nowrap; width: fit-content; }
+.tag.hawk { color: var(--hawk); background: color-mix(in srgb, var(--hawk) 12%, transparent); }
+.tag.dove { color: var(--dove); background: color-mix(in srgb, var(--dove) 13%, transparent); }
+.tag .n { opacity: .75; font-variant-numeric: tabular-nums; }
+
+/* Tables */
+table.tbl { width: 100%; border-collapse: collapse; font-size: 14px; letter-spacing: -0.01em; }
+.tbl th, .tbl td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--hairline); white-space: nowrap; }
+.tbl th { font-size: 12px; color: var(--muted); font-weight: 600; }
+.tbl tbody tr { transition: background .15s; }
+.tbl tbody tr:hover { background: var(--bg); }
+
+/* Inputs */
+.field { font: inherit; font-size: 15px; color: var(--text); background: var(--bg-2); border: 1px solid var(--border); border-radius: 980px; padding: 9px 16px; letter-spacing: -0.01em; }
+.field:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.btn-ghost { appearance: none; border: 1px solid var(--link); color: var(--link); background: transparent; font: inherit; font-size: 14px; padding: 7px 18px; border-radius: 980px; cursor: pointer; transition: background .2s, color .2s; }
+.btn-ghost:hover { background: var(--link); color: #fff; }
+
+/* Statement diff */
+.diff-add { background: color-mix(in srgb, var(--pos) 16%, transparent); color: var(--text); border-radius: 3px; text-decoration: none; }
+.diff-del { background: color-mix(in srgb, var(--neg) 12%, transparent); color: var(--muted); border-radius: 3px; text-decoration: line-through; margin-right: 3px; }
+
+/* Phone: bottom tab bar (same pattern as Feltverdi) */
+.mnav { display: none; }
+@media (max-width: 767px) {
+  .mnav { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; bottom: 0; left: 0; right: 0; z-index: 1000; background: var(--nav-bg); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-top: 1px solid var(--hairline); padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); }
+  .mnav a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 52px; color: var(--muted); font-size: 11px; font-weight: 500; letter-spacing: -0.01em; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+  .mnav a.active { color: var(--accent); }
+  .mnav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .card { padding: 20px; }
+  .hero-sub { font-size: 18px; }
+  .kpi-v { font-size: 24px; }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}
+
+/* Recharts: let tooltips and text follow the theme */
+.recharts-default-tooltip { border-radius: 12px !important; }
+.recharts-legend-item-text { color: var(--muted) !important; }

@@ -1,13 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Geist, Geist_Mono } from 'next/font/google';
-import Nav from '@/components/Nav';
+import { Inter } from 'next/font/google';
+import { DesktopNav, MobileNav } from '@/components/Nav';
 import { summary, market } from '@/lib/data';
 import { fmtDate, range } from '@/lib/format';
 import './globals.css';
 
-const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] });
-const geistMono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
+const inter = Inter({ variable: '--font-inter', subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: { default: 'FedPredict – what the Fed says, and what it means for rates', template: '%s · FedPredict' },
@@ -18,34 +17,37 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   const L = market.latest;
   const next = summary.upcoming[0];
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html lang="en" className={`${inter.variable} h-full`}>
       <body className="flex min-h-full flex-col">
-        <header className="relative border-b border-line bg-[#0a0d12]">
-          <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
-            <Link href="/" className="flex items-center gap-2">
-              <span className="num rounded bg-amber px-1.5 py-0.5 text-xs font-bold text-black">FP</span>
-              <span className="font-semibold tracking-tight">FedPredict</span>
+        <header className="top">
+          <div className="mx-auto flex h-[52px] max-w-[1180px] items-center gap-7 px-[22px]">
+            <Link href="/" className="flex items-center gap-2.5 text-text no-underline hover:no-underline">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/logo.svg" alt="" width={28} height={28} className="rounded-[7px]" />
+              <span className="text-[19px] font-[650] tracking-[-0.02em]">FedPredict</span>
             </Link>
-            <Nav />
-          </div>
-          <div className="border-t border-line">
-            <div className="num mx-auto flex max-w-7xl gap-6 overflow-x-auto whitespace-nowrap px-4 py-1.5 text-xs text-muted">
-              <span>FED FUNDS <b className="text-text">{range(L.lo ?? null, L.hi ?? null)}</b></span>
-              <span>EFFR <b className="text-text">{L.effr?.toFixed(2)}%</b></span>
-              <span>2Y <b className="text-text">{L.t2y?.toFixed(2)}%</b></span>
-              <span>10Y <b className="text-text">{L.t10y?.toFixed(2)}%</b></span>
-              {next && <span>NEXT FOMC <b className="text-amber">{fmtDate(next.date)}</b>{next.sep ? ' · with projections' : ''}</span>}
-              <span>DATA AS OF {fmtDate(L.date)}</span>
-            </div>
+            <DesktopNav />
           </div>
         </header>
-        <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6">{children}</main>
-        <footer className="border-t border-line">
-          <div className="mx-auto max-w-7xl px-4 py-5 text-xs leading-relaxed text-muted">
-            FedPredict analyses public communication from the Federal Reserve. Sources: Board of Governors of the Federal Reserve System, Federal Reserve Bank of New York, U.S. Treasury, U.S. Bureau of Labor Statistics.
-            Analysis and probabilities are model estimates, not investment advice. Not affiliated with the Federal Reserve.
+        <div className="subbar">
+          <div className="mx-auto flex max-w-[1180px] items-center gap-2 overflow-x-auto px-[22px] py-2 [scrollbar-width:none]">
+            <span className="mr-2 shrink-0 text-[15px] font-semibold tracking-[-0.015em]">Markets</span>
+            <span className="pill"><span className="k">Fed funds</span><span className="v">{range(L.lo ?? null, L.hi ?? null)}</span></span>
+            <span className="pill"><span className="k">EFFR</span><span className="v">{L.effr?.toFixed(2)}%</span></span>
+            <span className="pill"><span className="k">2-year</span><span className="v">{L.t2y?.toFixed(2)}%</span></span>
+            <span className="pill"><span className="k">10-year</span><span className="v">{L.t10y?.toFixed(2)}%</span></span>
+            {next && <span className="pill"><span className="k">Next FOMC</span><span className="v">{fmtDate(next.date)}</span></span>}
+            <span className="ml-auto shrink-0 pl-3 text-[12px] text-muted">As of {fmtDate(L.date)}</span>
+          </div>
+        </div>
+        <main className="mx-auto w-full max-w-[1180px] flex-1 px-[22px] pb-20 pt-10">{children}</main>
+        <footer className="mx-auto w-full max-w-[1180px] px-[22px] pb-10">
+          <div className="note border-t border-[var(--border)] pt-4">
+            <p>FedPredict analyses public communication from the Federal Reserve. Sources: Board of Governors of the Federal Reserve System, Federal Reserve Bank of New York, U.S. Department of the Treasury, U.S. Bureau of Labor Statistics.</p>
+            <p className="mt-1">Analysis and probabilities are model estimates, not investment advice. Not affiliated with the Federal Reserve.</p>
           </div>
         </footer>
+        <MobileNav />
       </body>
     </html>
   );

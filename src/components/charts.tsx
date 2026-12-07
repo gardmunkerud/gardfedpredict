@@ -1,14 +1,14 @@
 'use client';
-// Chart components (Recharts). Mark colours are validated for colour-vision deficiency on the
-// dark panel surface: amber #d18614, dove/blue #2aa8e6, hawk/red #f0563f; neutral grey for "hold".
+// Chart components (Recharts). Mark colours are validated for colour-vision deficiency on both the light
+// (#ffffff) and dark (#1c1c1e) tile surfaces: orange #d27a00, blue #1a7fe8, red #e5483e; grey for neutral.
 import {
   ResponsiveContainer, ComposedChart, BarChart, Bar, Line, LineChart, XAxis, YAxis, Tooltip, CartesianGrid,
   ReferenceLine, Cell, Scatter, Legend, LabelList,
 } from 'recharts';
 
-export const C = { amber: '#d18614', dove: '#2aa8e6', hawk: '#f0563f', grey: '#5d6773', grid: '#1b232d', axis: '#7d8896', text: '#d7dde5', surface: '#0e131a' };
-const tick = { fill: C.axis, fontSize: 11, fontFamily: 'var(--font-geist-mono)' };
-const tipStyle = { background: '#131a23', border: '1px solid #26313e', borderRadius: 6, fontSize: 12, color: C.text };
+import { C } from '@/lib/colors';
+const tick = { fill: C.axis, fontSize: 12 };
+const tipStyle = { background: 'var(--tip-bg)', border: 'none', borderRadius: 12, boxShadow: '0 8px 30px rgba(0,0,0,.16)', fontSize: 13, color: 'var(--text)', padding: '8px 12px' };
 const yearTick = (d: string) => d.slice(0, 4);
 const toneFill = (t: number) => (t >= 0.15 ? C.hawk : t <= -0.15 ? C.dove : C.grey);
 
@@ -21,7 +21,7 @@ export function ToneBars({ data, height = 190 }: { data: { date: string; tone: n
         <XAxis dataKey="date" tick={tick} tickFormatter={yearTick} interval="preserveStartEnd" minTickGap={40} axisLine={{ stroke: C.grid }} tickLine={false} />
         <YAxis domain={[-1, 1]} ticks={[-1, -0.5, 0, 0.5, 1]} tick={tick} axisLine={false} tickLine={false} />
         <ReferenceLine y={0} stroke={C.axis} strokeOpacity={0.5} />
-        <Tooltip cursor={{ fill: 'rgba(255,255,255,.04)' }} contentStyle={tipStyle}
+        <Tooltip cursor={{ fill: 'rgba(128,128,128,.08)' }} contentStyle={tipStyle}
           formatter={(v) => [Number(v).toFixed(2), 'Tone']}
           labelFormatter={(l, p) => { const x = p?.[0]?.payload; return x ? `${l} · ${x.action}${x.changeBps ? ` ${x.changeBps > 0 ? '+' : ''}${x.changeBps} bp` : ''}` : l; }} />
         <Bar dataKey="tone" radius={[2, 2, 2, 2]} isAnimationActive={false}>
@@ -41,7 +41,7 @@ export function RateChart({ data, height = 170 }: { data: { date: string; hi?: n
         <XAxis dataKey="date" tick={tick} tickFormatter={yearTick} interval="preserveStartEnd" minTickGap={40} axisLine={{ stroke: C.grid }} tickLine={false} />
         <YAxis tick={tick} axisLine={false} tickLine={false} unit="%" />
         <Tooltip contentStyle={tipStyle} formatter={(v, n) => [`${Number(v).toFixed(2)}%`, n]} />
-        <Legend iconType="plainline" wrapperStyle={{ fontSize: 11, color: C.axis }} />
+        <Legend iconType="plainline" wrapperStyle={{ fontSize: 12, color: C.axis }} />
         <Line type="stepAfter" dataKey="hi" name="Fed funds target (upper)" stroke={C.amber} strokeWidth={2} dot={false} isAnimationActive={false} />
         <Line type="monotone" dataKey="t2y" name="2-year Treasury" stroke={C.dove} strokeWidth={1.5} dot={false} isAnimationActive={false} />
       </LineChart>
@@ -56,11 +56,11 @@ export function OddsBars({ data }: { data: { changeBps: number; p: number }[] })
     <ResponsiveContainer width="100%" height={180}>
       <BarChart data={rows} layout="vertical" margin={{ top: 0, right: 40, left: 0, bottom: 0 }} barCategoryGap={6}>
         <XAxis type="number" domain={[0, 100]} hide />
-        <YAxis type="category" dataKey="label" tick={{ ...tick, fill: C.text }} axisLine={false} tickLine={false} width={60} />
-        <Tooltip cursor={{ fill: 'rgba(255,255,255,.04)' }} contentStyle={tipStyle} formatter={(v) => [`${v}%`, 'Probability']} />
-        <Bar dataKey="pct" radius={[0, 4, 4, 0]} isAnimationActive={false} background={{ fill: '#131a23' }}>
+        <YAxis type="category" dataKey="label" tick={{ ...tick, fontSize: 13 }} axisLine={false} tickLine={false} width={60} />
+        <Tooltip cursor={{ fill: 'rgba(128,128,128,.08)' }} contentStyle={tipStyle} formatter={(v) => [`${v}%`, 'Probability']} />
+        <Bar dataKey="pct" radius={[0, 4, 4, 0]} isAnimationActive={false} background={{ fill: 'rgba(128,128,128,0.12)', radius: 4 }}>
           {rows.map((d) => <Cell key={d.changeBps} fill={d.changeBps > 0 ? C.hawk : d.changeBps < 0 ? C.dove : C.grey} />)}
-          <LabelList dataKey="pct" position="right" formatter={(v) => `${v}%`} style={{ fill: C.text, fontSize: 12, fontFamily: 'var(--font-geist-mono)' }} />
+          <LabelList dataKey="pct" position="right" formatter={(v) => `${v}%`} style={{ fill: 'var(--text)', fontSize: 13, fontWeight: 600 }} />
         </Bar>
       </BarChart>
     </ResponsiveContainer>
@@ -84,10 +84,10 @@ export function PathChart({ market, fed, today }: { market: { x: number; label: 
         <Tooltip contentStyle={tipStyle} formatter={(v) => [`${Number(v).toFixed(2)}%`, 'Rate']} labelFormatter={() => ''}
           content={({ payload }) => {
             const p = payload?.[0]?.payload as { label: string; rate: number } | undefined;
-            return p ? <div style={tipStyle} className="px-2 py-1"><div>{p.label}</div><div className="num">{p.rate.toFixed(2)}%</div></div> : null;
+            return p ? <div style={tipStyle}><div>{p.label}</div><div className="num">{p.rate.toFixed(2)}%</div></div> : null;
           }} />
-        <Legend wrapperStyle={{ fontSize: 11, color: C.axis }} />
-        <Line data={market} dataKey="rate" name="Market-implied (Treasury bills)" stroke={C.amber} strokeWidth={2} dot={{ r: 4, fill: C.amber, stroke: C.surface, strokeWidth: 2 }} isAnimationActive={false} />
+        <Legend wrapperStyle={{ fontSize: 12, color: C.axis }} />
+        <Line data={market} dataKey="rate" name="Market-implied (Treasury bills)" stroke={C.amber} strokeWidth={2} dot={{ r: 4.5, fill: C.amber, strokeWidth: 0 }} isAnimationActive={false} />
         <Scatter data={fed} dataKey="rate" name="Fed median projection (SEP, year-end)" fill={C.dove} shape="diamond" isAnimationActive={false} />
       </ComposedChart>
     </ResponsiveContainer>

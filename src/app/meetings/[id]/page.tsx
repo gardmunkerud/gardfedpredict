@@ -35,21 +35,21 @@ async function Meeting({ params }: { params: Promise<{ id: string }> }) {
   return (
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
-        <Link href="/meetings" className="text-muted hover:text-text">← All meetings</Link>
+        <Link href="/meetings">‹ All meetings</Link>
         <div className="flex gap-4">
-          {prev && <Link href={`/meetings/${prev.id}`} className="text-amber hover:underline">← {fmtDate(prev.date)}</Link>}
-          {next && <Link href={`/meetings/${next.id}`} className="text-amber hover:underline">{fmtDate(next.date)} →</Link>}
+          {prev && <Link href={`/meetings/${prev.id}`} >‹ {fmtDate(prev.date)}</Link>}
+          {next && <Link href={`/meetings/${next.id}`} >{fmtDate(next.date)} ›</Link>}
         </div>
       </div>
 
       <header>
-        <div className="label">FOMC statement</div>
-        <h1 className="mt-1 text-2xl font-semibold sm:text-3xl">{fmtDate(m.date)}</h1>
-        <div className="mt-3 flex flex-wrap items-center gap-2">
+        <span className="eyebrow">FOMC statement</span>
+        <h1 className="mt-2">{fmtDate(m.date)}</h1>
+        <div className="mt-4 flex flex-wrap items-center gap-2">
           <ActionTag action={m.action} changeBps={m.changeBps} />
-          <span className="num">{range(m.lo, m.hi)}</span>
+          <span className="tag num">{range(m.lo, m.hi)}</span>
           <ToneChip tone={m.tone} source={m.toneSource} />
-          {m.vote && <span className="num text-xs text-muted">Vote {m.vote}</span>}
+          {m.vote && <span className="tag num">Vote {m.vote}</span>}
           {m.sep && <span className="text-xs text-muted">· Economic projections released</span>}
         </div>
       </header>
@@ -70,7 +70,7 @@ async function Meeting({ params }: { params: Promise<{ id: string }> }) {
             </Card>
           ) : null}
           <Card title={m.diff ? `Statement, with changes since ${prev ? fmtDate(prev.date) : 'the previous one'}` : 'Statement'} right={<span><span className="diff-add px-1">added</span> <span className="diff-del px-1">removed</span></span>}>
-            <div className="whitespace-pre-line text-[15px] leading-7">
+            <div className="whitespace-pre-line text-[17px] leading-8">
               {m.diff ? m.diff.map(([t, s], j) => (t === 0 ? <span key={j}>{s}</span> : <span key={j} className={t === 1 ? 'diff-add' : 'diff-del'}>{s}</span>)) : m.text}
             </div>
             <SourceNote>Source: <a className="underline" href={m.url} target="_blank" rel="noreferrer">Board of Governors of the Federal Reserve System</a>. Voting roll call omitted.</SourceNote>
@@ -91,7 +91,7 @@ async function Meeting({ params }: { params: Promise<{ id: string }> }) {
             <SourceNote>{m.toneSource === 'claude' ? 'Tone scored by Claude, read in the context of the time. ' : ''}Phrase counts from the FedPredict word list (see Method).</SourceNote>
           </Card>
           {m.minutes && (
-            <Card title="Minutes of this meeting" right={<a href={m.minutes.url} target="_blank" rel="noreferrer" className="text-amber hover:underline">Read ↗</a>}>
+            <Card title="Minutes of this meeting" right={<a href={m.minutes.url} target="_blank" rel="noreferrer" >Read ›</a>}>
               <ToneChip tone={m.minutes.tone} source={m.minutes.toneSource} />
               {m.minutes.summary && <p className="mt-3 text-sm leading-relaxed">{m.minutes.summary}</p>}
               {m.minutes.keyPoints?.length ? <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-muted">{m.minutes.keyPoints.map((k, j) => <li key={j}>{k}</li>)}</ul> : null}

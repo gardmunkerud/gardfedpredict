@@ -10,8 +10,8 @@ export default function Method() {
   const c = summary.counts;
   return (
     <div className="mx-auto max-w-3xl space-y-5">
-      <h1 className="text-2xl font-semibold">Method and data</h1>
-      <p className="text-muted">FedPredict turns what the Federal Reserve says into numbers investors can track. Everything is built from free, official sources and the method is documented here so you can judge it yourself.</p>
+      <h1>Method and data</h1>
+      <p className="hero-sub !mb-8">FedPredict turns what the Federal Reserve says into numbers investors can track. Everything is built from free, official sources and the method is documented here so you can judge it yourself.</p>
 
       <Card title="1 · Data">
         <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed">
